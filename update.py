@@ -1,4 +1,7 @@
-"""Rebuild README.md and listings.json from the public IT support job list.
+"""Rebuild the READMEs and .github/scripts/listings.json from the public IT support job list.
+
+Layout follows the SimplifyJobs internship repos: README.md is the front page and holds full-time roles,
+and each other job type gets its own README so no file grows past what GitHub renders.
 
 Standard library only, so the GitHub Action needs no install step.
 Run: python3 update.py            (uses LIST_ID below)
@@ -8,9 +11,9 @@ Run: python3 update.py            (uses LIST_ID below)
 from __future__ import annotations
 
 import json
+import re
 import sys
 import urllib.request
-from collections import Counter
 from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -18,18 +21,22 @@ from pathlib import Path
 LIST_ID = "207e0c73-a405-4ad1-9537-d486224ca450"
 API = "https://api.simplify.jobs/v2/job-list/:id/{list_id}/job-posting/active?size=500&page={page}"
 APPLY = "https://simplify.jobs/p/{id}?utm_source=itsupportjob_gh"
-README_DAYS = 30  # GitHub stops rendering very long READMEs, so the table keeps recent roles only
-MAX_README_ROWS = 2500  # keeps README.md well under GitHub's ~512 KB render limit
+APPLY_BADGE = "https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge"
+TABLE_DAYS = 30  # tables show roles posted in the last 30 days
+MAX_ROWS = 1000  # per README; keeps each file well under GitHub's render limit
 MIN_ROLES = 50  # refuse to publish a near-empty list (API hiccup, list not filled yet)
 
 HERE = Path(__file__).parent
-SECTIONS = [  # (job.type, heading, anchor)
-    (2, "Full-Time Roles", "full-time-roles"),
-    (1, "Internships", "internships"),
-    (3, "Part-Time Roles", "part-time-roles"),
-    (4, "Contract Roles", "contract-roles"),
-]
+LISTINGS = HERE / ".github" / "scripts" / "listings.json"
 PERIOD = {1: "/hr", 2: "/wk", 3: "/mo", 4: "/yr", 5: "/2wk"}
+CITIZEN = re.compile(r"\b(U\.?S\.? citizen(ship)?|United States citizen(ship)?)\b", re.I)
+
+# (emoji, label, file, job types). The first is the front page.
+KINDS = [
+    ("💼", "Full-Time IT Support Roles", "README.md", {2}),
+    ("🎓", "IT Support Internships", "README-Internships.md", {1}),
+    ("🕐", "Part-Time & Contract IT Support Roles", "README-Part-Time-Contract.md", {3, 4}),
+]
 
 
 def fetch(list_id: str) -> list[dict]:
@@ -59,28 +66,21 @@ def salary(p: dict) -> str:
     return text + PERIOD.get(period, "")
 
 
-def location(p: dict) -> str:
-    values = [loc["value"].removesuffix(", USA") for loc in p.get("locations") or []]
-    if not values:
-        return ""
-    if len(values) == 1:
-        return values[0]
-    return f"{values[0]} + {len(values) - 1} more"
-
-
 def to_row(p: dict, now: datetime, seen: dict[str, str]) -> dict:
     posted = datetime.fromisoformat(p["start_date"]).replace(tzinfo=timezone.utc)
     # first_seen: when this list first picked the role up. Roles already listed before tracking
     # started fall back to their posting date, so the first run doesn't count everything as new.
-    first_seen = seen.get(p["id"]) or (now.isoformat(timespec="minutes") if seen else posted.isoformat(timespec="minutes"))
+    first_seen = seen.get(p["id"]) or (now if seen else posted).isoformat(timespec="minutes")
+    requirements = " ".join(p.get("requirements") or [])
     return {
         "id": p["id"],
-        "company": p["job"]["company"]["name"],
+        "company": p["job"]["company"]["name"].strip(),
         "title": p["title"].strip(),
         "type": p["job"]["type"],
-        "locations": [loc["value"] for loc in p.get("locations") or []],
-        "location": location(p),
+        "locations": [loc["value"].removesuffix(", USA") for loc in p.get("locations") or []],
         "salary": salary(p),
+        "no_sponsorship": p.get("sponsors_h1b") is False,
+        "us_citizen": bool(CITIZEN.search(requirements)),
         "posted": posted.date().isoformat(),
         "age_days": max(0, (now - posted).days),
         "first_seen": first_seen,
@@ -88,71 +88,119 @@ def to_row(p: dict, now: datetime, seen: dict[str, str]) -> dict:
     }
 
 
+def anchor(heading: str) -> str:
+    """GitHub's anchor for "## <emoji> <heading>": the emoji leaves a leading hyphen."""
+    return "-" + re.sub(r"[^a-z0-9 -]", "", heading.lower()).replace(" ", "-")
+
+
+def age(days: int) -> str:
+    return f"{days}d" if days < 30 else f"{days // 30}mo"
+
+
+def location_cell(locations: list[str]) -> str:
+    if len(locations) <= 1:
+        return escape(locations[0]) if locations else ""
+    return f"<details><summary><strong>{len(locations)} locations</strong></summary>{'<br>'.join(map(escape, locations))}</details>"
+
+
 def table(rows: list[dict]) -> str:
-    head = "| Company | Role | Location | Pay | Age | Apply |\n|---|---|---|---|---|---|\n"
-    cell = lambda s: escape(s).replace("|", "&#124;")  # noqa: E731
-    return head + "".join(
-        f"| **{cell(r['company'])}** | {cell(r['title'])} | {cell(r['location'])} | {r['salary']} "
-        f"| {r['age_days']}d | [Apply]({r['apply']}) |\n"
-        for r in rows
-    )
+    out = ["<table>", "<thead>", "<tr>", *(f"<th>{h}</th>" for h in ("Company", "Role", "Location", "Pay", "Application", "Age")), "</tr>", "</thead>", "<tbody>"]
+    previous = None
+    for r in rows:
+        flags = (" 🛂" if r["no_sponsorship"] else "") + (" 🇺🇸" if r["us_citizen"] else "")
+        company = "↳" if r["company"] == previous else f"<strong>{escape(r['company'])}</strong>"
+        previous = r["company"]
+        apply = f'<div align="center"><a href="{r["apply"]}"><img src="{APPLY_BADGE}" width="70" alt="Apply"></a></div>'
+        out += ["<tr>", f"<td>{company}</td>", f"<td>{escape(r['title'])}{flags}</td>", f"<td>{location_cell(r['locations'])}</td>",
+                f"<td>{r['salary']}</td>", f"<td>{apply}</td>", f"<td>{age(r['age_days'])}</td>", "</tr>"]
+    return "\n".join(out + ["</tbody>", "</table>"])
 
 
-def readme(rows: list[dict], now: datetime) -> str:
-    recent = [r for r in rows if r["age_days"] <= README_DAYS][:MAX_README_ROWS]
-    by_type = {t: [r for r in recent if r["type"] == t] for t, _, _ in SECTIONS}
-    companies = len({r["company"] for r in rows})
+def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime) -> str:
+    emoji, label, file, types = kind
+    mine = [r for r in rows if r["type"] in types]
+    shown = [r for r in mine if r["age_days"] <= TABLE_DAYS][:MAX_ROWS]
     day_ago = (now - timedelta(hours=24)).isoformat(timespec="minutes")
-    added = sum(r["first_seen"] >= day_ago for r in rows)
-    lines = [
-        "# IT Support Jobs",
-        "",
-        f"**{added:,} roles added in the last 24 hours.** {len(rows):,} open IT support roles at {companies:,} "
-        "US employers, checked every hour.",
-        "Help desk, service desk, desktop support and end-user support jobs, from entry level up.",
-        "",
-        f"Last checked: {now:%B %-d, %Y, %H:%M} UTC. The tables below show the {len(recent):,} roles posted in the last "
-        f"{README_DAYS} days, newest first. Every open role is in [`listings.json`](listings.json).",
-        "",
-        "| Section | Roles |",
-        "|---|---|",
-        *(f"| [{name}](#{anchor}) | {len(by_type[t]):,} |" for t, name, anchor in SECTIONS if by_type[t]),
-        "",
-    ]
-    for t, name, _ in SECTIONS:
-        if by_type[t]:
-            lines += [f"## {name}", "", table(by_type[t])]
-    lines += [
-        "## About this list",
-        "",
-        "The roles come from [Simplify](https://simplify.jobs)'s public job data, filtered to IT service desk "
-        "and end-user support jobs located in the US or remote in the US. A GitHub Action rebuilds this page "
-        "every hour and drops roles that have closed. Apply links open the posting on Simplify, which links "
-        "to the employer's own application.",
-        "",
-        "Spotted a closed role or a job that is not IT support? [Open an issue](../../issues/new).",
-        "",
-    ]
-    return "\n".join(lines)
+    added = sum(r["first_seen"] >= day_ago for r in all_rows)
+    companies = len({r["company"] for r in mine})
+    nav = "\n\n".join(
+        f"{e} **[{lbl}]({f}#{anchor(lbl)})** ({sum(r['type'] in t for r in all_rows):,})" for e, lbl, f, t in KINDS
+    )
+    return f"""# IT Support Jobs
+
+Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
+
+**{added:,} roles added in the last 24 hours.** Last checked {now:%B %-d, %Y, %H:%M} UTC.
+
+---
+
+### Browse {len(all_rows):,} IT Support Roles by Type
+
+{nav}
+
+---
+
+## Legend
+
+- 🛂 Does NOT offer sponsorship
+- 🇺🇸 Requires U.S. Citizenship
+- ↳ Another role at the company above
+
+> **Looking for something else?**
+>
+> The tables show roles posted in the last {TABLE_DAYS} days, newest first. Every open role, with all its locations, is in [`listings.json`](.github/scripts/listings.json).
+
+---
+
+## FAQs
+
+<details>
+<summary><strong>What jobs are listed here and where do they come from?</strong></summary>
+
+IT service desk and end-user support jobs located in the US or remote in the US: help desk analyst, service desk technician, desktop support, IT support specialist and similar roles. The roles come from [Simplify](https://simplify.jobs)'s public job data. A GitHub Action rebuilds these pages every hour and drops roles that have closed.
+</details>
+
+<details>
+<summary><strong>Do I need experience to apply?</strong></summary>
+
+Not for many of them. Look in the [internships]({KINDS[1][2]}) page, and search this page (Ctrl+F or Cmd+F) for words like "entry", "junior", "Tier 1", "Level 1" or "technician". Many entry-level postings ask for a CompTIA A+ or similar certificate instead of years of experience, so read the requirements on the posting.
+</details>
+
+<details>
+<summary><strong>A role is closed or isn't IT support. How do I report it?</strong></summary>
+
+[Open an issue](../../issues/new/choose) with the link. See [CONTRIBUTING.md](CONTRIBUTING.md).
+</details>
+
+---
+
+## {emoji} {label}
+
+[Back to top](#it-support-jobs)
+
+{len(mine):,} open roles at {companies:,} employers. Showing the {len(shown):,} posted in the last {TABLE_DAYS} days.
+
+{table(shown) if shown else "_No roles of this type right now. Check back soon._"}
+"""
 
 
 def main() -> None:
     list_id = sys.argv[1] if len(sys.argv) > 1 else LIST_ID
     now = datetime.now(timezone.utc)
-    old = HERE / "listings.json"
-    seen = {r["id"]: r.get("first_seen", "") for r in json.loads(old.read_text())} if old.exists() else {}
+    seen = {r["id"]: r.get("first_seen", "") for r in json.loads(LISTINGS.read_text())} if LISTINGS.exists() else {}
     raw = [p for p in fetch(list_id) if p.get("active") and p["title"].strip().lower() != "job not found"]
     rows = sorted((to_row(p, now, seen) for p in raw), key=lambda r: (r["age_days"], r["company"].lower()))
     if len(rows) < MIN_ROLES:
         message = f"Only {len(rows)} roles came back; keeping the current files."
-        if not old.exists():  # the list is still filling for the first time: nothing to protect yet
+        if not LISTINGS.exists():  # the list is still filling for the first time: nothing to protect yet
             print(message)
             return
         sys.exit(message)
-    (HERE / "listings.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
-    (HERE / "README.md").write_text(readme(rows, now))
-    counts = Counter(r["type"] for r in rows)
-    print(f"{len(rows)} roles written; by type {dict(counts)}")
+    LISTINGS.parent.mkdir(parents=True, exist_ok=True)
+    LISTINGS.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
+    for kind in KINDS:
+        (HERE / kind[2]).write_text(page(kind, rows, rows, now))
+    print(f"{len(rows)} roles written to {', '.join(k[2] for k in KINDS)}")
 
 
 if __name__ == "__main__":

@@ -26,5 +26,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A README.md $(ls listings.json 2>/dev/null)
-          git diff --cached --quiet && echo "No changes" || (git commit -m "Update listings $(date -u +%F)" && git push)
+          git add -A
+          git diff --cached --quiet && echo "No changes" || (git commit -m "Update listings $(date -u +%F\ %H:%M) UTC" && git push)

@@ -1,0 +1,27 @@
+name: Suggest a role
+description: An open IT support job in the US that's missing from the list.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Job title
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the posting on the employer's site
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location (or "Remote in US")

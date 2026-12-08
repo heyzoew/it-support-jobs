@@ -1,0 +1,28 @@
+name: Report a role
+description: A listed role is closed, has wrong details, or isn't an IT support job.
+title: "Report: "
+labels: ["report"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Apply link from the list
+      placeholder: https://simplify.jobs/p/...
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - The role is closed
+        - Wrong company, title, location or pay
+        - Not an IT support role
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything that helps us check it.

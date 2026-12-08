@@ -1,0 +1,9 @@
+name: Something else
+description: Ideas, questions or problems with the repo itself.
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+    validations:
+      required: true
