@@ -1,7 +1,7 @@
 """Rebuild the READMEs and .github/scripts/listings.json from the public IT support job list.
 
-Layout follows the SimplifyJobs internship repos: README.md is the front page and holds full-time roles,
-and each other job type gets its own README so no file grows past what GitHub renders.
+README.md is the front page and holds full-time roles. Each other job type gets its own README
+so no file grows past what GitHub renders.
 
 Standard library only, so the GitHub Action needs no install step.
 Run: python3 update.py            (uses LIST_ID below)
