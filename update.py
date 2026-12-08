@@ -21,6 +21,7 @@ from pathlib import Path
 LIST_ID = "207e0c73-a405-4ad1-9537-d486224ca450"
 API = "https://api.simplify.jobs/v2/job-list/:id/{list_id}/job-posting/active?size=500&page={page}"
 APPLY = "https://simplify.jobs/p/{id}?utm_source=itsupportjob_gh"
+SITE = "https://itsupportjob.org"
 APPLY_BADGE = "https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge"
 TABLE_DAYS = 30  # tables show roles posted in the last 30 days
 MAX_ROWS = 1000  # per README; keeps each file well under GitHub's render limit
@@ -131,6 +132,8 @@ def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime) -> 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
 **{added:,} roles added in the last 24 hours.** Last checked {now:%B %-d, %Y, %H:%M} UTC.
+
+🌐 Search and filter every role by state, type and remote on **[itsupportjob.org]({SITE})**.
 
 ---
 
