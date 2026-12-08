@@ -144,7 +144,11 @@ def main() -> None:
     raw = [p for p in fetch(list_id) if p.get("active") and p["title"].strip().lower() != "job not found"]
     rows = sorted((to_row(p, now, seen) for p in raw), key=lambda r: (r["age_days"], r["company"].lower()))
     if len(rows) < MIN_ROLES:
-        sys.exit(f"Only {len(rows)} roles came back; keeping the current files.")
+        message = f"Only {len(rows)} roles came back; keeping the current files."
+        if not old.exists():  # the list is still filling for the first time: nothing to protect yet
+            print(message)
+            return
+        sys.exit(message)
     (HERE / "listings.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
     (HERE / "README.md").write_text(readme(rows, now))
     counts = Counter(r["type"] for r in rows)
