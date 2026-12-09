@@ -89,6 +89,38 @@ def to_row(p: dict, now: datetime, seen: dict[str, str]) -> dict:
     }
 
 
+WEEKLY_FILE = "README-Entry-Level.md"
+STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
+ENTRY_TITLE = re.compile(r"\b(entry[- ]level|junior|jr|(?:tier|level)\s*[- ]?\s*(?:1|i)|(?:technician|analyst|specialist) i)\b", re.I)
+SENIOR_TITLE = re.compile(r"\b(senior|sr|lead|manager|director|principal|supervisor)\b", re.I)
+SUPPORT_TITLE = re.compile(r"help\s*desk|service desk|desktop|end[- ]user|technical support|computer support|\bIT\b.*(?:support|technician)|information technology.*support", re.I)
+
+
+def us_location(location: str) -> bool:
+    return (location.rsplit(", ", 1)[-1] in STATES
+            or bool(re.search(r"(?:^|[, (])(?:USA|US|United States)\)?$", location, re.I)))
+
+
+def weekly_roles(rows: list[dict], now: datetime) -> list[dict]:
+    cutoff = now - timedelta(days=7)
+    matches = []
+    for row in rows:
+        added = datetime.fromisoformat(row["first_seen"])
+        title = row["title"]
+        if not (cutoff <= added <= now and SUPPORT_TITLE.search(title)
+                and ENTRY_TITLE.search(title) and not SENIOR_TITLE.search(title)):
+            continue
+        locations = [loc for loc in row["locations"] if us_location(loc)]
+        if locations:
+            matches.append((added, dict(row, locations=locations)))
+    matches.sort(key=lambda match: (-match[0].timestamp(), match[1]["company"], match[1]["id"]))
+    return [row for _, row in matches]
+
+
+def weekly_table(rows: list[dict]) -> str:
+    return table(rows) if rows else "No matching roles this week. Check back after the next refresh."
+
+
 def anchor(heading: str) -> str:
     """GitHub's anchor for "## <emoji> <heading>": the emoji leaves a leading hyphen."""
     return "-" + re.sub(r"[^a-z0-9 -]", "", heading.lower()).replace(" ", "-")
@@ -117,7 +149,7 @@ def table(rows: list[dict]) -> str:
     return "\n".join(out + ["</tbody>", "</table>"])
 
 
-def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime) -> str:
+def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime, weekly: list[dict]) -> str:
     emoji, label, file, types = kind
     mine = [r for r in rows if r["type"] in types]
     shown = [r for r in mine if r["age_days"] <= TABLE_DAYS][:MAX_ROWS]
@@ -127,13 +159,24 @@ def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime) -> 
     nav = "\n\n".join(
         f"{e} **[{lbl}]({f}#{anchor(lbl)})** ({sum(r['type'] in t for r in all_rows):,})" for e, lbl, f, t in KINDS
     )
+    spotlight = ""
+    if file == "README.md":
+        spotlight = f"""### Entry-level IT support jobs added this week
+
+{weekly_table(weekly[:5])}
+
+**[Browse all US entry-level IT support jobs added in the last 7 days →]({WEEKLY_FILE})**
+
+⭐ Star this repo to find it again the next time you apply. The list updates hourly.
+
+"""
     return f"""# IT Support Jobs
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
 **{added:,} roles added in the last 24 hours.** Last checked {now:%B %-d, %Y, %H:%M} UTC.
 
-🌐 Search and filter every role by state, type and remote on **[itsupportjob.org]({SITE})**.
+{spotlight}🌐 Search and filter every role by state, type and remote on **[itsupportjob.org]({SITE})**.
 
 ---
 
@@ -187,6 +230,17 @@ Not for many of them. Look in the [internships]({KINDS[1][2]}) page, and search 
 """
 
 
+def weekly_page(rows: list[dict]) -> str:
+    return f"""# US entry-level IT support jobs added in the last 7 days
+
+[Back to all IT support jobs](README.md)
+
+{len(rows)} open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+
+{weekly_table(rows)}
+"""
+
+
 def main() -> None:
     list_id = sys.argv[1] if len(sys.argv) > 1 else LIST_ID
     now = datetime.now(timezone.utc)
@@ -201,8 +255,10 @@ def main() -> None:
         sys.exit(message)
     LISTINGS.parent.mkdir(parents=True, exist_ok=True)
     LISTINGS.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
+    weekly = weekly_roles(rows, now)
+    (HERE / WEEKLY_FILE).write_text(weekly_page(weekly))
     for kind in KINDS:
-        (HERE / kind[2]).write_text(page(kind, rows, rows, now))
+        (HERE / kind[2]).write_text(page(kind, rows, rows, now, weekly))
     print(f"{len(rows)} roles written to {', '.join(k[2] for k in KINDS)}")
 
 
