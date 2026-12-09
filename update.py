@@ -161,9 +161,18 @@ def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime, wee
     )
     spotlight = ""
     if file == "README.md":
+        picks = []
+        seen = set()
+        for role in weekly:
+            key = (role["company"], role["title"], tuple(sorted(role["locations"])))
+            if key not in seen:
+                seen.add(key)
+                picks.append(role)
+            if len(picks) == 5:
+                break
         spotlight = f"""### Entry-level IT support jobs added this week
 
-{weekly_table(weekly[:5])}
+{weekly_table(picks)}
 
 **[Browse all US entry-level IT support jobs added in the last 7 days →]({WEEKLY_FILE})**
 
