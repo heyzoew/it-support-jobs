@@ -117,6 +117,17 @@ def weekly_roles(rows: list[dict], now: datetime) -> list[dict]:
     return [row for _, row in matches]
 
 
+def annual_pay_floor(row: dict) -> float:
+    pay = row["salary"]
+    amount = re.match(r"^\$([\d,.]+)(k?)", pay)
+    if not amount:
+        return 0
+    period = pay.partition("/")[2]
+    factors = {"yr": 1, "mo": 12, "2wk": 26, "wk": 52, "hr": 2080}
+    factor = factors.get(period, 1 if not period and amount[2] else 0)
+    return float(amount[1].replace(",", "")) * (1000 if amount[2] else 1) * factor
+
+
 def weekly_table(rows: list[dict]) -> str:
     return table(rows) if rows else "No matching roles this week. Check back after the next refresh."
 
@@ -163,7 +174,9 @@ def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime, wee
     if file == "README.md":
         picks = []
         seen = set()
-        for role in weekly:
+        for role in sorted(weekly, key=annual_pay_floor, reverse=True):
+            if not annual_pay_floor(role):
+                break
             key = (role["company"], role["title"], tuple(sorted(role["locations"])))
             if key not in seen:
                 seen.add(key)
@@ -172,7 +185,9 @@ def page(kind: tuple, rows: list[dict], all_rows: list[dict], now: datetime, wee
                 break
         spotlight = f"""### Entry-level IT support jobs added this week
 
-{weekly_table(picks)}
+Openings with published pay, highest starting rate first. Hourly rates are compared at 40 hours a week for 52 weeks.
+
+{table(picks) if picks else "No openings with comparable pay listed this week."}
 
 **[Browse all US entry-level IT support jobs added in the last 7 days →]({WEEKLY_FILE})**
 
