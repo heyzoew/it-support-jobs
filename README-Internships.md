@@ -2,17 +2,17 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**93 roles added in the last 24 hours.** Last checked December 9, 2026, 04:35 UTC.
+**90 roles added in the last 24 hours.** Last checked December 9, 2026, 07:44 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 4,718 IT Support Roles by Type
+### Browse 4,709 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,149)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,141)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (265)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (264)
 
 🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (304)
 
@@ -56,7 +56,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 
 [Back to top](#it-support-jobs)
 
-265 open roles at 213 employers. Showing the 118 posted in the last 30 days.
+264 open roles at 212 employers. Showing the 118 posted in the last 30 days.
 
 <table>
 <thead>
@@ -615,14 +615,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>18d</td>
 </tr>
 <tr>
-<td><strong>Centralized Supply Chain Services</strong></td>
-<td>Information Technology Intern</td>
-<td>Lenexa, KS</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/72f92f64-d171-4764-99d3-57909bbfa599?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
 <td><strong>Experimental Aircraft Association</strong></td>
 <td>IT Intern</td>
 <td>Oshkosh, WI</td>
@@ -644,14 +636,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Abbeville, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/b813ba78-08c5-4a7e-b7d1-0f1b3b81e326?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Green Bay Packaging</strong></td>
-<td>IT Service &amp; Support Intern</td>
-<td>Green Bay, WI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/009fc5ca-268b-4dfd-bf2b-ae05625894f8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>18d</td>
 </tr>
 <tr>
@@ -775,6 +759,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>18d</td>
 </tr>
 <tr>
+<td><strong>Centralized Supply Chain Services</strong></td>
+<td>Information Technology Intern</td>
+<td>Lenexa, KS</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/72f92f64-d171-4764-99d3-57909bbfa599?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>19d</td>
+</tr>
+<tr>
 <td><strong>First PREMIER Bank</strong></td>
 <td>Telecom Intern</td>
 <td>Sioux Falls, SD</td>
@@ -791,20 +783,20 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>19d</td>
 </tr>
 <tr>
+<td><strong>Green Bay Packaging</strong></td>
+<td>IT Service &amp; Support Intern</td>
+<td>Green Bay, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/009fc5ca-268b-4dfd-bf2b-ae05625894f8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>19d</td>
+</tr>
+<tr>
 <td><strong>Insmed</strong></td>
 <td>Support Engineer Intern</td>
 <td>Bridgewater, NJ</td>
 <td>$20-$35/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/fa1b2a99-7d72-4171-8da2-e06314215bc4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>19d</td>
-</tr>
-<tr>
-<td><strong>Divers Alert Network</strong></td>
-<td>IT Help Desk Technician Fellow 🛂</td>
-<td>Durham, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/53b78450-133e-426c-baf0-47c388e93e7a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>20d</td>
 </tr>
 <tr>
 <td><strong>First PREMIER Bank</strong></td>
@@ -821,6 +813,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f415cd3a-edb2-4653-b100-bec8a537b751?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>20d</td>
+</tr>
+<tr>
+<td><strong>Divers Alert Network</strong></td>
+<td>IT Help Desk Technician Fellow 🛂</td>
+<td>Durham, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/53b78450-133e-426c-baf0-47c388e93e7a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Hoffmann Brothers</strong></td>
