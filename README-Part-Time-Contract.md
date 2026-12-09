@@ -2,7 +2,7 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**90 roles added in the last 24 hours.** Last checked December 9, 2026, 07:44 UTC.
+**90 roles added in the last 24 hours.** Last checked December 9, 2026, 07:53 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 

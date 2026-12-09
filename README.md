@@ -2,7 +2,7 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**90 roles added in the last 24 hours.** Last checked December 9, 2026, 07:44 UTC.
+**90 roles added in the last 24 hours.** Last checked December 9, 2026, 07:53 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
@@ -2943,14 +2943,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
-<td><strong>Accenture</strong></td>
-<td>Onsite Service Engineer Analyst 🛂</td>
-<td>Bartlesville, OK</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a33863a5-63d8-4c8b-87df-801fe27cc873?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
 <td><strong>Advocate Health</strong></td>
 <td>Service Desk Analyst 1</td>
 <td>Milwaukee, WI</td>
@@ -3932,6 +3924,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Suitland-Silver Hill, MD</td>
 <td>$89k-$170k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/2b734ae4-cacc-4817-96cc-fd84cf960e37?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>6d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Onsite Service Engineer Analyst 🛂</td>
+<td>Bartlesville, OK</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a33863a5-63d8-4c8b-87df-801fe27cc873?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>6d</td>
 </tr>
 <tr>
@@ -5583,14 +5583,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td><strong>Phase Technologies</strong></td>
-<td>IT Support Technician</td>
-<td>Rapid City, SD</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/30da646b-328e-4cfc-8685-f51f4f9cf3d5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>Public Partnerships (PPL)</strong></td>
 <td>Service Desk Specialist</td>
 <td>New York, NY</td>
@@ -5684,14 +5676,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Chicago, IL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/b91b086a-98bb-4964-9662-a32828a3706c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Targeted Solutions</strong></td>
-<td>Information Technology/Information Assurance Specialist 1 🛂</td>
-<td>Albuquerque, NM</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/1b86d894-befa-41a7-a0d3-8c194018aadb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -6655,6 +6639,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td><strong>Phase Technologies</strong></td>
+<td>IT Support Technician</td>
+<td>Rapid City, SD</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/30da646b-328e-4cfc-8685-f51f4f9cf3d5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>PPL</strong></td>
 <td>Director Site Technology and Experience Rhode Island Energy</td>
 <td>Johnston, RI</td>
@@ -6740,6 +6732,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Chandler, AZ</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/71dd276e-72ed-4417-894f-b1687c990ec2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Targeted Solutions</strong></td>
+<td>Information Technology/Information Assurance Specialist 1 🛂</td>
+<td>Albuquerque, NM</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1b86d894-befa-41a7-a0d3-8c194018aadb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
