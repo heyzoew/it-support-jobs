@@ -94,7 +94,7 @@
 <td>Sterling, VA</td>
 <td>$55k-$106k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bad05260-6887-4b98-afe3-2e02d921f926?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Revivn</strong></td>
