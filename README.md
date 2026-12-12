@@ -2,7 +2,7 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**179 roles added in the last 24 hours.** Last checked December 12, 2026, 01:33 UTC.
+**160 roles added in the last 24 hours.** Last checked December 12, 2026, 16:56 UTC.
 
 ### Entry-level IT support jobs added this week
 
@@ -26,7 +26,7 @@ Openings with published pay, highest starting rate first. Hourly rates are compa
 <td>Menlo Park, CA</td>
 <td>$30-$34/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>C4 Planning Solutions</strong></td>
@@ -50,7 +50,7 @@ Openings with published pay, highest starting rate first. Hourly rates are compa
 <td>Oklahoma City, OK</td>
 <td>$23/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6ec7e352-7d02-4c7d-8257-c73c0f46e47f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Grapevine MSP Technology Services</strong></td>
@@ -71,13 +71,13 @@ Openings with published pay, highest starting rate first. Hourly rates are compa
 
 ---
 
-### Browse 4,594 IT Support Roles by Type
+### Browse 4,713 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,028)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,139)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (274)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (277)
 
-🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (292)
+🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (297)
 
 ---
 
@@ -119,7 +119,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 
 [Back to top](#it-support-jobs)
 
-4,028 open roles at 1,977 employers. Showing the 1,000 posted in the last 30 days.
+4,139 open roles at 2,023 employers. Showing the 1,000 posted in the last 30 days.
 
 <table>
 <thead>
@@ -134,107 +134,443 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </thead>
 <tbody>
 <tr>
-<td><strong>Arthrex</strong></td>
-<td>Audio-Visual Integration Technician 1</td>
-<td>Naples, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/ac6adce4-b943-46fe-b421-6888b1d87ce9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Cornerstone Detention Products</strong></td>
-<td>Information Technology Support Specialist</td>
-<td>Montgomery, AL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8aa542a6-e7db-4906-87a8-6a19826e05f0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Dana</strong></td>
-<td>IT Field Support</td>
-<td>Napoleon, OH</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4359ecad-e38a-423b-9bf6-b9a4304142c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Geeks on Site</strong></td>
-<td>PC Repair Technician</td>
-<td>Ohio</td>
-<td>$35/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a5dad200-205c-4036-8b91-b08d186d459e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>GRUBBRR</strong></td>
-<td>Systems Engineer</td>
-<td>Boca Raton, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/43b0f044-e995-4369-8aed-1b4cbfe14d51?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Komatsu</strong></td>
-<td>Senior Desktop Support Technician</td>
-<td>Milwaukee, WI</td>
-<td>$65k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/da1158c3-74bf-4a5b-ac02-8b4990a967a9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>9th Way Insignia</strong></td>
+<td>Senior IT Support Specialist 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$75k-$76k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/5423b078-48f1-4ac7-88fe-8414fa30c507?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
 <td>↳</td>
-<td>Desktop Support Technician</td>
-<td>Lexington, KY</td>
-<td>$60k-$65k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0c8c001c-5470-461d-bce3-5b1d1de7baf4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Senior IT Support Specialist 🛂 🇺🇸</td>
+<td>Ashburn, VA</td>
+<td>$61k-$76k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c19eb314-c25a-4bb3-93f3-bbe6e8be457d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
 <td>↳</td>
-<td>Desktop Support Technician</td>
-<td>Ripley, TN</td>
-<td>$50k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/021abfc7-f3df-4fc9-9549-85d2c10f4bcc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Senior IT Support Specialist 🛂 🇺🇸</td>
+<td>Oklahoma City, OK</td>
+<td>$61k-$76k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6f86d000-403f-4f44-8389-23eead09857c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
-<td><strong>Machado</strong></td>
-<td>Senior IT Support Engineer</td>
-<td>Worcester, MA</td>
+<td><strong>Abacus Technology</strong></td>
+<td>Senior Analyst 🛂</td>
+<td>Atlanta, GA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/abeefc03-6567-4e1e-a5f8-2ae66f7360e5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>OunceIT</strong></td>
-<td>Support Technician</td>
-<td>Natick, MA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/dbdd74f8-ad6f-4458-831f-463d30aef0b8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Portfolio BI</strong></td>
-<td>Senior Systems / Field Engineer</td>
-<td>New York, NY</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/3bfc09fc-134a-4cc1-9a97-b5557872cd6b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Tractor Supply</strong></td>
-<td>Team Member</td>
-<td>Brentwood, TN</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4276aab3-94df-4f81-8c1a-b7c4f8845f57?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e59b8af6-a860-436e-a43f-2f23dd135eb4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
 <td><strong>Albertsons</strong></td>
-<td>IT Service &amp; Delivery Technician 3</td>
-<td><details><summary><strong>5 locations</strong></summary>Cottage Grove, OR<br>Albany, OR<br>Springfield, OR<br>Corvallis, OR<br>Eugene, OR</details></td>
+<td>Service &amp; Delivery Technician 3</td>
+<td>Dallas, TX</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b7919bd3-08fd-4f0b-921e-8ad339163ea0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/836651a9-986d-417c-8ba2-5cf09c82f2ff?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Altar&#x27;d State</strong></td>
+<td>Help Desk Analyst</td>
+<td>Knoxville, TN</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/07ea5810-f07d-41e0-a6e4-9d754e496596?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Arthrex</strong></td>
+<td>IT Supervisor of Software Support</td>
+<td>Fort Myers, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/f0a7c274-41e4-4a40-9e02-e426318a5be5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>BCS365</strong></td>
+<td>Help Desk Support Technician</td>
+<td>Rockland, MA</td>
+<td>$27-$33/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/524e235e-d296-413d-bccf-acb955a7fa96?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>BTI</strong></td>
+<td>Tier 2 Technical Lead</td>
+<td>Largo, MD</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/2d4fbe41-d3af-4b60-a77f-6807926510c4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Service Desk Manager</td>
+<td>Largo, MD</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6e55c21d-e430-4983-88e4-5346aa98ad3f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Capstone Accounting &amp; Tax</strong></td>
+<td>Senior Help Desk Associate</td>
+<td><details><summary><strong>4 locations</strong></summary>Prineville, OR<br>Sisters, OR<br>Bend, OR<br>Redmond, OR</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/92633868-f1c2-4f94-9101-6d9b93ec25bb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>CI Azumano</strong></td>
+<td>Infrastructure Support Engineer</td>
+<td>Virginia Beach, VA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a2fdf2ca-9202-4880-baac-7cdb9f2f4322?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>CompassMSP</strong></td>
+<td>Deployment Technician 2</td>
+<td>Hartford, CT</td>
+<td>$57k-$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/092c37ca-98ea-45f6-a30d-ca5152ac9bc1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Service Desk Technician 2</td>
+<td>Miami, FL</td>
+<td>$60k-$70k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/02b738b8-81e2-49d2-b772-f61217753528?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>CTG</strong></td>
+<td>IMS Technician 2</td>
+<td>Hickory, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/61de26d9-3640-4ace-a702-1e98bb0055e0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Technology Equipment Technician &amp; Sales Representative 1</td>
+<td>Cheektowaga, NY</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8029c04a-f437-4078-a5cd-e12488304de4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Designit</strong></td>
+<td>Technical Support Specialist/Data Operator 🛂</td>
+<td>Pittsburgh, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/110d2ace-2f54-4a48-9ea9-eed5d4bcde22?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>DST</strong></td>
+<td>IT Support Specialist 🛂 🇺🇸</td>
+<td>Hagerstown, MD</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c95e3048-b2b3-44f4-a6f6-26423f21935d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>EC Electric</strong></td>
+<td>MIS Systems Support 1</td>
+<td>Portland, OR</td>
+<td>$58k-$77k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6fa093c5-a528-4ec8-98b1-b91d562e70ff?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Foxconn Technology Group</strong></td>
+<td>Mandarin Speaking IT Onsite Support Engineer</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5b2bb85f-8f9f-441d-a4be-4c4f033f7d55?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Geeks on Site</strong></td>
+<td>IT Field Technician</td>
+<td>Summerville, SC</td>
+<td>$35/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c2c65aff-156d-46ef-9bae-092f23fd6c52?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Green Light Cost Management</strong></td>
+<td>IT Support Specialist</td>
+<td>Scottsdale, AZ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b0f4611a-9438-4c14-a629-5de3004e04c3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Hitachi</strong></td>
+<td>Technical Support Engineer 🛂 🇺🇸</td>
+<td>Remote in USA</td>
+<td>$70k-$80k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2e6c0acd-f21b-40dd-9604-675e9482abf4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Intelligent Technical Solutions</strong></td>
+<td>IT Technician 2</td>
+<td>Fort Mohave, AZ</td>
+<td>$22-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d29cc22f-b07d-458d-bd41-b06e31f0c462?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>James River Home Health &amp; Hospice</strong></td>
+<td>Technical Support Specialist</td>
+<td>Chesterfield, VA</td>
+<td>$50k-$55k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/09595776-8319-4f40-9b89-49e6af6b9441?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Jimerson Birr</strong></td>
+<td>IT Support Specialist</td>
+<td>Jacksonville, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/25798b3f-df47-4276-b154-67c3400003f7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>ManTech</strong></td>
+<td>Systems Administrator 🛂</td>
+<td>Chantilly, VA</td>
+<td>$85k-$142k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/545e47de-43f6-45ff-9e27-0d15c120ba8c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Marina Landscape</strong></td>
+<td>Senior IT Support Analyst</td>
+<td>Orange, CA</td>
+<td>$60k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ec4aa70a-fbf5-42be-a5f7-de0352e531dd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Marriott International</strong></td>
+<td>Market IT Technician</td>
+<td>Fort Lauderdale, FL</td>
+<td>$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/78b9401c-4141-4145-920d-287644f3c104?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Meriplex</strong></td>
+<td>Systems Administrator</td>
+<td>Dallas, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d4feaf00-13e1-4e35-af62-39d1600cdf83?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Morton Salt</strong></td>
+<td>Associate Service Desk Analyst</td>
+<td>Overland Park, KS</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/bb552ddb-7a4a-4591-aac1-55370e0c0ec3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Ntiva</strong></td>
+<td>Service Desk Technician 3 🛂 🇺🇸</td>
+<td>Leawood, KS</td>
+<td>$66k-$71k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/693e4faa-9cb3-4115-9e94-ae02ee64339a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Penumbra Inc</strong></td>
+<td>IT Asset Technician T</td>
+<td>Alameda, CA</td>
+<td>$24-$37/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/61fe57ff-97fb-415a-aa9f-dfa8944e73f0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Peraton</strong></td>
+<td>IT Specialist 🛂</td>
+<td>Colorado Springs, CO</td>
+<td>$66k-$106k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ec254288-0572-4099-8106-6c33a1155766?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Quantum Industrial Services</strong></td>
+<td>IT Support Specialist 2</td>
+<td>Gilbert, AZ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/f1d9ed7d-9a9a-4a14-90fc-89d28c8b104e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Ramey-Estep / Re-group</strong></td>
+<td>Help Desk Technician</td>
+<td>Rush, KY</td>
+<td>$22/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2ac7f778-55f7-4d63-b31b-d1d437d7725c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Reyes Coca-Cola</strong></td>
+<td>Unified Communications AV Engineer</td>
+<td>Rosemont, IL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/96f46bce-79d1-4eb6-b41a-9c1cdc7b74d3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Safran</strong></td>
+<td>Systems Administrator 1 🇺🇸</td>
+<td>Bedford, NH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/9d8eef35-6ccd-458e-80ed-733a5149e85c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Seneca Holdings</strong></td>
+<td>Infrastructure Support Engineer</td>
+<td>Virginia Beach, VA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/545fec32-32f4-4bb3-b0e7-4381c23478c7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>SpaceX</strong></td>
+<td>IT Support Technician 🛂</td>
+<td>Westminster, MD</td>
+<td>$32-$50</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b4d2531c-f9db-4e93-b9f4-60056a9e0b8e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Topstep</strong></td>
+<td>IT Support Administrator</td>
+<td>Omaha, NE</td>
+<td>$36-$43/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8bd4354c-67dc-40ce-9672-01f8c237654a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Administrator</td>
+<td><details><summary><strong>2 locations</strong></summary>Chicago, IL<br>Omaha, NE</details></td>
+<td>$36-$43/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/cbc8e23f-0f75-4fdd-a5de-95a7c8dea17d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Senior Manager</td>
+<td><details><summary><strong>3 locations</strong></summary>Chicago, IL<br>Omaha, NE<br>United States</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e581b55b-7cc6-47d4-b4e0-8ede2d27d163?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Universal Technical Resource Services</strong></td>
+<td>Desktop Support Engineer 2 🛂 🇺🇸</td>
+<td>Dover, NJ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1710c2af-c598-4411-8e2a-c95bd7efa00c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Virginia Department of Social Services</strong></td>
+<td>Information Systems Support Specialist 1</td>
+<td>Winchester, VA</td>
+<td>$53k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ddbbd103-3159-41b1-a866-108ee5a732ff?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Windstar Cruises</strong></td>
+<td>Information Technology</td>
+<td>Yellowstone National Park, WY</td>
+<td>$22-$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2767f973-97d9-4c0e-87bf-0ceca4d4c3d3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Information Technology</td>
+<td>Yellowstone National Park, WY</td>
+<td>$22-$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0e03a0d9-872b-45aa-a9be-07af419b7c7f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Wings Credit Union</strong></td>
+<td>IT Field Technician 2</td>
+<td>Apple Valley, MN</td>
+<td>$31-$36/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/5114e80a-e4d5-4205-b990-6069b7ff6c88?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Wipfli</strong></td>
+<td>Technology Services Consultant 2</td>
+<td>Remote in USA</td>
+<td>$66k-$89k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/52b29028-11c7-44a1-9337-5f43f7ed9a95?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>YuJa</strong></td>
+<td>IT Support Technician 🛂</td>
+<td>San Jose, CA</td>
+<td>$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0078dcf2-94fd-4952-953a-f27c049a9ed5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Accenture</strong></td>
+<td>IT Petrotech Support 🛂</td>
+<td>Houston, TX</td>
+<td>$50-$60/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b8fd26f4-1cd5-4127-9db1-2159a4849d32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Accor</strong></td>
+<td>Tech Specialist</td>
+<td>Key Biscayne, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/89b11085-b576-4227-9cbf-f2f1547b130d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Advance Auto Parts</strong></td>
+<td>Bilingual IT Support Specialist 2</td>
+<td>Bolton, ON, Canada</td>
+<td>$55k-$70k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/852adee1-f615-4fde-8efc-2d5a6e4b49c7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Advocate Health</strong></td>
+<td>Tech Support Admin</td>
+<td>Milwaukee, WI</td>
+<td>$25-$38/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9b4b73d2-be40-47b6-9e26-96e784c401c4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Alaska Air Group</strong></td>
+<td>Senior Field Service Specialist</td>
+<td>San Diego, CA</td>
+<td>$109k-$163k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/040943ab-aa4e-4da0-b792-fa0e56e25cf5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -246,14 +582,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>AlTi Global</strong></td>
-<td>Technology Support Engineer</td>
-<td>Wilmington, DE</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8f00d574-957d-4f3d-a303-81178b8a5c05?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>American Public Education</strong></td>
 <td>Technical Support Specialist</td>
 <td>Brooklyn Park, MN</td>
@@ -262,11 +590,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Ashburn Consulting</strong></td>
-<td>IT Asset Technician 🛂 🇺🇸</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$60k-$100k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6b0b5268-e44a-4211-a2ae-47f0c5a4d1b5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Applied Fluid Power</strong></td>
+<td>IT Support Technician 🛂</td>
+<td>Strongsville, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/66c6a8cd-645c-4034-a64f-cb6ca8e8b4bb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Arthrex</strong></td>
+<td>Audio-Visual Integration Technician 1</td>
+<td>Naples, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ac6adce4-b943-46fe-b421-6888b1d87ce9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Badger Meter</strong></td>
+<td>IT Onboarding Specialist</td>
+<td>Milwaukee, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ac4a900f-a0b9-449e-8948-aed232c42637?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -278,11 +622,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Bit by Bit</strong></td>
-<td>Help Desk Engineer Level 1</td>
-<td>Menlo Park, CA</td>
-<td>$30-$34/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>BJC HealthCare</strong></td>
+<td>Field Services Tech Analyst</td>
+<td>Belleville, IL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3d562c5f-8ac5-435b-b7b9-21a5b421e88d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Blackstone</strong></td>
+<td>Unified Communications Engineer</td>
+<td><details><summary><strong>2 locations</strong></summary>Miami, FL<br>New Jersey</details></td>
+<td>$140k-$200k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/95241e4b-7ea6-4d14-8380-bf96ece8ecb9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Unified Communications Engineer</td>
+<td><details><summary><strong>2 locations</strong></summary>Miami, FL<br>New Jersey</details></td>
+<td>$140k-$200k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/87f5155d-d134-47bc-932a-41fb93ed33b0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -291,6 +651,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Charlestown, Boston, MA</td>
 <td>$37-$41/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/3fc409d0-24af-4281-bae0-eb4406bd6443?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Boldyn Networks</strong></td>
+<td>Campus Help Desk Specialist</td>
+<td>Eureka, IL</td>
+<td>$21-$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ae1a9b07-3df7-47d0-b85f-49553a8a06f5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Field Service Representative 1</td>
+<td>Jacksonville, AL</td>
+<td>$25-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/373d0ce2-934f-4114-ba88-f1a7f033a30e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>CACI</strong></td>
+<td>Knowledge Management Analyst</td>
+<td>Reston, VA</td>
+<td>$85k-$178k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c4a81428-bc64-4678-bb2f-ae95cf8c1784?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -318,27 +702,51 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Cell Tech</strong></td>
-<td>Technician/Driver</td>
-<td>Williamsburg, VA</td>
+<td><strong>Charles IT</strong></td>
+<td>Field Service Desk Technician</td>
+<td>Stamford, CT</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5c46971e-47bc-4fee-97b1-c138262efc5a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/67a89638-f301-43f2-af09-daa1b1ef6130?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Service Desk Technician</td>
+<td>Middletown, CT</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6304be19-814e-4ecb-8b3c-3c0ba3e9bb34?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
 <td><strong>Chenega</strong></td>
-<td>Mid-level Help Desk Support Technician</td>
-<td>Crane, IN</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/131f5d17-604f-4015-a8d2-4955957afb6a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Help Desk Manager</td>
+<td>Virginia</td>
+<td>$82k-$105k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/4196ea7f-a726-4bb6-9876-bf62f6fa5f44?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>City of Philadelphia</strong></td>
-<td>Mobile Technician</td>
-<td>Philadelphia, PA</td>
-<td>$50k-$65k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0013f6e2-1c8e-413e-89ac-52ba2b82246e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>↳</td>
+<td>Help Desk Technician</td>
+<td>Remote in USA</td>
+<td>$24-$28/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/08eadc46-66a9-4694-a965-73c381ae54bf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Help Desk Technician</td>
+<td>Virginia</td>
+<td>$22-$25/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/93bcaa2a-2821-4026-8971-5ca16007b3d3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>ChenMed</strong></td>
+<td>Senior Field Support Technician</td>
+<td>Arlington, VA</td>
+<td>$28-$41/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/03d83d48-f569-4950-ae7b-7d2792e61dff?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -350,6 +758,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Cornerstone Detention Products</strong></td>
+<td>Information Technology Support Specialist</td>
+<td>Montgomery, AL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8aa542a6-e7db-4906-87a8-6a19826e05f0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>CrowdStrike</strong></td>
+<td>Senior IT Systems Administrator</td>
+<td>Remote in USA</td>
+<td>$100k-$155k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/927c6346-afe2-452d-9d52-763e2541f9b1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Dana</strong></td>
+<td>IT Field Support</td>
+<td>Napoleon, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4359ecad-e38a-423b-9bf6-b9a4304142c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Darigold</strong></td>
 <td>IT Service Desk Technician</td>
 <td>Sunnyside, WA</td>
@@ -358,19 +790,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>DBM Global</strong></td>
+<td>IT Support Specialist</td>
+<td>Phoenix, AZ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/89275e90-cb50-4c0c-ae38-a3eba2daf41e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Delta Defense</strong></td>
 <td>IT Operations Engineer 🛂</td>
 <td>West Bend, WI</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e5af12e6-fb46-4c77-97e7-3bb9a909ccb5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Manager, Service Reliability &amp; IT Operations 🛂</td>
-<td>West Bend, WI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/7d4ccb7d-c085-48d0-95ac-c8846110a07f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -398,6 +830,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>GadellNet</strong></td>
+<td>Technical Support Engineer 🛂</td>
+<td>Martinsville, IN</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/aa55d353-97d6-44ed-a777-341652dcaf14?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Geeks on Site</strong></td>
+<td>PC Repair Technician</td>
+<td>Ohio</td>
+<td>$35/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a5dad200-205c-4036-8b91-b08d186d459e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>General Dynamics Information Technology</strong></td>
 <td>COMSEC Tier 2 Technical Support Desk Technician 🛂 🇺🇸</td>
 <td>Fort Huachuca, Sierra Vista, AZ</td>
@@ -408,25 +856,17 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <tr>
 <td><strong>GovCIO</strong></td>
 <td>Site Support Engineer 🛂 🇺🇸</td>
+<td>South San Francisco, CA</td>
+<td>$71k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/3bff8702-24f0-4926-bee1-4d05f5408b8a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
 <td>St Paul, MN</td>
 <td>$62k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/aaadbc5b-c740-4bc4-9096-dcc7f326cd4c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>South San Francisco, CA</td>
-<td>$82k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2279e784-8cb2-4062-ab04-38b00e1fc400?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>San Diego, CA</td>
-<td>$82k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1f46d0c3-7fa8-44d9-a491-a2750e4ea2f7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -439,30 +879,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>Portland, OR</td>
-<td>$82k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/794f8cee-fc32-45de-b45c-e3de464c23d2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>San Francisco, CA</td>
-<td>$70k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2468c6c2-c5ba-4827-8451-131863bb84c3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Artesia, NM</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/60e92657-64fe-4c00-a297-faad34bccfdc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Service Desk Agent 🛂 🇺🇸</td>
 <td>Remote in USA</td>
 <td>$27/hr</td>
@@ -470,27 +886,51 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Atlantic City, NJ</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a2b677d7-2d5d-434f-a38c-fc05a5033930?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>San Diego, CA</td>
-<td>$70k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/60863645-4f46-4ebc-a4ab-16c518dbedfa?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td><strong>Honeywell</strong></td>
-<td>Senior IT Customer Support Specialist</td>
-<td>Charlotte, NC</td>
+<td><strong>GrayWolf</strong></td>
+<td>IT Support Specialist</td>
+<td>Phoenix, AZ</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/ffa66bc3-3819-442b-a025-2b200cc53481?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c1737d5e-65cb-4c75-8247-94b982d7204e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>GRUBBRR</strong></td>
+<td>Systems Engineer</td>
+<td>Boca Raton, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/43b0f044-e995-4369-8aed-1b4cbfe14d51?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Harbor IT</strong></td>
+<td>Help Desk 1 Technician</td>
+<td>Graham, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a534e6d0-02f3-4c6d-8ff5-2a7826a122d5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Hudu</strong></td>
+<td>Support Technician</td>
+<td>Grand Junction, CO</td>
+<td>$40k-$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c88422e8-b670-4a5e-821b-2fa8cde7e525?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>iMedia Technology</strong></td>
+<td>IT Support Specialist 🛂 🇺🇸</td>
+<td>Centerville, Barnstable, MA</td>
+<td>$50k-$65k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/aa6a5eaf-2729-49fa-9791-67e7797f0a7b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>iQmetrix</strong></td>
+<td>Junior IT Support Analyst</td>
+<td>Vancouver, BC, Canada</td>
+<td>$55k-$65k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8aa20745-fbe3-4da4-a644-dd965eb2b886?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -502,6 +942,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Johnstone Supply</strong></td>
+<td>IT End User Administrator</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/678bce48-c9b8-440e-b635-fa721902a88f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>KAI Partners</strong></td>
 <td>Help Desk Technician</td>
 <td>Roseville, CA</td>
@@ -510,7 +958,39 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Komatsu</strong></td>
+<td>Senior Desktop Support Technician</td>
+<td>Milwaukee, WI</td>
+<td>$65k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/da1158c3-74bf-4a5b-ac02-8b4990a967a9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Desktop Support Technician</td>
+<td>Lexington, KY</td>
+<td>$60k-$65k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0c8c001c-5470-461d-bce3-5b1d1de7baf4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Desktop Support Technician</td>
+<td>Ripley, TN</td>
+<td>$50k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/021abfc7-f3df-4fc9-9549-85d2c10f4bcc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>LabCorp</strong></td>
+<td>IT Support Specialist</td>
+<td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>Greenville, SC</details></td>
+<td>$22-$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/dcf1c3e9-1bd0-4da3-a91d-d0a0edc6fa36?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>IT Field Support Technician 1 🛂</td>
 <td><details><summary><strong>10 locations</strong></summary>Remote in USA<br>Texas<br>Dallas, TX<br>Nevada<br>Arizona<br>Arkansas<br>Colorado<br>Nebraska<br>Utah<br>Oklahoma</details></td>
 <td>$24/hr</td>
@@ -518,27 +998,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Lippert</strong></td>
-<td>IT Support Specialist 2 🛂</td>
-<td>Eau Claire, WI</td>
+<td><strong>Long View Systems</strong></td>
+<td>Service Desk Team Lead</td>
+<td><details><summary><strong>4 locations</strong></summary>Toronto, ON, Canada<br>Calgary, AB, Canada<br>Edmonton, AB, Canada<br>Vancouver, BC, Canada</details></td>
+<td>$62k-$81k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9a141627-fe50-4e41-b5ca-57b4f17b996d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Machado</strong></td>
+<td>Senior IT Support Engineer</td>
+<td>Worcester, MA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b1907643-628a-4758-b099-c49b6d5b17e2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/abeefc03-6567-4e1e-a5f8-2ae66f7360e5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Longbridge Financial</strong></td>
-<td>IT Service Desk Technician 2</td>
-<td>Paramus, NJ</td>
-<td>$50k-$65k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/61a907eb-0356-453f-a39f-062b242ce483?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Magna</strong></td>
+<td>Senior IT Technician</td>
+<td>Mississauga, ON, Canada</td>
+<td>$60k-$75k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/86edf4cc-636f-40e6-80d5-7794667fa093?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>IT Service Desk Technician 2</td>
-<td>Houston, TX</td>
-<td>$50k-$65k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1a451da8-e84f-4fdd-9ad1-8500bbc841e6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>ManTech</strong></td>
+<td>Cloud Support Engineer 🛂</td>
+<td>Tysons, VA</td>
+<td>$97k-$162k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fe0a7e6c-4641-4d19-bdc6-e8b9d23ca306?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -567,6 +1055,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>Metropolitan Washington Airports Authority</strong></td>
+<td>Deskside Specialist</td>
+<td><details><summary><strong>3 locations</strong></summary>Arlington County, Arlington, VA<br>Virginia<br>Dulles, VA</details></td>
+<td>$33-$46/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ed2a5349-0ca8-465d-8092-f88d83ef775b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>IT Support Services Supervisor</td>
 <td><details><summary><strong>2 locations</strong></summary>Washington, VA<br>Dulles, VA</details></td>
 <td>$95k-$137k/yr</td>
@@ -574,11 +1070,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>MIS Solutions</strong></td>
-<td>Field IT Support Technician</td>
-<td>Suwanee, GA</td>
+<td><strong>MyMichigan Health</strong></td>
+<td>Device Support Technician 2</td>
+<td>Midland, MI</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/50271be8-2ba6-44c7-add2-7e786473ac9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b7c56fa3-733e-497b-9416-342cdbcec810?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>New Charter Technologies</strong></td>
+<td>Field Support Engineer Tier 1</td>
+<td>Woburn, MA</td>
+<td>$60k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/feb46c41-7e90-48ab-a6f4-e602518d3794?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -622,6 +1126,46 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Oak Valley Health</strong></td>
+<td>Systems Analyst</td>
+<td>Markham, ON, Canada</td>
+<td>$41-$50/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8bf62f5f-ae65-47ca-a76f-2b332bcc9e2f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Orange County Public Schools</strong></td>
+<td>Technical Support</td>
+<td>Orlando, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d5987d44-26f6-46b1-849c-0866d79437cf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Orion</strong></td>
+<td>Service Desk Technician Lead</td>
+<td>Omaha, NE</td>
+<td>$31-$46/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/09a90b15-5dc6-4916-a7de-cfc93182030a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>OunceIT</strong></td>
+<td>Support Technician</td>
+<td>Natick, MA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/dbdd74f8-ad6f-4458-831f-463d30aef0b8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>PACS Services</strong></td>
+<td>IT Support Tier 1</td>
+<td>Salt Lake City, UT</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a26fa517-4d01-4c7a-a3b7-43f42aba4333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Parametrix</strong></td>
 <td>Systems Administrator 1 🛂</td>
 <td>Puyallup, WA</td>
@@ -630,11 +1174,59 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Perry Homes</strong></td>
-<td>IT Support Specialist 2</td>
-<td>Austin, TX</td>
+<td><strong>Peoples Bank and Trust</strong></td>
+<td>Senior Information Technology Support Specialist</td>
+<td>McPherson, KS</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4793cfdc-e148-4e31-8e10-fe8e6147aca6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e86452d5-71cc-49f5-b4df-7175717cd26c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>PeopleSharp</strong></td>
+<td>IT Support Administrator</td>
+<td>Trappe, PA</td>
+<td>$62k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ceeff0aa-d4eb-42fd-9a89-407527741c74?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Peraton</strong></td>
+<td>IT Specialist 🛂</td>
+<td>Colorado Springs, CO</td>
+<td>$66k-$106k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/68f4eda8-b9eb-4759-9e3b-1d7e32353647?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Perion Network</strong></td>
+<td>Help Desk Support Agent</td>
+<td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>Remote in Canada</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8abc5c17-0c06-4e35-a7b1-efea90a96854?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Piper Sandler</strong></td>
+<td>Trading Floor Specialist</td>
+<td>Greenwich, CT</td>
+<td>$130k-$170k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/7b33a37d-5ad4-4c39-9aea-a55bef453ef8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Portfolio BI</strong></td>
+<td>Senior Systems / Field Engineer</td>
+<td>New York, NY</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3bfc09fc-134a-4cc1-9a97-b5557872cd6b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>QTS</strong></td>
+<td>Enterprise IT Support Engineer 1 🛂 🇺🇸</td>
+<td>Ashburn, VA</td>
+<td>$72k-$110k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e7a93da3-1569-4394-9f03-83e194d4a0e4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -646,27 +1238,51 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>SAIC</strong></td>
-<td>Field Logistics Technician 🛂 🇺🇸</td>
-<td>Huntsville, AL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/3a6440e7-86f4-4a86-bd13-04ad9af48980?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td><strong>Sandy Hook Promise</strong></td>
-<td>Associate Manager</td>
-<td>Miami Gardens, FL</td>
-<td>$56k-$66k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4155d048-a500-4b4e-a7e3-6d8eb9b337e9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>Schneider Electric</strong></td>
 <td>Senior Assistant 1, IT Support</td>
 <td>Monterrey, Nuevo Leon, Mexico</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/9e338d5f-9f57-4f36-a75f-8b9c96cb26fd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Seacoast Bank</strong></td>
+<td>Support Engineer 1</td>
+<td>Stuart, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/fe862c63-0c40-41ba-b4c5-600064c2b1a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Simpson Thacher &amp; Bartlett</strong></td>
+<td>Senior Office Technology Support Analyst 🛂</td>
+<td>Dallas, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/792210c8-3544-4c49-9beb-b6303535f2ea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Soleo Health</strong></td>
+<td>IT Hardware &amp; Asset Management Technician</td>
+<td>Dublin, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c6680cda-f9bd-4440-8299-6a2764ad878e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Solvere One/HouseCall</strong></td>
+<td>Help Desk Technician</td>
+<td>Dulles, VA</td>
+<td>$75k-$90k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8fcb263c-fb3c-489d-b8a7-4da335ae0ec6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Help Desk Technician</td>
+<td>Dulles, VA</td>
+<td>$60k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/00e28ef9-d477-40c3-a76a-dea4e9c1ece5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -678,6 +1294,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Starz</strong></td>
+<td>Senior IT Client Support Engineer</td>
+<td>Greenwood Village, CO</td>
+<td>$104k-$159k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b031775d-cb4a-4fc0-8005-a0341aeb55b4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Terrestrial Energy</strong></td>
 <td>IT Support Engineer 🛂 🇺🇸</td>
 <td>Charlotte, NC</td>
@@ -686,11 +1310,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>The Scalo Companies</strong></td>
-<td>IT Help Desk Technician</td>
-<td>Pittsburgh, PA</td>
+<td><strong>Tesla</strong></td>
+<td>Desktop Support Technician</td>
+<td>Palo Alto, CA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/fa9149ad-2dd0-47cd-a619-b0d391ba1455?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8482bb22-473a-4727-8da9-8a1e7226b024?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -699,6 +1323,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Beverly Hills, CA</td>
 <td>$11k-$145k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/3858069f-9679-4b83-9042-8c1ef90ec86b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Tractor Supply</strong></td>
+<td>Team Member</td>
+<td>Brentwood, TN</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4276aab3-94df-4f81-8c1a-b7c4f8845f57?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -718,11 +1350,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Unisys</strong></td>
+<td>PC Deskside Support</td>
+<td>Tarrytown, NY</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/80afb690-cbc5-4cc6-ad7c-16464f5ece40?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>UT Southwestern Medical Center</strong></td>
 <td>Software Systems Specialist 1</td>
 <td>Dallas, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a1d21d9d-9499-426a-a774-f077978da872?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Utilities One</strong></td>
+<td>IT Support Coordinator</td>
+<td>Moorestown, NJ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1ea6ccc9-4b9b-4fc4-8606-0ba1d10c63fc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>VulcanForms</strong></td>
+<td>IT Support Technician</td>
+<td>Devens, MA</td>
+<td>$22-$42/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/92a6842a-9d90-487a-ac1d-2c4a52e3d5ed?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -734,11 +1390,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Wipfli</strong></td>
+<td>Technology Services Consultant 2</td>
+<td><details><summary><strong>2 locations</strong></summary>Los Angeles, CA<br>Irvine, CA</details></td>
+<td>$66k-$99k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/276262a6-779a-4699-9447-d8204e27d7a7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Woven</strong></td>
 <td>Technical Analyst 2</td>
 <td>Ann Arbor, MI</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/0aa4c699-2d87-4a16-aab5-b7331639107d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>WVU Medicine</strong></td>
+<td>Associate Help Desk Technician</td>
+<td>Morgantown, WV</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/0de8ce2b-d383-426f-925a-89476b68cfa2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -774,6 +1446,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
+<td><strong>Adventist HealthCare</strong></td>
+<td>LAN Technician I</td>
+<td><details><summary><strong>8 locations</strong></summary>Rockville, MD<br>Adelphi, MD<br>Fort Washington, MD<br>Hyattsville, MD<br>Riverdale Park, MD<br>Gaithersburg, MD<br>Greenbelt, MD<br>Silver Spring, MD</details></td>
+<td>$53k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8436dd36-2702-4196-bb73-77e2f7a07031?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
 <td><strong>Advocate Health</strong></td>
 <td>IT Clinical Service Support Analyst</td>
 <td>Remote in USA</td>
@@ -782,11 +1462,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>AlixPartners</strong></td>
-<td>Service Desk Engineer</td>
-<td>New York, NY</td>
-<td>$31-$38/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/993eb880-c760-4b1c-b7df-23f36a9576ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Albertsons</strong></td>
+<td>IT Service &amp; Delivery Technician 3</td>
+<td><details><summary><strong>5 locations</strong></summary>Cottage Grove, OR<br>Albany, OR<br>Springfield, OR<br>Corvallis, OR<br>Eugene, OR</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b7919bd3-08fd-4f0b-921e-8ad339163ea0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>AlTi Global</strong></td>
+<td>Technology Support Engineer</td>
+<td>Wilmington, DE</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8f00d574-957d-4f3d-a303-81178b8a5c05?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -806,14 +1494,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>ArcelorMittal</strong></td>
-<td>IT Support Specialist</td>
-<td>Calvert, AL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/1c6b2b7a-4a33-401e-a07b-e0cd42123bb9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Arizona State University Enterprise Partners</strong></td>
 <td>Platform Support Analyst 2</td>
 <td>Scottsdale, AZ</td>
@@ -822,11 +1502,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Astrion</strong></td>
-<td>Journeyman Network and Computer Systems Administrator 🛂</td>
-<td>Eglin AFB, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/95f0814e-b621-43af-9677-e1b7a7cc18c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Ashburn Consulting</strong></td>
+<td>IT Asset Technician 🛂 🇺🇸</td>
+<td>Arlington County, Arlington, VA</td>
+<td>$60k-$100k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6b0b5268-e44a-4211-a2ae-47f0c5a4d1b5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -862,6 +1542,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
+<td><strong>Bit by Bit</strong></td>
+<td>Help Desk Engineer Level 1</td>
+<td>Menlo Park, CA</td>
+<td>$30-$34/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
 <td><strong>C&amp;S Wholesale Grocers</strong></td>
 <td>Digital Workplace Technician</td>
 <td>Sheboygan, WI</td>
@@ -870,19 +1558,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Canary Systems</strong></td>
-<td>Platform Services Team Lead</td>
-<td>Tucson, AZ</td>
+<td><strong>Cell Tech</strong></td>
+<td>Technician/Driver</td>
+<td>Williamsburg, VA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8d0a65eb-87a8-43ba-9adc-7c39bdc7d37c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5c46971e-47bc-4fee-97b1-c138262efc5a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Chugach Government Solutions</strong></td>
-<td>MIS Administrator</td>
-<td>Cleveland, OH</td>
+<td><strong>Chenega</strong></td>
+<td>Mid-level Help Desk Support Technician</td>
+<td>Crane, IN</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a8edce51-c844-4c7d-a9c1-2780f2473fdd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/131f5d17-604f-4015-a8d2-4955957afb6a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -891,6 +1579,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Baltimore, MD</td>
 <td>$74k-$119k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f076e6a1-a036-4133-875f-5446bf5f5962?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>City of Philadelphia</strong></td>
+<td>Mobile Technician</td>
+<td>Philadelphia, PA</td>
+<td>$50k-$65k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0013f6e2-1c8e-413e-89ac-52ba2b82246e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -910,27 +1606,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Concentra</strong></td>
-<td>Solutions Specialist 1</td>
-<td>Addison, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5ba498ca-b64e-4667-9e4f-953cdb767645?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Covan Group</strong></td>
 <td>Information Technology Systems &amp; Support Technician</td>
 <td>United States</td>
 <td>$66k-$98k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/7912d9ed-d913-4d10-9c9f-b93826fe2db6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>CVS Health</strong></td>
-<td>Technical Support Representative</td>
-<td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>Rhode Island</details></td>
-<td>$17-$34/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6f567b5f-f201-4972-833c-71b28b6520da?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -942,19 +1622,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
+<td><strong>Delta Defense</strong></td>
+<td>Senior Manager, Service Reliability &amp; IT Operations 🛂</td>
+<td>West Bend, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/7d4ccb7d-c085-48d0-95ac-c8846110a07f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
 <td><strong>Devereux Advanced Behavioral Health</strong></td>
 <td>Information Systems Lead</td>
 <td>Phoenix, AZ</td>
 <td>$60k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/708fd7d4-1062-43cf-aba5-ddcedfe0c225?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>Doma</strong></td>
-<td>IT Specialist</td>
-<td>Remote in USA</td>
-<td>$27-$32/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e58c1ada-c171-484a-8805-a4319628e49e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1006,14 +1686,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>PC Repair Technician</td>
-<td>Darien, CT</td>
-<td>$35/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/848c6d53-8ffc-47dd-ad31-d4cc28e3e10f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>General Dynamics Information Technology</strong></td>
 <td>Help Desk Technician 2 🛂 🇺🇸</td>
 <td>San Antonio, TX</td>
@@ -1031,6 +1703,62 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>GovCIO</strong></td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>South San Francisco, CA</td>
+<td>$82k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2279e784-8cb2-4062-ab04-38b00e1fc400?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>San Diego, CA</td>
+<td>$82k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1f46d0c3-7fa8-44d9-a491-a2750e4ea2f7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>Portland, OR</td>
+<td>$82k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/794f8cee-fc32-45de-b45c-e3de464c23d2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>San Francisco, CA</td>
+<td>$70k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2468c6c2-c5ba-4827-8451-131863bb84c3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Artesia, NM</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/60e92657-64fe-4c00-a297-faad34bccfdc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Atlantic City, NJ</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a2b677d7-2d5d-434f-a38c-fc05a5033930?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>San Diego, CA</td>
+<td>$70k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/60863645-4f46-4ebc-a4ab-16c518dbedfa?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Site Support Engineer 🛂 🇺🇸</td>
 <td>Morrisville, NC</td>
 <td>$62k-$75k/yr</td>
@@ -1046,11 +1774,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>INflow Federal</strong></td>
-<td>AV/VTC Technician 🛂 🇺🇸</td>
-<td>Springfield, VA</td>
-<td>$90k-$130k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/443cb824-3d50-41e8-b2d7-b2b9ea8140ef?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Honeywell</strong></td>
+<td>Senior IT Customer Support Specialist</td>
+<td>Charlotte, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ffa66bc3-3819-442b-a025-2b200cc53481?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Hyundai Autoever America</strong></td>
+<td>Technician 1</td>
+<td>Montgomery, AL</td>
+<td>$19-$25/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/326c4a06-1bb0-4dd2-a15b-510b8b3e8e35?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1059,14 +1795,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Playa Vista, Los Angeles, CA</td>
 <td>$85k-$130k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/ecd89600-34e4-4b35-aae1-fd6be1db37a3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>JCS Solutions</strong></td>
-<td>Tier 3 Service Desk Engineer 🛂 🇺🇸</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$85k-$128k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/df81ca7d-e59f-40d2-b2ad-82827b427abf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1118,19 +1846,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
+<td><strong>Lippert</strong></td>
+<td>IT Support Specialist 2 🛂</td>
+<td>Eau Claire, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b1907643-628a-4758-b099-c49b6d5b17e2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Longbridge Financial</strong></td>
+<td>IT Service Desk Technician 2</td>
+<td>Paramus, NJ</td>
+<td>$50k-$65k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/61a907eb-0356-453f-a39f-062b242ce483?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Service Desk Technician 2</td>
+<td>Houston, TX</td>
+<td>$50k-$65k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1a451da8-e84f-4fdd-9ad1-8500bbc841e6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
 <td><strong>ManTech</strong></td>
 <td>Manager, Technical Support</td>
 <td>Herndon, VA</td>
 <td>$145k-$261k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6293fd25-22ef-4d0f-90bc-f0cdef941b49?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Installation Technician 🛂</td>
-<td>Chantilly, VA</td>
-<td>$76k-$126k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0a98be1c-db16-49bc-a0a7-2aec6f8fa734?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1150,18 +1894,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Network &amp; Desktop Technician</td>
-<td>Chula Vista, CA</td>
-<td>$31/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/04e7c15f-2bb2-4645-8132-0fb4045fc064?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Marvell</strong></td>
-<td>Global Service Delivery Professional 2</td>
-<td>Austin, TX</td>
-<td>$72k-$107k/yr</td>
+<td>Global Service Delivery Professional 2 🛂</td>
+<td>Westborough, MA</td>
+<td>$80k-$119k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9a7ee2ad-f58d-4d3a-a1c8-12fea95fa8c4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
@@ -1198,11 +1934,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>NewsBreak</strong></td>
-<td>IT &amp; Internal Systems Engineer</td>
-<td>Mountain View, CA</td>
-<td>$135k-$170k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/34d85772-05ca-496e-9b05-e7d9f3e5df12?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>MIS Solutions</strong></td>
+<td>Field IT Support Technician</td>
+<td>Suwanee, GA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/50271be8-2ba6-44c7-add2-7e786473ac9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1286,22 +2022,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Oracle</strong></td>
-<td>Principal Executive IT Support Engineer</td>
-<td>Nashville, TN</td>
-<td>$69k-$148k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/60f9abf2-5a71-49ef-a519-5693c376f72b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Principal Executive IT Support Engineer</td>
-<td>Nashville, TN</td>
-<td>$69k-$148k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e14fb810-73b0-45f4-b9a6-abf2c87b9889?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Oregon State Government</strong></td>
 <td>Technical Support Analyst 🛂</td>
 <td>Salem, OR</td>
@@ -1315,14 +2035,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Remote in USA</td>
 <td>$46k-$64k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/66f49782-6d8a-48f6-96a3-b26a7e492ad4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>Pearson</strong></td>
-<td>Technology Support Specialist</td>
-<td>Durham, NC</td>
-<td>$70k-$78k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d76c91c0-ef9b-4a82-a6f8-32fa36cec794?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1342,11 +2054,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Peraton</strong></td>
-<td>Customer Support Specialist 🛂 🇺🇸</td>
-<td>Sterling, VA</td>
-<td>$51k-$82k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/64700853-0b34-4c39-868e-2c386ff2a893?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Perry Homes</strong></td>
+<td>IT Support Specialist 2</td>
+<td>Austin, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4793cfdc-e148-4e31-8e10-fe8e6147aca6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1366,22 +2078,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>PSI CRO</strong></td>
-<td>IT Support Manager 🛂</td>
-<td>King of Prussia, PA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/16ecb31c-fcf6-446e-ac58-1bd66c8a1d55?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Support Manager 🛂</td>
-<td>Durham, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9bd9eacf-466b-46f7-8c61-5bf0873c978a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>QTS</strong></td>
 <td>OSC Technical Customer Service Representative 🛂 🇺🇸</td>
 <td><details><summary><strong>2 locations</strong></summary>Suwanee, GA<br>Atlanta, GA</details></td>
@@ -1398,35 +2094,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Revolutional</strong></td>
-<td>Technical Support Analyst 🛂</td>
-<td>Washington, DC</td>
-<td>$80k-$95k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/87478f74-6635-47a4-a36b-2f33ddacfa07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>Saginaw Intermediate School District</strong></td>
-<td>Technical Support Specialist</td>
-<td>Saginaw, MI</td>
-<td>$22-$26/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ac1da40b-dcae-4e54-ad2d-311220b9b592?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>SAIC</strong></td>
-<td>Technical Support 3 Technician 🛂 🇺🇸</td>
-<td>Rochester, NY</td>
+<td>Field Logistics Technician 🛂 🇺🇸</td>
+<td>Huntsville, AL</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/6a4592dd-5cb4-4a2f-bbd4-f780d1a3e153?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3a6440e7-86f4-4a86-bd13-04ad9af48980?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Walk-Up Support Technician</td>
-<td>Carrollton, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/6400270a-802b-46b3-b6eb-50541c4fe68a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Sandy Hook Promise</strong></td>
+<td>Associate Manager</td>
+<td>Miami Gardens, FL</td>
+<td>$56k-$66k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/4155d048-a500-4b4e-a7e3-6d8eb9b337e9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1462,30 +2142,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Stifel</strong></td>
-<td>Information Technology Associate 2-Service Desk-Alt Sched</td>
-<td>St. Louis, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5018b338-25d1-407f-bef1-97eb2b3e6793?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Associate II-Service Desk-Alt Sched</td>
-<td>St. Louis, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/f5e807cb-76c3-486a-9470-292fbe6a2659?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Associate II-Service Desk-Alt Sched</td>
-<td>St. Louis, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/06bc9403-8cd2-4276-b4d8-1b4ecc9f5b5a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Stäubli</strong></td>
 <td>Technical Services Administrator</td>
 <td>Windsor, CA</td>
@@ -1499,6 +2155,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Burbank, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/54118094-b3fc-4c79-9d06-da8e57d182c7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>The Scalo Companies</strong></td>
+<td>IT Help Desk Technician</td>
+<td>Pittsburgh, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/fa9149ad-2dd0-47cd-a619-b0d391ba1455?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1555,14 +2219,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Charlotte, NC</td>
 <td>$70k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/ac17099f-9898-4744-bc45-a39f2deaaed1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>VTG</strong></td>
-<td>IT Help Desk Engineer 🛂</td>
-<td>Chantilly, VA</td>
-<td>$105k-$115k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a66a0749-2de9-4420-b049-db238ff39392?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -1630,11 +2286,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Alcami</strong></td>
-<td>Desktop Engineer</td>
-<td>Charleston, SC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/c7ab2dac-9381-486b-9501-fba09359f512?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>AlixPartners</strong></td>
+<td>Service Desk Engineer</td>
+<td>New York, NY</td>
+<td>$31-$38/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/993eb880-c760-4b1c-b7df-23f36a9576ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1662,11 +2318,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>ArcelorMittal</strong></td>
+<td>IT Support Specialist</td>
+<td>Calvert, AL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1c6b2b7a-4a33-401e-a07b-e0cd42123bb9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>AstraZeneca</strong></td>
 <td>IT Service Support Senior Analyst</td>
 <td>Gaithersburg, MD</td>
 <td>$96k-$145k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/3651dcb3-bc6e-4c62-9e1d-e7fdb5a52fea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Astrion</strong></td>
+<td>Journeyman Network and Computer Systems Administrator 🛂</td>
+<td>Eglin AFB, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/95f0814e-b621-43af-9677-e1b7a7cc18c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1678,14 +2350,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Burris Logistics</strong></td>
-<td>Response &amp; Resolution Technician 1</td>
-<td>Milford, DE</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/98b9510e-0387-4db9-89e2-a9525d99a9cb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
 <td><strong>CACI</strong></td>
 <td>Mission IT Operator 🛂</td>
 <td>Denver, CO</td>
@@ -1694,11 +2358,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Canary Systems</strong></td>
+<td>Platform Services Team Lead</td>
+<td>Tucson, AZ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8d0a65eb-87a8-43ba-9adc-7c39bdc7d37c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>Carollo Engineers</strong></td>
 <td>Information Technology Support Technician</td>
 <td>Dallas, TX</td>
 <td>$35-$40/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/eaa9b1c4-4adb-4f94-86ef-43a119f77fb0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Chugach Government Solutions</strong></td>
+<td>MIS Administrator</td>
+<td>Cleveland, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a8edce51-c844-4c7d-a9c1-2780f2473fdd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1750,6 +2430,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Concentra</strong></td>
+<td>Solutions Specialist 1</td>
+<td>Addison, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5ba498ca-b64e-4667-9e4f-953cdb767645?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>Cooper Standard</strong></td>
 <td>Plant Lead</td>
 <td><details><summary><strong>2 locations</strong></summary>Oscoda Twp, MI<br>Gaylord, MI</details></td>
@@ -1763,14 +2451,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>San Leandro, CA</td>
 <td>$85k-$95k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/4834bb7a-ce16-4d7f-b2e0-c5f077d93798?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>CYCSF</strong></td>
-<td>IT Specialist</td>
-<td>San Francisco, CA</td>
-<td>$32-$36/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/72786d8c-5d24-41ec-9076-c982de577fd7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1806,6 +2486,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Doma</strong></td>
+<td>IT Specialist</td>
+<td>Remote in USA</td>
+<td>$27-$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e58c1ada-c171-484a-8805-a4319628e49e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>Doyon</strong></td>
 <td>End User Support Technician Tier 2</td>
 <td>Washington, DC</td>
@@ -1830,14 +2518,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Endsight</strong></td>
-<td>IT Help Desk Engineer</td>
-<td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>Napa, CA</details></td>
-<td>$34-$43/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fffe8f98-811a-464d-9a79-404dd569b9de?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
 <td><strong>Enterprise Bank &amp; Trust</strong></td>
 <td>System Support Specialist 1</td>
 <td>Santa Fe, NM</td>
@@ -1859,6 +2539,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>2 locations</strong></summary>Saint-Laurent, Montreal, QC, Canada<br>Terrebonne, QC, Canada</details></td>
 <td>$62k-$68k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/2a8fecdb-3a65-4c40-b0f9-6bcec52b6e81?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Geeks on Site</strong></td>
+<td>PC Repair Technician</td>
+<td>Darien, CT</td>
+<td>$35/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/848c6d53-8ffc-47dd-ad31-d4cc28e3e10f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1907,14 +2595,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Fort Myers, FL</td>
 <td>$62k-$72k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/42c93919-1b50-4f89-a56b-3f0e628fa423?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/f59af410-3f55-440d-83d1-11eb3000e913?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -1974,14 +2654,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>IGEL Technology</strong></td>
-<td>IT Service Desk Specialist</td>
-<td>Fort Lauderdale, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9f2c51bb-26ff-4fe9-b85d-c23c0eab9a54?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
 <td><strong>Impulse Space</strong></td>
 <td>Senior Service Delivery Analyst</td>
 <td>Redondo Beach, CA</td>
@@ -1990,11 +2662,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>In-Telecom</strong></td>
-<td>Field Service Technician</td>
-<td><details><summary><strong>2 locations</strong></summary>Texas<br>Louisiana</details></td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d5a9aee9-8c01-44cc-acb8-a923a6d7ee81?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>INflow Federal</strong></td>
+<td>AV/VTC Technician 🛂 🇺🇸</td>
+<td>Springfield, VA</td>
+<td>$90k-$130k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/443cb824-3d50-41e8-b2d7-b2b9ea8140ef?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2022,19 +2694,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Interlink Cloud Advisors</strong></td>
-<td>Tier 1 IT Support Consultant</td>
-<td>Mason, OH</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b0c5c9c3-acb6-4315-ba26-913e27765993?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>IronArch Technology</strong></td>
-<td>PC Technician</td>
-<td>Charleston, SC</td>
-<td>$27-$35/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b5cd3241-fc92-480c-892b-5b6d38228ac7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>JCS Solutions</strong></td>
+<td>Tier 3 Service Desk Engineer 🛂 🇺🇸</td>
+<td>Arlington County, Arlington, VA</td>
+<td>$85k-$128k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/df81ca7d-e59f-40d2-b2ad-82827b427abf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2051,30 +2715,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Lebanon, PA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/2e1e23bc-5c89-4d1c-ad38-325727257fa2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Kronospan</strong></td>
-<td>IT Systems Technician Level 1</td>
-<td>Simsboro, LA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/cb5351c9-76fe-4a52-8261-6ec3cfc3eca8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Systems Technician Level 1</td>
-<td>Simsboro, LA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/822ab385-b1a3-47db-9da8-3231563b820d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Lalamove</strong></td>
-<td>Application Support Engineer</td>
-<td>New York, NY</td>
-<td>$70k-$100k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/61446655-00b6-40fa-b2a2-e96c9c4497db?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2119,6 +2759,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>ManTech</strong></td>
+<td>Installation Technician 🛂</td>
+<td>Chantilly, VA</td>
+<td>$76k-$126k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0a98be1c-db16-49bc-a0a7-2aec6f8fa734?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Enterprise Service Desk Remote Support Technician 🛂</td>
 <td>Doral, FL</td>
 <td></td>
@@ -2131,6 +2779,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Nellis AFB, NV</td>
 <td>$54k-$91k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/99b89a07-e73f-401a-9c82-afdcdc448638?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Marriott International</strong></td>
+<td>Network &amp; Desktop Technician</td>
+<td>Chula Vista, CA</td>
+<td>$31/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/04e7c15f-2bb2-4645-8132-0fb4045fc064?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2190,6 +2846,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>NewsBreak</strong></td>
+<td>IT &amp; Internal Systems Engineer</td>
+<td>Mountain View, CA</td>
+<td>$135k-$170k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/34d85772-05ca-496e-9b05-e7d9f3e5df12?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>NinjaOne</strong></td>
 <td>Senior Manager 🛂</td>
 <td>Austin, TX</td>
@@ -2211,6 +2875,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>New York, NY</td>
 <td>$80k-$83k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b89addff-b91c-4c2b-b451-aa7941317a20?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Oracle</strong></td>
+<td>Principal Executive IT Support Engineer</td>
+<td>Nashville, TN</td>
+<td>$69k-$148k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/60f9abf2-5a71-49ef-a519-5693c376f72b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Principal Executive IT Support Engineer</td>
+<td>Nashville, TN</td>
+<td>$69k-$148k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e14fb810-73b0-45f4-b9a6-abf2c87b9889?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2238,11 +2918,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Penske</strong></td>
-<td>IT Service Desk Technician 1</td>
-<td><details><summary><strong>2 locations</strong></summary>Tampa, FL<br>Reading, PA</details></td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5b3f43e7-1d50-49e6-a950-fa1a1a503ca9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Pearson</strong></td>
+<td>Technology Support Specialist</td>
+<td>Durham, NC</td>
+<td>$70k-$78k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d76c91c0-ef9b-4a82-a6f8-32fa36cec794?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2250,15 +2930,15 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Customer Support Specialist 🛂 🇺🇸</td>
 <td>Sterling, VA</td>
 <td>$51k-$82k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b38f77f1-6e4e-4935-8086-96c3f19d8461?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/64700853-0b34-4c39-868e-2c386ff2a893?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
 <td>↳</td>
-<td>IT Specialist 🛂</td>
-<td>Colorado Springs, CO</td>
-<td>$66k-$106k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/cbb9f013-4b76-463c-8f3e-1c9f65913ddf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Customer Support Specialist 🛂 🇺🇸</td>
+<td>Sterling, VA</td>
+<td>$51k-$82k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b38f77f1-6e4e-4935-8086-96c3f19d8461?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2278,11 +2958,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>RDO Equipment Co.</strong></td>
-<td>IT Service Desk Analyst 🛂</td>
-<td>Fargo, ND</td>
+<td><strong>PSI CRO</strong></td>
+<td>IT Support Manager 🛂</td>
+<td>King of Prussia, PA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/0427dc40-1c15-4562-b685-0987d7236a45?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/16ecb31c-fcf6-446e-ac58-1bd66c8a1d55?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Manager 🛂</td>
+<td>Durham, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/9bd9eacf-466b-46f7-8c61-5bf0873c978a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2294,7 +2982,39 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Revolutional</strong></td>
+<td>Technical Support Analyst 🛂</td>
+<td>Washington, DC</td>
+<td>$80k-$95k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/87478f74-6635-47a4-a36b-2f33ddacfa07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Saginaw Intermediate School District</strong></td>
+<td>Technical Support Specialist</td>
+<td>Saginaw, MI</td>
+<td>$22-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ac1da40b-dcae-4e54-ad2d-311220b9b592?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>SAIC</strong></td>
+<td>Technical Support 3 Technician 🛂 🇺🇸</td>
+<td>Rochester, NY</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6a4592dd-5cb4-4a2f-bbd4-f780d1a3e153?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Walk-Up Support Technician 🛂 🇺🇸</td>
+<td>Carrollton, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6400270a-802b-46b3-b6eb-50541c4fe68a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Deskside Support Technician 🛂 🇺🇸</td>
 <td>Washington, DC</td>
 <td></td>
@@ -2307,30 +3027,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Scott AFB, IL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/cf18480e-9454-4681-be2a-a41e2709aa81?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Service Desk Agent 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4ede0f7e-0dd6-43db-819b-963000691c2d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Enterprise Operations Manager 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/e688fa10-a08e-400a-a428-bda688968aa4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Sandbox VR</strong></td>
-<td>Senior Technical Support Specialist</td>
-<td>Vancouver, BC, Canada</td>
-<td>$100k-$120k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/59340d72-a2cd-423b-b7da-4b353a1eafbf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2350,27 +3046,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>ShipMonk</strong></td>
-<td>IT Support Lead</td>
-<td>Pittston, PA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/c0778def-f6cf-42d9-b5dd-8508f5265359?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
 <td><strong>Sikich</strong></td>
 <td>Support Analyst</td>
 <td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>United States</details></td>
 <td>$20-$40/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/849e0101-1797-47ba-8fad-7e4efaab2641?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>SK hynix</strong></td>
-<td>IT Support Specialist</td>
-<td>San Jose, CA</td>
-<td>$80k-$110k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6bacae35-327c-4050-951c-6f6749740d07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2398,51 +3078,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Stifel</strong></td>
+<td>Information Technology Associate 2-Service Desk-Alt Sched</td>
+<td>St. Louis, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5018b338-25d1-407f-bef1-97eb2b3e6793?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Associate II-Service Desk-Alt Sched</td>
+<td>St. Louis, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/f5e807cb-76c3-486a-9470-292fbe6a2659?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Associate II-Service Desk-Alt Sched</td>
+<td>St. Louis, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/06bc9403-8cd2-4276-b4d8-1b4ecc9f5b5a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>SWBC</strong></td>
 <td>PC Technician</td>
 <td>San Antonio, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/b7e68010-5357-4027-864b-74f59b956bc5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>TEHORA</strong></td>
-<td>Computer Technician</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/0cfb664a-12b1-4681-b55e-4810bedbb6ed?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Technicien en informatique</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/82a1d7b7-c105-4a5b-a889-4d7780188f70?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Junior IT Support Technician</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/003d6c5f-7718-4b23-8fce-6d8ba6866b7c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Troon</strong></td>
-<td>System Technician 2</td>
-<td>Scottsdale, AZ</td>
-<td>$52k-$60k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/bd7dc065-5bd6-4445-b8a4-37ef78870c59?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>System Technician 1</td>
-<td>Scottsdale, AZ</td>
-<td>$23-$26/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/58bc2eea-e541-49a0-a554-1df8b989d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2502,6 +3166,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>VTG</strong></td>
+<td>IT Help Desk Engineer 🛂</td>
+<td>Chantilly, VA</td>
+<td>$105k-$115k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a66a0749-2de9-4420-b049-db238ff39392?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
 <td><strong>Wake County Public School System</strong></td>
 <td>Instructional Support Technician</td>
 <td>Cary, NC</td>
@@ -2518,35 +3190,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Windstar Cruises</strong></td>
-<td>IT Technician 2</td>
-<td>Columbia Falls, MT</td>
-<td>$24/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/92af550b-7570-4c8d-8e80-ac08f684999e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
 <td><strong>Woolpert</strong></td>
 <td>Global Director, Service Desk 🛂</td>
 <td>Remote in USA</td>
 <td>$139k-$174k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/49e474b3-036e-40a3-b52f-dbe7cc1bc897?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>WorldStrides</strong></td>
-<td>Service Desk Analyst 2 🛂</td>
-<td>Charlottesville, VA</td>
-<td>$49k-$62k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e187d4a4-7b2f-4630-b9cc-07bed78e1e2a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Xanterra Travel Collection</strong></td>
-<td>IT Technician 2</td>
-<td>Columbia Falls, MT</td>
-<td>$24/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/5f72fcfc-28b8-423b-bb32-042a66575dd3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -2582,6 +3230,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>Alcami</strong></td>
+<td>Desktop Engineer</td>
+<td>Charleston, SC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c7ab2dac-9381-486b-9501-fba09359f512?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>AMCA</strong></td>
+<td>Senior Systems Administrator/IT Generalist</td>
+<td>El Segundo, CA</td>
+<td>$145k-$170k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9de19d26-41dd-4d0d-a9ad-b3a5fbe7ef21?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>Applied Materials</strong></td>
 <td>Global IT Executive Support</td>
 <td>Santa Clara, CA</td>
@@ -2598,14 +3262,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Astrion</strong></td>
-<td>Journeyman Network and Computer Systems Administrator 🛂</td>
-<td>Eglin AFB, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/42d6ab11-39c0-407c-b62f-ab0d86e17a21?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>AT&amp;T</strong></td>
 <td>Lead Network Technology Support 🛂 🇺🇸</td>
 <td>Chantilly, VA</td>
@@ -2614,43 +3270,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Awecomm</strong></td>
-<td>PC Provisioning and Deployment Technician</td>
-<td>Troy, MI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8555e6c5-f009-420b-a43c-5d41ec509b1b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Support Systems Administrator</td>
-<td>Troy, MI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/54fb607c-60fe-46df-97cf-6d41d0ab1e38?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>Banner Health</strong></td>
 <td>IT Coordinator 4</td>
 <td>Phoenix, AZ</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e45b77e3-1a3e-4964-97fb-e7779f7172f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bowhead</strong></td>
-<td>Tier 2 Helpdesk Technician 🛂 🇺🇸</td>
-<td>Oklahoma City, OK</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/da90f6bf-15e3-4ee8-8b06-75f6aedd1883?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Tier 1 Helpdesk Technician 🛂 🇺🇸</td>
-<td>Oklahoma City, OK</td>
-<td>$23/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6ec7e352-7d02-4c7d-8257-c73c0f46e47f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -2691,14 +3315,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>2 locations</strong></summary>Whitestown, IN<br>Lockbourne, OH</details></td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/efa5f2a8-fcef-4d40-b330-f5c0fb495747?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Chenega</strong></td>
-<td>IT Helpdesk Technician 2 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$26/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/48130bff-1cb4-4176-9f78-e8f3c608e99b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -2758,6 +3374,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>CYCSF</strong></td>
+<td>IT Specialist</td>
+<td>San Francisco, CA</td>
+<td>$32-$36/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/72786d8c-5d24-41ec-9076-c982de577fd7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>DataVizion</strong></td>
 <td>Support Desk Engineer</td>
 <td>Lincoln, NE</td>
@@ -2806,19 +3430,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Expedient</strong></td>
-<td>Entry Level IT Support Analyst 🛂</td>
-<td>Lewis Center, OH</td>
-<td>$37k-$43k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/12030925-7f51-4fde-9328-92547f32e730?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Entry-Level IT Support Associate 🛂</td>
-<td>Pittsburgh, PA</td>
-<td>$37k-$43k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/14ba5bfc-96d1-4ef9-9da0-3fcba57e02d0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Endsight</strong></td>
+<td>IT Help Desk Engineer</td>
+<td><details><summary><strong>2 locations</strong></summary>Remote in USA<br>Napa, CA</details></td>
+<td>$34-$43/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fffe8f98-811a-464d-9a79-404dd569b9de?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -2888,6 +3504,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <tr>
 <td><strong>GovCIO</strong></td>
 <td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f59af410-3f55-440d-83d1-11eb3000e913?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
 <td>Orlando, FL</td>
 <td>$62k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/54277314-1af4-497b-b8b8-138d770df5d4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
@@ -2903,50 +3527,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>West Palm Beach, FL</td>
-<td>$82k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ab39f905-579e-487c-83c2-a8dce4848799?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>Des Moines, IA</td>
-<td>$82k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b4315b55-8c0d-4266-bc10-32e7a0c71a7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Windsor, CT</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/9ae905e9-9c95-4843-9d93-dc48131e61cc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Los Angeles, CA</td>
-<td>$70k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1980498f-4058-45ec-ad5e-5d03f19570a6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Senior Site Support Engineer 🛂 🇺🇸</td>
 <td>Latham, NY</td>
 <td>$62k-$72k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/aa89b309-7b38-4151-b03f-b7b07f9ad730?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>GreenWay Bank</strong></td>
-<td>Information Technology Support &amp; Systems Specialist</td>
-<td>Fort Wayne, IN</td>
-<td>$55k-$68k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/53b2de7d-946a-44a9-ab0e-723a611833a6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -2982,19 +3566,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Harvard University</strong></td>
-<td>Operations Manager 🛂</td>
-<td>Cambridge, MA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/21970e92-9da6-4f09-a6d6-d31d550ebb4a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>Heywood Hospital</strong></td>
 <td>Helpdesk Support Tech</td>
 <td>Gardner, MA</td>
 <td>$23-$28</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c04e6fc7-7a81-48b9-a38f-c3a238529dcf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>IGEL Technology</strong></td>
+<td>IT Service Desk Specialist</td>
+<td>Fort Lauderdale, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/9f2c51bb-26ff-4fe9-b85d-c23c0eab9a54?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>In-Telecom</strong></td>
+<td>Field Service Technician</td>
+<td><details><summary><strong>2 locations</strong></summary>Texas<br>Louisiana</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d5a9aee9-8c01-44cc-acb8-a923a6d7ee81?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3014,19 +3606,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>Interlink Cloud Advisors</strong></td>
+<td>Tier 1 IT Support Consultant</td>
+<td>Mason, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b0c5c9c3-acb6-4315-ba26-913e27765993?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>International Rescue Committee</strong></td>
 <td>Application Support Specialist 🛂</td>
 <td>New York, NY</td>
 <td>$77k-$87k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/0bacfb61-8c79-484f-be4b-3f09ad452be1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>InterSystems</strong></td>
-<td>Technical Services Associate</td>
-<td>Boston, MA</td>
-<td>$32-$39/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/08cd4f78-a4dd-4b63-b612-b5ba0754aaf4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3038,19 +3630,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>IronArch Technology</strong></td>
+<td>PC Technician</td>
+<td>Charleston, SC</td>
+<td>$27-$35/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b5cd3241-fc92-480c-892b-5b6d38228ac7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>JMA Resources</strong></td>
 <td>Desktop and Hardware Support Technician</td>
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/76099331-65dc-432e-a77c-83888c0c8c41?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Service Desk Technician</td>
-<td>Washington, DC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5fc896fe-aad7-4401-b79a-36f8ae15cad2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3062,19 +3654,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Kentro</strong></td>
-<td>Customer Service Engineer 🛂 🇺🇸</td>
-<td>Columbus, GA</td>
+<td><strong>Kronospan</strong></td>
+<td>IT Systems Technician Level 1</td>
+<td>Simsboro, LA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/180d5c9c-c99c-437f-83a6-c4247812caf7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/cb5351c9-76fe-4a52-8261-6ec3cfc3eca8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
-<td>Customer Service Engineer 🛂 🇺🇸</td>
-<td>Waco, TX</td>
+<td>IT Systems Technician Level 1</td>
+<td>Simsboro, LA</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/59050de4-f009-4743-8efa-37685598425a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/822ab385-b1a3-47db-9da8-3231563b820d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3083,6 +3675,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Blue Ash, OH</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/eada71f5-c420-49f9-8556-18839659626d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Lalamove</strong></td>
+<td>Application Support Engineer</td>
+<td>New York, NY</td>
+<td>$70k-$100k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/61446655-00b6-40fa-b2a2-e96c9c4497db?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3270,7 +3870,23 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>Penske</strong></td>
+<td>IT Service Desk Technician 1</td>
+<td><details><summary><strong>2 locations</strong></summary>Tampa, FL<br>Reading, PA</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5b3f43e7-1d50-49e6-a950-fa1a1a503ca9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>Peraton</strong></td>
+<td>IT Specialist 🛂</td>
+<td>Colorado Springs, CO</td>
+<td>$66k-$106k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/cbb9f013-4b76-463c-8f3e-1c9f65913ddf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Customer Technical Support Representative 4 🛂 🇺🇸</td>
 <td>San Antonio, TX</td>
 <td>$51k-$82k/yr</td>
@@ -3294,14 +3910,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Desk Side Engineer Manager 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$104k-$166k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/969bef08-0348-4547-a3cb-29562303ff9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>Phoenix Home Care and Hospice</strong></td>
 <td>IT Support Specialist</td>
 <td>Springfield, MO</td>
@@ -3310,11 +3918,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Reyes Beverage Group</strong></td>
-<td>Executive Desktop Support Analyst</td>
-<td>Irvine, CA</td>
-<td>$73k-$92k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/68cf6a57-8dd5-4cca-9e08-b7f8f4cbaa80?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>RDO Equipment Co.</strong></td>
+<td>IT Service Desk Analyst 🛂</td>
+<td>Fargo, ND</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/0427dc40-1c15-4562-b685-0987d7236a45?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>SAIC</strong></td>
+<td>Service Desk Agent 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4ede0f7e-0dd6-43db-819b-963000691c2d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Enterprise Operations Manager 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e688fa10-a08e-400a-a428-bda688968aa4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Sandbox VR</strong></td>
+<td>Senior Technical Support Specialist</td>
+<td>Vancouver, BC, Canada</td>
+<td>$100k-$120k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/59340d72-a2cd-423b-b7da-4b353a1eafbf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3342,6 +3974,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>ShipMonk</strong></td>
+<td>IT Support Lead</td>
+<td>Pittston, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c0778def-f6cf-42d9-b5dd-8508f5265359?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>Sierra Space</strong></td>
 <td>IT Support Technician 2</td>
 <td><details><summary><strong>2 locations</strong></summary>Louisville, CO<br>Broomfield, CO</details></td>
@@ -3358,6 +3998,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
+<td><strong>SK hynix</strong></td>
+<td>IT Support Specialist</td>
+<td>San Jose, CA</td>
+<td>$80k-$110k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6bacae35-327c-4050-951c-6f6749740d07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>Smile Doctors</strong></td>
 <td>Help Desk Technician</td>
 <td>Dallas, TX</td>
@@ -3366,27 +4014,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Smith &amp; Howard</strong></td>
-<td>Technology Workplace Specialist</td>
-<td>Richmond, VA</td>
-<td>$55k-$60k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/708e9a1e-5b66-4c4e-b5f4-d883f8b141a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>Stay22</strong></td>
 <td>IT Specialist</td>
 <td>Montreal, QC, Canada</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/8214192f-4af2-4695-9c5c-b9f6599de744?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Stifel</strong></td>
-<td>Salesforce Support Associate</td>
-<td>St. Louis, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4879802e-eb87-4596-b435-e85ba83640de?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3403,6 +4035,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Buffalo, NY</td>
 <td>$55k-$80k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/d70faec8-4215-4cb9-9d80-120c5b7e1212?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>TEHORA</strong></td>
+<td>Computer Technician</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/0cfb664a-12b1-4681-b55e-4810bedbb6ed?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Technicien en informatique</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/82a1d7b7-c105-4a5b-a889-4d7780188f70?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Junior IT Support Technician</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/003d6c5f-7718-4b23-8fce-6d8ba6866b7c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3427,6 +4083,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Houston, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/b4263e14-b3bd-435a-9d3e-050f05aa3cb3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Troon</strong></td>
+<td>System Technician 2</td>
+<td>Scottsdale, AZ</td>
+<td>$52k-$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/bd7dc065-5bd6-4445-b8a4-37ef78870c59?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>System Technician 1</td>
+<td>Scottsdale, AZ</td>
+<td>$23-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/58bc2eea-e541-49a0-a554-1df8b989d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3462,35 +4134,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>ViaPlus by VINCI Highways</strong></td>
-<td>Application Support Engineer</td>
-<td>Plano, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b13eaac9-cd23-473a-adda-955dfaead987?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Windstar Cruises</strong></td>
+<td>IT Technician 2</td>
+<td>Columbia Falls, MT</td>
+<td>$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/92af550b-7570-4c8d-8e80-ac08f684999e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Wachter</strong></td>
-<td>IT Help Desk</td>
-<td>Lenexa, KS</td>
-<td>$55k-$80k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2b3e04fe-0c6c-4aeb-8899-b3af496efa37?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Worldwide TechServices</strong></td>
-<td>Customer Service Engineer</td>
-<td>Plano, TX</td>
-<td>$22/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3a43b331-2e56-47ae-a3f7-f177008d34dc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Customer Service Engineer</td>
-<td>Chandler, AZ</td>
-<td>$21/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2b34b9c9-2efa-485c-8a66-a26ddc9f045e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>WorldStrides</strong></td>
+<td>Service Desk Analyst 2 🛂</td>
+<td>Charlottesville, VA</td>
+<td>$49k-$62k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e187d4a4-7b2f-4630-b9cc-07bed78e1e2a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -3500,6 +4156,38 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/d8f58c04-bd16-4045-9d1b-be41b9f4fec4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
+</tr>
+<tr>
+<td><strong>Xanterra Travel Collection</strong></td>
+<td>IT Technician 2</td>
+<td>Columbia Falls, MT</td>
+<td>$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/5f72fcfc-28b8-423b-bb32-042a66575dd3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Astrion</strong></td>
+<td>Journeyman Network and Computer Systems Administrator 🛂</td>
+<td>Eglin AFB, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/42d6ab11-39c0-407c-b62f-ab0d86e17a21?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Awecomm</strong></td>
+<td>PC Provisioning and Deployment Technician</td>
+<td>Troy, MI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8555e6c5-f009-420b-a43c-5d41ec509b1b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Support Systems Administrator</td>
+<td>Troy, MI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/54fb607c-60fe-46df-97cf-6d41d0ab1e38?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Badger Meter</strong></td>
@@ -3515,6 +4203,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Phoenix, AZ</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f8172970-ef0d-4118-b16a-ce0c40994fdf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Bowhead</strong></td>
+<td>Tier 2 Helpdesk Technician 🛂 🇺🇸</td>
+<td>Oklahoma City, OK</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/da90f6bf-15e3-4ee8-8b06-75f6aedd1883?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Tier 1 Helpdesk Technician 🛂 🇺🇸</td>
+<td>Oklahoma City, OK</td>
+<td>$23/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6ec7e352-7d02-4c7d-8257-c73c0f46e47f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3534,6 +4238,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>Chenega</strong></td>
+<td>IT Helpdesk Technician 2 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/48130bff-1cb4-4176-9f78-e8f3c608e99b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
 <td><strong>CyrusOne</strong></td>
 <td>Service Delivery Technician 2 🛂</td>
 <td>Sterling, VA</td>
@@ -3547,6 +4259,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Boston, MA</td>
 <td>$40-$54/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f67182e8-fa54-4c19-8725-4fa7e9c4fdc4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Expedient</strong></td>
+<td>Entry Level IT Support Analyst 🛂</td>
+<td>Lewis Center, OH</td>
+<td>$37k-$43k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/12030925-7f51-4fde-9328-92547f32e730?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Entry-Level IT Support Associate 🛂</td>
+<td>Pittsburgh, PA</td>
+<td>$37k-$43k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/14ba5bfc-96d1-4ef9-9da0-3fcba57e02d0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3566,11 +4294,67 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>GovCIO</strong></td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>West Palm Beach, FL</td>
+<td>$82k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ab39f905-579e-487c-83c2-a8dce4848799?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>Des Moines, IA</td>
+<td>$82k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b4315b55-8c0d-4266-bc10-32e7a0c71a7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Windsor, CT</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9ae905e9-9c95-4843-9d93-dc48131e61cc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Los Angeles, CA</td>
+<td>$70k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1980498f-4058-45ec-ad5e-5d03f19570a6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>GreenWay Bank</strong></td>
+<td>Information Technology Support &amp; Systems Specialist</td>
+<td>Fort Wayne, IN</td>
+<td>$55k-$68k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/53b2de7d-946a-44a9-ab0e-723a611833a6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
 <td><strong>Hanson Professional Services</strong></td>
 <td>Deputy CAD Administrator</td>
 <td><details><summary><strong>28 locations</strong></summary>Seattle, WA<br>Orlando, FL<br>Rockford, IL<br>Peoria, IL<br>Indianapolis, IN<br>Houston, TX<br>Louisville, KY<br>Monee, IL<br>Nashville, TN<br>Austin, TX<br>Corpus Christi, TX<br>Tampa, FL<br>Harlingen, TX<br>Miami, FL<br>Dallas, TX<br>Raleigh, NC<br>Downtown Chicago, IL<br>Tallahassee, FL<br>St. Louis, MO<br>Kansas City, MO<br>Bonifay, FL<br>Springfield, IL<br>Peotone, IL<br>Jacksonville, FL<br>McHenry, IL<br>Marion, IL<br>Lisle, IL<br>Sarasota, FL</details></td>
 <td>$45-$60/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/7b33324f-dd2a-4e85-b951-60f7346a0ac2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Harvard University</strong></td>
+<td>Operations Manager 🛂</td>
+<td>Cambridge, MA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/21970e92-9da6-4f09-a6d6-d31d550ebb4a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>InterSystems</strong></td>
+<td>Technical Services Associate</td>
+<td>Boston, MA</td>
+<td>$32-$39/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/08cd4f78-a4dd-4b63-b612-b5ba0754aaf4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3587,6 +4371,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Remote in USA</td>
 <td>$120k-$125k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/025573c4-f37c-437c-a760-5fb0823e6337?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>JMA Resources</strong></td>
+<td>Service Desk Technician</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5fc896fe-aad7-4401-b79a-36f8ae15cad2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Kentro</strong></td>
+<td>Customer Service Engineer 🇺🇸</td>
+<td>Columbus, GA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/180d5c9c-c99c-437f-83a6-c4247812caf7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Customer Service Engineer 🛂 🇺🇸</td>
+<td>Waco, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/59050de4-f009-4743-8efa-37685598425a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3682,6 +4490,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Desk Side Engineer Manager 🛂 🇺🇸</td>
 <td>Washington, DC</td>
 <td>$104k-$166k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/969bef08-0348-4547-a3cb-29562303ff9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Desk Side Engineer Manager 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$104k-$166k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/12e426d3-abdb-43ca-868a-faaa07da576a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
@@ -3699,6 +4515,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Defiance, OH</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/0398e354-f652-49c9-97d7-7292eb9d5266?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Reyes Beverage Group</strong></td>
+<td>Executive Desktop Support Analyst</td>
+<td>Irvine, CA</td>
+<td>$73k-$92k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/68cf6a57-8dd5-4cca-9e08-b7f8f4cbaa80?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3734,6 +4558,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>Smith &amp; Howard</strong></td>
+<td>Technology Workplace Specialist</td>
+<td>Richmond, VA</td>
+<td>$55k-$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/708e9a1e-5b66-4c4e-b5f4-d883f8b141a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Stifel</strong></td>
+<td>Salesforce Support Associate</td>
+<td>St. Louis, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4879802e-eb87-4596-b435-e85ba83640de?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
 <td><strong>Uhaul</strong></td>
 <td>Field Computer Technician 🛂</td>
 <td>Tucson, AZ</td>
@@ -3750,11 +4590,43 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>ViaPlus by VINCI Highways</strong></td>
+<td>Application Support Engineer</td>
+<td>Plano, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b13eaac9-cd23-473a-adda-955dfaead987?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Wachter</strong></td>
+<td>IT Help Desk</td>
+<td>Lenexa, KS</td>
+<td>$55k-$80k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2b3e04fe-0c6c-4aeb-8899-b3af496efa37?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
 <td><strong>Wonderbrands</strong></td>
 <td>IT Technical Support Analyst</td>
 <td>Etobicoke, ON, Canada</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/4bb81961-0cb6-4ce5-ab9f-f66bac8b3d44?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>Worldwide TechServices</strong></td>
+<td>Customer Service Engineer</td>
+<td>Plano, TX</td>
+<td>$22/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/3a43b331-2e56-47ae-a3f7-f177008d34dc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Customer Service Engineer</td>
+<td>Chandler, AZ</td>
+<td>$21/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2b34b9c9-2efa-485c-8a66-a26ddc9f045e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -3838,22 +4710,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>6d</td>
 </tr>
 <tr>
-<td><strong>PHIHONG USA</strong></td>
-<td>IT Support Specialist</td>
-<td>Fremont, CA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/006becc2-de02-40da-a219-925df00fee1a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Rocket EMS</strong></td>
-<td>IT Support Administrator</td>
-<td>San Jose, CA</td>
-<td>$110k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3408ec01-21a8-4ab4-ba24-f3820d2cdf73?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
 <td><strong>Abacus Technology</strong></td>
 <td>Senior Resident Engineer 🛂</td>
 <td>Brandywine, MD</td>
@@ -3867,22 +4723,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Queens, NY</td>
 <td>$65k-$72k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f127af4e-80f6-48e9-9d1e-155ace86751d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>AbbVie</strong></td>
-<td>Senior Manager</td>
-<td>Mettawa, IL</td>
-<td>$124k-$236k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4c895a85-ada8-4176-8689-6e6668fd6e07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Advocates</strong></td>
-<td>Help Desk Support Staff 1</td>
-<td>Marlborough, MA</td>
-<td>$55k-$60k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/392b4417-0a9e-4f4b-9dbb-cee254174481?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -3907,14 +4747,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Oakland, CA</td>
 <td>$39-$40/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f1d577ec-ef0e-4968-a11b-9a2fc7dddf84?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>BakerAvenue</strong></td>
-<td>Technology Associate</td>
-<td>San Francisco, CA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/c208f97b-7092-46d7-bd5d-f4cc2f170bf1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -3950,43 +4782,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Senior IT Support Specialist 🛂 🇺🇸</td>
-<td>Oklahoma City, OK</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/6df7b8d6-6df5-4e0c-af67-cdbdb91a7706?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Support Specialist Senior 🛂 🇺🇸</td>
-<td>Ashburn, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/7b201961-4b80-4ab7-be81-b2adbbc1a576?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>CompTech</strong></td>
 <td>IT Support Specialist 🛂</td>
 <td>Remote in USA</td>
 <td>$90k-$100k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/43706166-b906-4d96-b889-41f27b02135a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>DataOne</strong></td>
-<td>Senior Helpdesk Technician</td>
-<td>Vineland, NJ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/ee183860-cde8-4189-a203-35d1db6f2e48?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Definium Therapeutics</strong></td>
-<td>End User Computing</td>
-<td>Radnor, PA</td>
-<td>$100k-$144k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/433ddf6d-725b-48a2-a5b0-e136cad46fad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4011,14 +4811,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>3 locations</strong></summary>Washington, DC<br>San Francisco, CA<br>New York, NY</details></td>
 <td>$201k-$235k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/68fd6deb-3a0c-478b-a1ef-63b028cbeb02?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Ellucian</strong></td>
-<td>Support Technician</td>
-<td>Holly Springs, MS</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/be240f5b-8c5c-41dd-accc-8debd9f5700b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4086,23 +4878,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Systems Administrator Senior 🛂 🇺🇸</td>
-<td>Springfield, VA</td>
-<td>$124k-$137k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e5cba079-0000-46fe-8346-95b8288d11cd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>GovCIO</strong></td>
-<td>IT Service Technician 🛂 🇺🇸</td>
-<td>Cranbury, NJ</td>
-<td>$53k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3b678cc9-d8fc-47be-a488-a72994a3834d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Site Support Engineer 🛂 🇺🇸</td>
 <td>Phoenix, AZ</td>
 <td>$62k-$75k/yr</td>
@@ -4119,50 +4895,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>Oklahoma City, OK</td>
-<td>$82k-$95k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/f69089c0-8225-4f52-9679-5fded3561936?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Site Support Engineer 🛂 🇺🇸</td>
 <td>West Palm Beach, FL</td>
 <td>$62k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c5cc0a01-c606-41ad-84c9-3150798876e2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Customer Support Administrator</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$55k-$80k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/7fd738ca-8c1d-4173-898f-e1a304b57e86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer - Senior 🛂 🇺🇸</td>
-<td>Fort Myers, FL</td>
-<td>$82k-$95k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8d48560c-e109-48f7-b68e-839539714c1d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer Senior 🛂 🇺🇸</td>
-<td>St. Louis, MO</td>
-<td>$62k-$72k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/209ee7e5-cccb-437c-a2b0-f996a0603fa0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Green Light Cost Management</strong></td>
-<td>IT Support Specialist</td>
-<td>Scottsdale, AZ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/339b37c0-f924-42eb-aa05-eff91bb1e579?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4190,22 +4926,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td><strong>IT Solutions Technology Partners</strong></td>
-<td>Associate Engineer</td>
-<td>Kansas City, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5ce59e35-c600-4b91-88e9-497b6deafd0e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Technician</td>
-<td>Kansas City, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/6d8ff232-b033-4d53-b198-83dd643631c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>Liquidia</strong></td>
 <td>IT Support/Systems Administrator</td>
 <td>United States</td>
@@ -4222,22 +4942,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td><strong>Lone Star Legal Aid</strong></td>
-<td>Technology Support Technician</td>
-<td>Houston, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/f1c2b99c-5704-4f3b-b91b-c02efa9d7a16?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Lone Wolf Technologies</strong></td>
-<td>IT Operations Associate</td>
-<td>Cambridge, ON, Canada</td>
-<td>$48k-$54k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/909e4899-7ecc-4842-989e-30c0f80aaff7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>ManTech</strong></td>
 <td>Systems Administrator 🛂</td>
 <td>Chantilly, VA</td>
@@ -4246,27 +4950,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td><strong>Marriott International</strong></td>
-<td>Senior Information Technology Technician</td>
-<td>Bethesda, MD</td>
-<td>$35-$57/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/bfc5683f-fd49-40d6-8ce3-848985594a8b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>Meriplex</strong></td>
 <td>Senior Systems Analyst</td>
 <td>Stratford, CT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c1c6927a-db56-4106-af77-4165baa91e33?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Molina Healthcare</strong></td>
-<td>Senior Specialist</td>
-<td><details><summary><strong>5 locations</strong></summary>Remote in USA<br>Long Beach, CA<br>Dallas, TX<br>Chicago, IL<br>New York, NY</details></td>
-<td>$84k-$171k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/dbcfef39-9eb8-40d2-9d1c-7bb93629914d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4326,11 +5014,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td><strong>pocket.watch</strong></td>
-<td>Specialist, Video Delivery &amp; IT Operations</td>
-<td>Culver City, CA</td>
-<td>$65k-$80k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/bb451f3d-baf7-4b1d-b1fe-a2ed2ee62a67?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>PHIHONG USA</strong></td>
+<td>IT Support Specialist</td>
+<td>Fremont, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/006becc2-de02-40da-a219-925df00fee1a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4347,6 +5035,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Chicago, IL</td>
 <td>$26-$38/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/de8399d2-551c-4147-9c0f-2995d0393740?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>7d</td>
+</tr>
+<tr>
+<td><strong>Rocket EMS</strong></td>
+<td>IT Support Administrator</td>
+<td>San Jose, CA</td>
+<td>$110k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/3408ec01-21a8-4ab4-ba24-f3820d2cdf73?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -4374,66 +5070,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>7d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>IT Services Technician</td>
-<td>Palo Alto, CA</td>
-<td>$34-$55/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/7b5ac514-362a-4418-99e4-752029536be7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Stifel</strong></td>
-<td>IT Operations Technician 2</td>
-<td>Earth City, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/3fde6f90-8db1-49fb-a104-9e83fa7579af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Team Carney</strong></td>
-<td>Information Technology / Audio Visual Support Specialist 🛂</td>
-<td>Quantico, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/1f0d4977-dd6a-4a79-b1ad-e881cb7c58ea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>The Green Technology Group</strong></td>
-<td>Tier 2 Helpdesk Technician 🛂</td>
-<td>Washington, DC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/7167ecde-1ad9-4e92-81a5-66b6b3f762d4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Information Management/Information Technology Technician</td>
-<td>Clovis, NM</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/3193f209-f988-4e79-a14f-9341be5402eb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Help Desk Technician</td>
-<td>Clovis, NM</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/ead0aa58-03ee-4afc-a31c-18536a610dc0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>The University of Kansas Hospital</strong></td>
-<td>Service Desk Tech I</td>
-<td>Kansas City, KS</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a3ba33a2-bd3f-4288-9f2a-97714c8375c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
 <td><strong>United Mechanical</strong></td>
 <td>Help Desk Technician 1</td>
-<td><details><summary><strong>4 locations</strong></summary>San Jose, CA<br>West Sacramento, CA<br>Rohnert Park, CA<br>Alameda, CA</details></td>
-<td></td>
+<td>San Jose, CA</td>
+<td>$28-$32/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/57281d84-15b3-4e39-8dce-44b2d2a68e61?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
@@ -4472,10 +5112,18 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <tr>
 <td><strong>Xantrion</strong></td>
 <td>IT Support Engineer</td>
-<td>Santa Rosa, CA</td>
+<td><details><summary><strong>2 locations</strong></summary>California<br>Santa Rosa, CA</details></td>
 <td>$60k-$65k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/1b58a041-3fb4-4c05-b520-49d305876c29?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
+</tr>
+<tr>
+<td><strong>AbbVie</strong></td>
+<td>Senior Manager</td>
+<td>Mettawa, IL</td>
+<td>$124k-$236k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/4c895a85-ada8-4176-8689-6e6668fd6e07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Abrigo</strong></td>
@@ -4486,11 +5134,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Accenture</strong></td>
-<td>Onsite Service Engineer Analyst 🛂</td>
-<td>Bartlesville, OK</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a33863a5-63d8-4c8b-87df-801fe27cc873?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Advocates</strong></td>
+<td>Help Desk Support Staff 1</td>
+<td>Marlborough, MA</td>
+<td>$55k-$60k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/392b4417-0a9e-4f4b-9dbb-cee254174481?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4507,6 +5155,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Auburn, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e338704f-4989-4bcb-af93-25f0249bc67b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>BakerAvenue</strong></td>
+<td>Technology Associate</td>
+<td>San Francisco, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c208f97b-7092-46d7-bd5d-f4cc2f170bf1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4550,14 +5206,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Carvana</strong></td>
-<td>Security Systems Project &amp; Integration Specialist 🛂</td>
-<td>Atlanta, GA</td>
-<td>$60k-$70k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ecf8f3b4-920d-4f00-9db7-7f3860761493?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Charter Impact</strong></td>
 <td>Helpdesk Support Technician</td>
 <td>Northridge, Los Angeles, CA</td>
@@ -4574,14 +5222,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Clarity Innovations</strong></td>
-<td>Senior IT Support Engineer 🛂</td>
-<td>Herndon, VA</td>
-<td>$78k-$133k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/26c9efe5-baea-4333-8c79-7c21bd4f4b13?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Coghlin Companies</strong></td>
 <td>IT Help Desk Manager</td>
 <td>Westborough, MA</td>
@@ -4595,6 +5235,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Golden, CO</td>
 <td>$75k-$82k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bd141a41-50c9-46ed-b722-f81a6809c956?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Command Control Communications Engineering &amp; Logistics (C3EL)</strong></td>
+<td>Senior IT Support Specialist 🛂 🇺🇸</td>
+<td>Oklahoma City, OK</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6df7b8d6-6df5-4e0c-af67-cdbdb91a7706?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Specialist Senior 🛂 🇺🇸</td>
+<td>Ashburn, VA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/7b201961-4b80-4ab7-be81-b2adbbc1a576?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4646,6 +5302,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td><strong>DataOne</strong></td>
+<td>Senior Helpdesk Technician</td>
+<td>Vineland, NJ</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ee183860-cde8-4189-a203-35d1db6f2e48?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Definium Therapeutics</strong></td>
+<td>End User Computing</td>
+<td>Radnor, PA</td>
+<td>$100k-$144k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/433ddf6d-725b-48a2-a5b0-e136cad46fad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>DLH</strong></td>
 <td>Technical IT Support Specialist</td>
 <td>Baltimore, MD</td>
@@ -4655,7 +5327,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>DXC Technology</strong></td>
-<td>Technical Support Representative</td>
+<td>Technical Support Technician</td>
 <td>Tecate, Baja California, Mexico</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/970e8769-6f7b-41d4-b277-bdac1ffb640d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
@@ -4671,6 +5343,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>Ellucian</strong></td>
+<td>Support Technician</td>
+<td>Holly Springs, MS</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/be240f5b-8c5c-41dd-accc-8debd9f5700b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Senior Technical Support Technician</td>
 <td>Petersburg, VA</td>
 <td></td>
@@ -4702,14 +5382,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Flow Control Group</strong></td>
-<td>Help Desk Technician</td>
-<td>Charlotte, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/19ccb0a7-78fc-475b-90ba-8354434fcebf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Furnished Finder</strong></td>
 <td>IT Support Specialist</td>
 <td>Austin, TX</td>
@@ -4726,14 +5398,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>GDC IT Solutions</strong></td>
-<td>Service Desk Analyst</td>
-<td>McKinney, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/469810b8-da8d-4256-95be-19dedbbc9c1d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>General Dynamics Information Technology</strong></td>
 <td>Help Desk Technician 4 🛂 🇺🇸</td>
 <td>Colorado Springs, CO</td>
@@ -4742,19 +5406,59 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td>↳</td>
+<td>Systems Administrator Senior 🛂 🇺🇸</td>
+<td>Springfield, VA</td>
+<td>$124k-$137k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e5cba079-0000-46fe-8346-95b8288d11cd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>GovCIO</strong></td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Minneapolis, MN</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8650cee4-e32a-433e-9a74-74b6d44a25b1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>IT Service Technician 🛂 🇺🇸</td>
+<td>Cranbury, NJ</td>
+<td>$53k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/3b678cc9-d8fc-47be-a488-a72994a3834d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
 <td>↳</td>
-<td>Site Support Engineer Node</td>
-<td>Las Vegas, NV</td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>Oklahoma City, OK</td>
+<td>$82k-$95k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f69089c0-8225-4f52-9679-5fded3561936?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Customer Support Administrator</td>
+<td>Arlington County, Arlington, VA</td>
+<td>$55k-$80k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/7fd738ca-8c1d-4173-898f-e1a304b57e86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer - Senior 🛂 🇺🇸</td>
+<td>Fort Myers, FL</td>
+<td>$82k-$95k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8d48560c-e109-48f7-b68e-839539714c1d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer Senior 🛂 🇺🇸</td>
+<td>St. Louis, MO</td>
+<td>$62k-$72k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/209ee7e5-cccb-437c-a2b0-f996a0603fa0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Minneapolis, MN</td>
 <td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0359423e-cd9e-487e-9e01-f045dddd48f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8650cee4-e32a-433e-9a74-74b6d44a25b1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4775,26 +5479,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
-<td>FAMS Support Engineer Node</td>
-<td>Las Vegas, NV</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3bd1a152-48b9-44df-a056-97967352a0bb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>FAMS Support Engineer 🛂 🇺🇸</td>
 <td>Newark, NJ</td>
 <td>$62k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/4cac2c1f-aed7-4e73-86f1-9beb62009926?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer</td>
-<td>Las Vegas, NV</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8b4343f8-6081-427d-99a2-dfbe04ad4104?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4811,46 +5499,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Chicago, IL</td>
 <td>$62k-$75k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b892d155-225b-4d8c-870a-a28791f682d0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Philadelphia, PA</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/50383230-a945-4546-9265-f00376889b10?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Seattle, WA</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4c93a5f9-0703-4380-9451-5d38f7224be7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Coppell, TX</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8da884dc-ecee-4e69-ab4c-ec6c45ffe64e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>FAMS Support Engineer 🛂 🇺🇸</td>
-<td>Jamaica, Queens, NY</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/40669591-9627-4b77-afee-f1c1561d495d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Las Vegas, NV</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a5dee713-1cb4-4f85-bd1a-37e56143aa63?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4886,19 +5534,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Integration Innovation (i3)</strong></td>
-<td>Service Desk Technician 🛂</td>
-<td>Huntsville, AL</td>
+<td><strong>IT Solutions Technology Partners</strong></td>
+<td>Associate Engineer</td>
+<td>Kansas City, MO</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d0c3e0a2-d36a-4ca0-b8c4-66750fee90f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5ce59e35-c600-4b91-88e9-497b6deafd0e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Intelligent Technical Solutions</strong></td>
-<td>Team Lead</td>
-<td>Seattle, WA</td>
-<td>$52-$62/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fe9f9b1f-bc6d-465e-8c86-c226d4e72702?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>↳</td>
+<td>Senior Technician</td>
+<td>Kansas City, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6d8ff232-b033-4d53-b198-83dd643631c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -4982,11 +5630,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td><strong>Lone Star Legal Aid</strong></td>
+<td>Technology Support Technician</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/f1c2b99c-5704-4f3b-b91b-c02efa9d7a16?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Lone Wolf Technologies</strong></td>
+<td>IT Operations Associate</td>
+<td>Cambridge, ON, Canada</td>
+<td>$48k-$54k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/909e4899-7ecc-4842-989e-30c0f80aaff7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>LUMA Energy</strong></td>
 <td>IT Service Desk Technician</td>
 <td>United States</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/3e85ff3b-83b5-4ed1-9b34-c38c25cb36b2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Marriott International</strong></td>
+<td>Senior Information Technology Technician</td>
+<td>Bethesda, MD</td>
+<td>$35-$57/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/bfc5683f-fd49-40d6-8ce3-848985594a8b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5006,27 +5678,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td><strong>Molina Healthcare</strong></td>
+<td>Senior Specialist</td>
+<td><details><summary><strong>5 locations</strong></summary>Remote in USA<br>Long Beach, CA<br>Dallas, TX<br>Chicago, IL<br>New York, NY</details></td>
+<td>$84k-$171k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/dbcfef39-9eb8-40d2-9d1c-7bb93629914d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>Oklahoma State Government</strong></td>
 <td>Computer Support Technician 1</td>
 <td>Oklahoma</td>
 <td>$57k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6a893b47-5f12-46f6-8598-0df82e893d9b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td><strong>Oracle</strong></td>
-<td>Support Technician</td>
-<td>Prescott, AZ</td>
-<td>$21-$45/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8dcdb669-bda4-45d4-b3d7-468ee11aa154?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td><strong>Pansophic Learning</strong></td>
-<td>Technical Support Engineer</td>
-<td>Parma, OH</td>
-<td>$25-$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a75a40f1-9ce4-44a2-a784-483cf6228022?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5038,11 +5702,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Peraton</strong></td>
-<td>End User Operations Manager 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$135k-$216k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ece5091d-7f59-48a9-8dda-0cb633e6bb9e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>pocket.watch</strong></td>
+<td>Specialist, Video Delivery &amp; IT Operations</td>
+<td>Culver City, CA</td>
+<td>$65k-$80k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/bb451f3d-baf7-4b1d-b1fe-a2ed2ee62a67?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5059,14 +5723,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Philadelphia, PA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a19e8736-468a-4d2e-bbff-d8a2db115097?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Systems Specialist</td>
-<td>Philadelphia, PA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8b4a6b82-afa7-4dc4-95d2-c4e4e29af7fa?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5102,22 +5758,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Revivn</strong></td>
-<td>Junior IT Helpdesk Technician</td>
-<td>Brooklyn, NY</td>
-<td>$26-$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c482467e-17cf-4c0b-8d88-c4113c136061?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td><strong>SAIC</strong></td>
-<td>Technical Services Associate 🛂 🇺🇸</td>
-<td>Huntsville, AL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/cc31cffb-e71e-4f58-a191-783a6035a3f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Salud Family Health</strong></td>
 <td>IT Support Technician</td>
 <td>Fort Lupton, CO</td>
@@ -5142,14 +5782,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Sikich</strong></td>
-<td>Service Desk Supervisor</td>
-<td>Remote in USA</td>
-<td>$80k-$100k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d241ed82-191e-40a8-a513-7d4357e409c0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Skanska</strong></td>
 <td>Technical Support Specialist 🛂</td>
 <td>Charlotte, NC</td>
@@ -5158,11 +5790,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
+<td><strong>SpaceX</strong></td>
+<td>IT Services Technician</td>
+<td>Palo Alto, CA</td>
+<td>$34-$55/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/7b5ac514-362a-4418-99e4-752029536be7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
 <td><strong>State of Montana</strong></td>
 <td>Computer Support Specialist 🛂</td>
 <td>Helena, MT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/80e5d603-1a79-4456-8a90-c65cb942f7d3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Stifel</strong></td>
+<td>IT Operations Technician 2</td>
+<td>Earth City, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3fde6f90-8db1-49fb-a104-9e83fa7579af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>Team Carney</strong></td>
+<td>Information Technology / Audio Visual Support Specialist 🛂</td>
+<td>Quantico, VA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1f0d4977-dd6a-4a79-b1ad-e881cb7c58ea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5179,6 +5835,38 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Dallas, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e54ca838-c5f3-4630-9f16-9a8ed02c1a1f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>The Green Technology Group</strong></td>
+<td>Tier 2 Helpdesk Technician 🛂</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/7167ecde-1ad9-4e92-81a5-66b6b3f762d4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Information Management/Information Technology Technician</td>
+<td>Clovis, NM</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3193f209-f988-4e79-a14f-9341be5402eb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Help Desk Technician</td>
+<td>Clovis, NM</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ead0aa58-03ee-4afc-a31c-18536a610dc0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8d</td>
+</tr>
+<tr>
+<td><strong>The University of Kansas Hospital</strong></td>
+<td>Service Desk Tech I</td>
+<td>Kansas City, KS</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a3ba33a2-bd3f-4288-9f2a-97714c8375c9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5203,22 +5891,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Huntsville, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/d98c630c-e732-4ae5-8dd3-91b23e598238?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td><strong>Universal Health Services</strong></td>
-<td>IS Support Tech</td>
-<td>Denison, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9b982262-93cc-4240-b848-b02f6b570a17?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Information Systems Support Specialist/Senior Support Technician</td>
-<td>Denison, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/2995a7e0-27e9-407d-9cfb-e2a43567af33?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>8d</td>
 </tr>
 <tr>
@@ -5279,10 +5951,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>Accenture</strong></td>
-<td>Cloud Support Specialist 🛂</td>
-<td>Suitland-Silver Hill, MD</td>
-<td>$89k-$170k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2b734ae4-cacc-4817-96cc-fd84cf960e37?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Onsite Service Engineer Analyst 🛂</td>
+<td>Bartlesville, OK</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a33863a5-63d8-4c8b-87df-801fe27cc873?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5302,22 +5974,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>ActioNet</strong></td>
-<td>Help Desk Technician 4 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$44k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4691204f-8809-40a7-8975-09697a7c2252?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Help Desk Technician 4 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$44k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/37d4f307-492f-4280-a532-2dbde37a9a96?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Acts</strong></td>
 <td>Community Technology Manager</td>
 <td>Gainesville, GA</td>
@@ -5334,27 +5990,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Amazon</strong></td>
-<td>IT Support Engineer 1</td>
-<td>Seattle, WA</td>
-<td>$30-$42/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6edb53ec-fa64-4980-857a-36c134e5b192?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Aritzia</strong></td>
 <td>IT Service Specialist</td>
 <td>Vancouver, BC, Canada</td>
 <td>$50k-$150k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9bd285e1-b72f-4316-b988-61846c2210eb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Axon</strong></td>
-<td>IT Support Technician 5</td>
-<td>Boston, MA</td>
-<td>$38-$53/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ca397590-a2c9-40bf-be26-9e937f4022e6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5406,19 +6046,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Unified Communications Administrator 🛂</td>
-<td>Washington, DC</td>
-<td>$87k-$182k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/acd7cf46-0c18-4e13-9b68-11d7567d7b30?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Caesars Entertainment</strong></td>
 <td>IT Support Specialist 1</td>
 <td>Reno, NV</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f9ab992c-a8f8-4216-b8d5-b2333f11af22?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Carvana</strong></td>
+<td>Security Systems Project &amp; Integration Specialist 🛂</td>
+<td>Atlanta, GA</td>
+<td>$60k-$70k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ecf8f3b4-920d-4f00-9db7-7f3860761493?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5430,19 +6070,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Chadwell Supply</strong></td>
-<td>Technical Support Specialist</td>
-<td>Tampa, FL</td>
-<td>$18-$20/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0fcceabe-7e81-4f09-b63f-557e50d83ef0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Citi</strong></td>
-<td>Applications Support Senior Analyst</td>
-<td>Irving, TX</td>
-<td>$96k-$145k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ab6a6598-c64f-4970-a80a-362593123d23?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Clarity Innovations</strong></td>
+<td>Senior IT Support Engineer 🛂</td>
+<td>Herndon, VA</td>
+<td>$78k-$133k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/26c9efe5-baea-4333-8c79-7c21bd4f4b13?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5462,30 +6094,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Conduent</strong></td>
-<td>IT End User Support Associate 4</td>
-<td>Hermosillo, Sonora, Mexico</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/2534f5c4-13f7-4e73-b5df-c72796624ca5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>CubX</strong></td>
-<td>IT Helpdesk Tier 2</td>
-<td>Lakewood, NJ</td>
-<td>$55k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/22f708e1-634d-4ed3-8b44-577b655c49c3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Helpdesk Tier 2</td>
-<td>Glendale, AZ</td>
-<td>$55k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/93167e9c-567b-4aac-892b-30e4387af355?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>D2 Consulting</strong></td>
 <td>Audio Visual Operations Technician 🛂</td>
 <td>Springfield, VA</td>
@@ -5499,14 +6107,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Coralville, IA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/0a10b9a1-cbae-448a-8ace-d29e2f5b1d4d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>DotDash Meredith</strong></td>
-<td>IT Service Desk Analyst</td>
-<td>New York, NY</td>
-<td>$36/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2984a909-5acb-47b1-8717-b22c51ec636e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5550,11 +6150,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>G&amp;S Business Communications</strong></td>
-<td>IT and AI Systems Specialist</td>
-<td>Raleigh, NC</td>
+<td><strong>Flow Control Group</strong></td>
+<td>Help Desk Technician</td>
+<td>Charlotte, NC</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/fc7eeea2-df09-41f1-8d13-dee436d9dec6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/19ccb0a7-78fc-475b-90ba-8354434fcebf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5566,11 +6166,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>General Dynamics</strong></td>
-<td>Program Representative</td>
-<td>Groton, CT</td>
+<td><strong>GDC IT Solutions</strong></td>
+<td>Service Desk Analyst</td>
+<td>McKinney, TX</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/590c96d5-8933-406a-8e76-2b30a39f326f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/469810b8-da8d-4256-95be-19dedbbc9c1d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5623,10 +6223,66 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>GovCIO</strong></td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Burbank, CA</td>
+<td>Site Support Engineer Node</td>
+<td>Las Vegas, NV</td>
 <td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fb169c71-100b-4455-a127-5b1b46a33c7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/0359423e-cd9e-487e-9e01-f045dddd48f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer Node</td>
+<td>Las Vegas, NV</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/3bd1a152-48b9-44df-a056-97967352a0bb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer</td>
+<td>Las Vegas, NV</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8b4343f8-6081-427d-99a2-dfbe04ad4104?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Philadelphia, PA</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/50383230-a945-4546-9265-f00376889b10?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Seattle, WA</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/4c93a5f9-0703-4380-9451-5d38f7224be7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Coppell, TX</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8da884dc-ecee-4e69-ab4c-ec6c45ffe64e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>FAMS Support Engineer 🛂 🇺🇸</td>
+<td>Jamaica, Queens, NY</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/40669591-9627-4b77-afee-f1c1561d495d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Las Vegas, NV</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a5dee713-1cb4-4f85-bd1a-37e56143aa63?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5654,22 +6310,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Atlanta, GA</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e353313f-bee5-4912-8add-d861d0ff2bac?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Site Support Engineer 🛂 🇺🇸</td>
-<td>Marshfield, WI</td>
-<td>$62k-$75k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1819d8be-9ffa-4136-9296-7d62713faf88?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Greenwood Village South</strong></td>
 <td>IT Specialist</td>
 <td>Wilmington, NC</td>
@@ -5691,6 +6331,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Massachusetts</td>
 <td>$31-$47/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c0c44c67-f10b-4d18-b9cd-91e9c8428d88?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Integration Innovation (i3)</strong></td>
+<td>Service Desk Technician 🛂</td>
+<td>Huntsville, AL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d0c3e0a2-d36a-4ca0-b8c4-66750fee90f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Intelligent Technical Solutions</strong></td>
+<td>Team Lead</td>
+<td>Seattle, WA</td>
+<td>$52-$62/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fe9f9b1f-bc6d-465e-8c86-c226d4e72702?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5727,18 +6383,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
-<td>Customer Service Engineer 🇺🇸</td>
+<td>Customer Service Engineer 🛂 🇺🇸</td>
 <td>Columbia, MO</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f1f6d62a-40c6-4084-a629-d8fd26d95f16?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Kodiak Solutions</strong></td>
-<td>Helpdesk Engineer</td>
-<td>Indianapolis, IN</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/dd4aa360-f10f-42a1-9ec1-11c45e9e36b2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5750,43 +6398,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>M.A. Polce</strong></td>
-<td>Support Services Engineer</td>
-<td>Rome, NY</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/e9f95a1d-8df2-4322-911b-c9b1c5632604?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>ManTech</strong></td>
-<td>Queue Coordinator 🛂</td>
-<td>Annapolis Junction, MD</td>
-<td>$66k-$109k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/74719367-1785-4137-b528-0f0b19e3495e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Marsh</strong></td>
 <td>Senior Application Support Administrator</td>
 <td>Remote in USA</td>
 <td>$53k-$92k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bff1e079-4c86-4a11-af28-929f18d5d183?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Mesabi Metallics</strong></td>
-<td>IT Support Specialist</td>
-<td>Iowa</td>
-<td>$60k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/96f2b0be-1661-49ad-8875-e96933223b9f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Minnesota State</strong></td>
-<td>Information Technology Specialist 1</td>
-<td>St Paul, MN</td>
-<td>$26-$39/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/256be222-4985-49f9-8602-2fa3ae07e468?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5811,14 +6427,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>New York, NY</td>
 <td>$86k-$106k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a1b0bb65-8e5a-4b80-b8de-5ccbe02de633?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>NextGen Security</strong></td>
-<td>Senior IT Specialist</td>
-<td>Exton, PA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d09c833e-5b34-4d7a-9349-303dbb52148d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5847,10 +6455,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>Oracle</strong></td>
-<td>Federal Customer Service Administrator 🛂 🇺🇸</td>
-<td>United States</td>
-<td>$16-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/643f940c-ddff-4a3b-89b7-75937e332ddf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>Support Technician</td>
+<td>Prescott, AZ</td>
+<td>$21-$45/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8dcdb669-bda4-45d4-b3d7-468ee11aa154?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5859,6 +6467,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Oklahoma City, OK</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/5328a138-42da-419c-81d5-2146d0ceec83?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Pansophic Learning</strong></td>
+<td>Technical Support Engineer</td>
+<td>Parma, OH</td>
+<td>$25-$28/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a75a40f1-9ce4-44a2-a784-483cf6228022?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5887,6 +6503,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td>↳</td>
+<td>End User Operations Manager 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$135k-$216k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ece5091d-7f59-48a9-8dda-0cb633e6bb9e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>AV/VTC Technician 🛂</td>
 <td>Hurlburt Field, FL</td>
 <td>$66k-$106k/yr</td>
@@ -5910,6 +6534,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
+<td><strong>Public Health Management Corporation</strong></td>
+<td>IT Systems Specialist</td>
+<td>Philadelphia, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8b4a6b82-afa7-4dc4-95d2-c4e4e29af7fa?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
 <td><strong>RapidRatings</strong></td>
 <td>Senior IT Systems Administrator</td>
 <td><details><summary><strong>3 locations</strong></summary>Remote in USA<br>New York, NY<br>Quincy, MA</details></td>
@@ -5926,11 +6558,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Rocket Lab Corporation</strong></td>
-<td>Senior IT Support Analyst 1 🛂 🇺🇸</td>
-<td>Albuquerque, NM</td>
+<td><strong>Revivn</strong></td>
+<td>Junior IT Helpdesk Technician</td>
+<td>Brooklyn, NY</td>
+<td>$26-$28/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c482467e-17cf-4c0b-8d88-c4113c136061?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>SAIC</strong></td>
+<td>Technical Services Associate 🛂 🇺🇸</td>
+<td>Huntsville, AL</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/45658bdd-5260-4139-85e9-d39d1ba211ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/cc31cffb-e71e-4f58-a191-783a6035a3f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5939,14 +6579,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Austin, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/64716de3-ac52-40f3-95b5-9884e3d1599a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Schneider Electric</strong></td>
-<td>Top Executive Support Tech Partner</td>
-<td>Boston, MA</td>
-<td>$102k-$152k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a9eb5257-e6b5-4b92-91ef-97c11faa5313?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -5963,6 +6595,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Downers Grove, IL</td>
 <td>$55k-$60k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/d59b03fa-a7f9-450f-bcf0-c94478e5e123?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Sikich</strong></td>
+<td>Service Desk Supervisor</td>
+<td>Remote in USA</td>
+<td>$80k-$100k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d241ed82-191e-40a8-a513-7d4357e409c0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -6022,22 +6662,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Tesla</strong></td>
-<td>Access Controls Technician</td>
-<td>Austin, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/c5da10e4-8459-4772-9df7-f66bd1f705d7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>The IT Company</strong></td>
-<td>Senior IT Support Specialist</td>
-<td>Knoxville, TN</td>
-<td>$65k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fff3a39a-44b1-4cec-8608-81513acd59f6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Tierpoint</strong></td>
 <td>HDS Support Analyst</td>
 <td>Remote in USA</td>
@@ -6051,6 +6675,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>San Francisco, CA</td>
 <td>$190k-$240k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a6dfb997-dcb1-4c30-8a6e-f084722b8b62?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Universal Health Services</strong></td>
+<td>IS Support Tech</td>
+<td>Denison, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/9b982262-93cc-4240-b848-b02f6b570a17?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Information Systems Support Specialist/Senior Support Technician</td>
+<td>Denison, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/2995a7e0-27e9-407d-9cfb-e2a43567af33?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -6086,11 +6726,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
+<td><strong>Accenture</strong></td>
+<td>Cloud Support Specialist 🛂</td>
+<td>Suitland-Silver Hill, MD</td>
+<td>$89k-$170k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2b734ae4-cacc-4817-96cc-fd84cf960e37?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>ActioNet</strong></td>
-<td>Help Desk Technician 3 🛂 🇺🇸</td>
+<td>Help Desk Technician 4 🛂 🇺🇸</td>
 <td>Washington, DC</td>
-<td>$36k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8fad7068-685a-4de5-8d3a-bc819b442d53?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>$44k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/4691204f-8809-40a7-8975-09697a7c2252?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Help Desk Technician 4 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$44k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/37d4f307-492f-4280-a532-2dbde37a9a96?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6098,7 +6754,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Help Desk Technician 3 🛂 🇺🇸</td>
 <td>Washington, DC</td>
 <td>$36k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/7d9c76de-9a1c-401d-87a3-87ff404287f6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8fad7068-685a-4de5-8d3a-bc819b442d53?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6118,6 +6774,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
+<td><strong>Amazon</strong></td>
+<td>IT Support Engineer 1</td>
+<td>Seattle, WA</td>
+<td>$30-$42/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/6edb53ec-fa64-4980-857a-36c134e5b192?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>Amentum</strong></td>
 <td>IT Support Technician 🛂 🇺🇸</td>
 <td>Camarillo, CA</td>
@@ -6127,34 +6791,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>AppDirect</strong></td>
-<td>Senior Infrastructure Cloud Support Technician</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/60de8c1b-dd47-4b66-87ad-05b52a2efaba?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Infrastructure-Cloud Support Technician</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/6dbc31fd-b267-419e-9b90-86dbce809662?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Cloud Technician</td>
 <td>Montreal, QC, Canada</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/32ca602a-eacc-4a4b-8631-a64a87e35bdc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Archipelago Companies</strong></td>
-<td>AV &amp; Technology Lead</td>
-<td>Newport Beach, CA</td>
-<td>$90k-$110k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d563f4b3-5a1e-4b79-9c8d-794d500c548b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6182,11 +6822,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td>↳</td>
-<td>Operations Technician</td>
-<td>Chihuahua, Mexico</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/20fb9f30-916b-4a69-91b7-987d8800fd73?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Axon</strong></td>
+<td>IT Support Technician 5</td>
+<td>Boston, MA</td>
+<td>$38-$53/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ca397590-a2c9-40bf-be26-9e937f4022e6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6230,6 +6870,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
+<td>↳</td>
+<td>Unified Communications Administrator 🛂</td>
+<td>Washington, DC</td>
+<td>$87k-$182k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/acd7cf46-0c18-4e13-9b68-11d7567d7b30?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>CDW</strong></td>
 <td>System Administrator</td>
 <td>Las Vegas, NV</td>
@@ -6246,11 +6894,35 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
+<td><strong>Chadwell Supply</strong></td>
+<td>Technical Support Specialist</td>
+<td>Tampa, FL</td>
+<td>$18-$20/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0fcceabe-7e81-4f09-b63f-557e50d83ef0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>Citi</strong></td>
+<td>Applications Support Senior Analyst</td>
+<td>Irving, TX</td>
+<td>$96k-$145k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ab6a6598-c64f-4970-a80a-362593123d23?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>CommTech Industries</strong></td>
 <td>IT Support Technician</td>
 <td><details><summary><strong>3 locations</strong></summary>Metairie, LA<br>Hammond, LA<br>Covington, LA</details></td>
 <td>$40k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/4c75e494-0aa0-449f-9bf2-ab7f91bc2c47?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>Conduent</strong></td>
+<td>IT End User Support Associate 4</td>
+<td>Hermosillo, Sonora, Mexico</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/2534f5c4-13f7-4e73-b5df-c72796624ca5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6294,11 +6966,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Custom Computer Specialists</strong></td>
-<td>Associate Systems Engineer</td>
-<td>Wilmington, DE</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4f673f29-7788-4879-b79d-d15278775e7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>CubX</strong></td>
+<td>IT Helpdesk Tier 2</td>
+<td>Lakewood, NJ</td>
+<td>$55k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/22f708e1-634d-4ed3-8b44-577b655c49c3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Helpdesk Tier 2</td>
+<td>Glendale, AZ</td>
+<td>$55k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/93167e9c-567b-4aac-892b-30e4387af355?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6307,6 +6987,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>2 locations</strong></summary>Dallas, TX<br>Chicago, IL</details></td>
 <td>$47k-$112k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/233836fb-6bf6-442c-a508-dab44dbf6416?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>DotDash Meredith</strong></td>
+<td>IT Service Desk Analyst</td>
+<td>New York, NY</td>
+<td>$36/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2984a909-5acb-47b1-8717-b22c51ec636e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6366,27 +7054,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>First Commonwealth Bank</strong></td>
-<td>IT Support Desk Technician</td>
-<td>Indiana</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/527573f1-fa51-46b6-b9be-83cef6aaa355?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Florida Orthopaedic Institute</strong></td>
-<td>Clinical Informatics Technician</td>
-<td><details><summary><strong>4 locations</strong></summary>Orlando, FL<br>Deltona, FL<br>Kissimmee, FL<br>Winter Garden, FL</details></td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9b6228fd-7d07-4b87-a53a-55c2aca93d3b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Fortune Brands</strong></td>
 <td>IT Technical Support</td>
 <td>Brookings, SD</td>
 <td>$40k-$66k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/543c742f-2b56-4209-9840-d559e508c0f9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>G&amp;S Business Communications</strong></td>
+<td>IT and AI Systems Specialist</td>
+<td>Raleigh, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/fc7eeea2-df09-41f1-8d13-dee436d9dec6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>General Dynamics</strong></td>
+<td>Program Representative</td>
+<td>Groton, CT</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/590c96d5-8933-406a-8e76-2b30a39f326f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6423,6 +7111,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 </tr>
 <tr>
 <td><strong>GovCIO</strong></td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Burbank, CA</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fb169c71-100b-4455-a127-5b1b46a33c7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Atlanta, GA</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e353313f-bee5-4912-8add-d861d0ff2bac?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Site Support Engineer 🛂 🇺🇸</td>
+<td>Marshfield, WI</td>
+<td>$62k-$75k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1819d8be-9ffa-4136-9296-7d62713faf88?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Site Support Engineer 🛂 🇺🇸</td>
 <td>Newark, NJ</td>
 <td>$62k-$75k/yr</td>
@@ -6486,43 +7198,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Intermountain Healthcare</strong></td>
-<td>Caregiver Field Support Staff</td>
-<td>Lafayette, CO</td>
-<td>$29-$46/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/55dea1cb-f61e-4c50-9026-8a65369b4842?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>ISOutsource</strong></td>
-<td>Field Support Technician</td>
-<td>Bothell, WA</td>
-<td>$70k-$85k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/9aa4df03-e40a-4a17-99c8-cdffc23e266b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Jefferson County Colorado</strong></td>
 <td>IT Support Specialist 3</td>
 <td>Golden, CO</td>
 <td>$32-$34/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/09d280d7-ed25-49b8-af71-2cb6e3876e00?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Jeppesen ForeFlight</strong></td>
-<td>IT Operations Engineer</td>
-<td>Austin, TX</td>
-<td>$82k-$100k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a76935fd-2836-4cbe-8538-d5a31ac6b0d8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>JobSiteCare</strong></td>
-<td>IT Support &amp; Asset Specialist</td>
-<td>Port St. Lucie, FL</td>
-<td>$23-$26/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/dcd5e901-5a2e-4f9d-98cb-47b8e45874f8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6558,6 +7238,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
+<td><strong>Kodiak Solutions</strong></td>
+<td>Helpdesk Engineer</td>
+<td>Indianapolis, IN</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/dd4aa360-f10f-42a1-9ec1-11c45e9e36b2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>Les Olson IT</strong></td>
 <td>IT Field Technician</td>
 <td>Ogden, UT</td>
@@ -6566,11 +7254,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Lowe&#x27;s</strong></td>
-<td>Technology Support Technician</td>
-<td>Houston, TX</td>
+<td><strong>M.A. Polce</strong></td>
+<td>Support Services Engineer</td>
+<td>Rome, NY</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b8394a7f-2df1-46e7-b8d7-4e6484284507?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e9f95a1d-8df2-4322-911b-c9b1c5632604?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6590,6 +7278,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
+<td><strong>ManTech</strong></td>
+<td>Queue Coordinator 🛂</td>
+<td>Annapolis Junction, MD</td>
+<td>$66k-$109k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/74719367-1785-4137-b528-0f0b19e3495e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>Mass General Brigham</strong></td>
 <td>Network Technician</td>
 <td>Boston, MA</td>
@@ -6603,6 +7299,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>United States</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/acf23ba3-4a0c-43b6-9fa4-aff02e1ab2f7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>Mesabi Metallics</strong></td>
+<td>IT Support Specialist</td>
+<td>Iowa</td>
+<td>$60k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/96f2b0be-1661-49ad-8875-e96933223b9f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6638,14 +7342,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Navan</strong></td>
-<td>IT Support Engineer</td>
-<td>New York, NY</td>
-<td>$54k-$120k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b7ff5156-44b8-4de7-878b-b3633374639d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>NBT Bank</strong></td>
 <td>Technical Associate 2 🛂</td>
 <td><details><summary><strong>4 locations</strong></summary>Williamsville, NY<br>Norwich, NY<br>Canajoharie, NY<br>Lakeville, Salisbury, CT</details></td>
@@ -6670,11 +7366,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Northmarq</strong></td>
-<td>Security Support Specialist 2 🛂</td>
-<td>Minneapolis, MN</td>
-<td>$26-$31/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8b24bf1e-bd92-46d8-9d6e-ac267ab6e7d4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>NextGen Security</strong></td>
+<td>Senior IT Specialist</td>
+<td>Exton, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d09c833e-5b34-4d7a-9349-303dbb52148d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6686,43 +7382,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Occam Solutions</strong></td>
-<td>Mid-Level Service Desk Technician 🛂</td>
-<td>Fort Liberty, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/e8ab5615-ffd2-4f1e-b346-4ffce6558ce5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Junior Service Desk Technician 🛂</td>
-<td>Tampa, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/71d919c9-5806-4e8f-bcb5-227c4b9a5b48?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Mid-Level Service Desk Technician 🛂</td>
-<td>Tampa, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d044f4e4-7109-4e10-85e3-e0979d2723a9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Service Desk Technician 🛂</td>
-<td>Fort Liberty, NC</td>
-<td>$60k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/04669b2b-00f8-42d6-8375-e370fa3ef00f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Service Desk Technician</td>
-<td>Fort Liberty, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a99cdccd-5cf0-4784-ba33-66f0c95678d9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Oracle</strong></td>
+<td>Federal Customer Service Administrator 🛂 🇺🇸</td>
+<td>United States</td>
+<td>$16-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/643f940c-ddff-4a3b-89b7-75937e332ddf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6758,14 +7422,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Phase Technologies</strong></td>
-<td>IT Support Technician</td>
-<td>Rapid City, SD</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/30da646b-328e-4cfc-8685-f51f4f9cf3d5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Public Partnerships (PPL)</strong></td>
 <td>Service Desk Specialist</td>
 <td>New York, NY</td>
@@ -6798,11 +7454,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Resource Management Concepts</strong></td>
-<td>Computer Support Technician</td>
-<td>Hill AFB, UT</td>
-<td>$75k-$95k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/039c145a-6fde-43f1-afcb-03ee2bbc3500?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Rocket Lab Corporation</strong></td>
+<td>Senior IT Support Analyst 1 🛂 🇺🇸</td>
+<td>Albuquerque, NM</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/45658bdd-5260-4139-85e9-d39d1ba211ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>Schneider Electric</strong></td>
+<td>Top Executive Support Tech Partner</td>
+<td>Boston, MA</td>
+<td>$102k-$152k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a9eb5257-e6b5-4b92-91ef-97c11faa5313?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6838,14 +7502,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Sportable</strong></td>
-<td>Support Technician</td>
-<td>Remote in USA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9a76a3be-6daa-432b-8280-7ca728901dea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Susquehanna International Group</strong></td>
 <td>End-User Support Engineer 🛂</td>
 <td>Chicago, IL</td>
@@ -6854,19 +7510,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Targeted Solutions</strong></td>
-<td>Information Technology/Information Assurance Specialist 1 🛂</td>
-<td>Albuquerque, NM</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/1b86d894-befa-41a7-a0d3-8c194018aadb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>TeamBuilder</strong></td>
 <td>Internal IT Security Manager</td>
 <td>Remote in USA</td>
 <td>$95k-$125k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/38dda944-c716-4630-a717-ace09cc518b5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>Tesla</strong></td>
+<td>Access Controls Technician</td>
+<td>Austin, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c5da10e4-8459-4772-9df7-f66bd1f705d7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>The IT Company</strong></td>
+<td>Senior IT Support Specialist</td>
+<td>Knoxville, TN</td>
+<td>$65k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fff3a39a-44b1-4cec-8608-81513acd59f6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6902,27 +7566,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Tri Source International</strong></td>
-<td>IT Support Technician</td>
-<td>Valencia, Santa Clarita, CA</td>
-<td>$52k-$62k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/84a89e2e-717b-477e-b983-4bd475406cd0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Trinzic</strong></td>
 <td>Senior IT Customer Support Analyst</td>
 <td>Chantilly, VA</td>
 <td>$65k-$85k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9b6a8daa-4589-4b96-97d8-43adb5507a66?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Universal Engineering Sciences</strong></td>
-<td>IT Support Specialist 🛂</td>
-<td>St. Louis, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/fdbfec4b-0c51-4e81-a5c7-c326fff041f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -6958,35 +7606,19 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>WEC Energy Group</strong></td>
-<td>IT Service Desk Representative Level 2 🛂</td>
-<td>Milwaukee, WI</td>
-<td>$32-$54</td>
-<td><div align="center"><a href="https://simplify.jobs/p/05b486f7-7213-44cc-bd38-1902a5152353?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Wood River Federal</strong></td>
-<td>Computer User Support Specialist</td>
-<td>San Antonio, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/8f02068b-6f03-472a-b44f-b7f2736d17a7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>ZS</strong></td>
-<td>Technical Support Associate 🛂</td>
-<td><details><summary><strong>2 locations</strong></summary>Foster City, CA<br>South San Francisco, CA</details></td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/dd06a065-5ab8-4cff-a2ed-4b0175803139?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Accenture</strong></td>
 <td>Tech Support Analyst 🛂</td>
 <td>Atlanta, GA</td>
 <td>$20-$50/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/d8e585e8-43d3-4d29-b554-6b2c32deac08?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>ActioNet</strong></td>
+<td>Help Desk Technician 3 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$36k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/7d9c76de-9a1c-401d-87a3-87ff404287f6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7014,14 +7646,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Amazon</strong></td>
-<td>IT Support Associate 2</td>
-<td>Fort Myers, FL</td>
-<td>$28-$38/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b31f0e0a-f5fd-459d-a6a8-2e21bc38ebb9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
 <td><strong>Amentum</strong></td>
 <td>Service Desk Support 🛂</td>
 <td>Vienna, VA</td>
@@ -7035,6 +7659,30 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Tacoma, WA</td>
 <td>$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/232a53d6-d510-4015-b9fa-3cf6a18c1911?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>AppDirect</strong></td>
+<td>Senior Infrastructure Cloud Support Technician</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/60de8c1b-dd47-4b66-87ad-05b52a2efaba?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Senior Infrastructure-Cloud Support Technician</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6dbc31fd-b267-419e-9b90-86dbce809662?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Archipelago Companies</strong></td>
+<td>AV &amp; Technology Lead</td>
+<td>Newport Beach, CA</td>
+<td>$90k-$110k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d563f4b3-5a1e-4b79-9c8d-794d500c548b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7054,22 +7702,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Ascend Technologies</strong></td>
-<td>IT Field Support Engineer</td>
-<td>Little Rock, AR</td>
-<td>$55k-$62k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3ba94c5b-5175-4a21-a230-07f9c4385908?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>ASSA ABLOY</strong></td>
-<td>IT Workplace Specialist</td>
-<td>Monroe, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/2d95d3a1-ca93-4084-981a-b669bfef986c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
 <td><strong>Austin Community College District</strong></td>
 <td>Educational Technologist</td>
 <td>Austin, TX</td>
@@ -7083,6 +7715,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Dayton, OH</td>
 <td>$70k-$85k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c0b2028a-9f35-4b6b-ab6c-ab42e7914bf7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>AutoZone</strong></td>
+<td>Operations Technician</td>
+<td>Chihuahua, Mexico</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/20fb9f30-916b-4a69-91b7-987d8800fd73?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7150,18 +7790,10 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Community Health Systems</strong></td>
-<td>Personal Computer Technician</td>
-<td>Birmingham, AL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5a1312c0-a4d7-48a3-817f-b1b7b10440a1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
 <td><strong>CompTech</strong></td>
 <td>Computer Operator</td>
 <td>Columbus, OH</td>
-<td>$24/hr</td>
+<td>$22/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/d9c5ef64-cbee-45f3-b37f-710c64ed44df?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
@@ -7190,11 +7822,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Courser</strong></td>
-<td>IT Support Services 1 - Help Desk</td>
-<td>Tampa, FL</td>
+<td><strong>Custom Computer Specialists</strong></td>
+<td>Associate Systems Engineer</td>
+<td>Wilmington, DE</td>
 <td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d7546b01-78a0-4d76-bad3-7eee80fdfb41?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4f673f29-7788-4879-b79d-d15278775e7d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7211,6 +7843,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Chicago, IL</td>
 <td>$29-$45/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9cf2d497-02d3-4b8f-92a2-63d340715d1a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>First Commonwealth Bank</strong></td>
+<td>IT Support Desk Technician</td>
+<td>Indiana</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/527573f1-fa51-46b6-b9be-83cef6aaa355?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Florida Orthopaedic Institute</strong></td>
+<td>Clinical Informatics Technician</td>
+<td><details><summary><strong>4 locations</strong></summary>Orlando, FL<br>Deltona, FL<br>Kissimmee, FL<br>Winter Garden, FL</details></td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/9b6228fd-7d07-4b87-a53a-55c2aca93d3b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7251,22 +7899,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>McLean, VA</td>
 <td>$143k-$191k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/75ed85eb-9719-434f-acbd-ddfac55d52dd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Gersh Autism</strong></td>
-<td>IT Support Specialist Level 1</td>
-<td>Concord, NH</td>
-<td>$25/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/71f93dac-c506-4f04-b21e-dd33851e8f05?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>GovCIO</strong></td>
-<td>Service Desk Agent 🛂 🇺🇸</td>
-<td>Remote in USA</td>
-<td>$31/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/9e9e670e-12c7-46d0-93e9-044a6d42b607?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7318,6 +7950,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
+<td><strong>ISOutsource</strong></td>
+<td>Field Support Technician</td>
+<td>Bothell, WA</td>
+<td>$70k-$85k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9aa4df03-e40a-4a17-99c8-cdffc23e266b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
 <td><strong>IT Solutions Technology Partners</strong></td>
 <td>Associate Technician</td>
 <td>St. Louis, MO</td>
@@ -7339,6 +7979,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>4 locations</strong></summary>Boston, MA<br>Houston, TX<br>Los Angeles, CA<br>White Plains, NY</details></td>
 <td>$45-$55/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/e2d41511-a121-4741-a181-72a87e90aa53?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Jeppesen ForeFlight</strong></td>
+<td>IT Operations Engineer</td>
+<td>Austin, TX</td>
+<td>$82k-$100k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a76935fd-2836-4cbe-8538-d5a31ac6b0d8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>JobSiteCare</strong></td>
+<td>IT Support &amp; Asset Specialist</td>
+<td>Port St. Lucie, FL</td>
+<td>$23-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/dcd5e901-5a2e-4f9d-98cb-47b8e45874f8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -7476,662 +8132,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>$65k-$70k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/45f9ae4b-bbe6-4b51-86b9-a25a573cbc47?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Microsoft Windows Deployment Technician</td>
-<td>Marion, IL</td>
-<td>$65k-$70k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3a214c23-b523-4c45-b437-e19fc1c00099?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Installation Field Engineer</td>
-<td>Poplar Bluff, MO</td>
-<td>$75k-$80k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c513ceca-fdc0-47fd-b15c-7f5e8b3be466?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Microsoft Windows Field Deployment Technician</td>
-<td>Poplar Bluff, MO</td>
-<td>$65k-$70k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/227930c0-220b-41c3-acb0-e3f90ea88bd2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Microsoft Windows Field Deployment Technician</td>
-<td>St. Louis, MO</td>
-<td>$45k-$48k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b66d9f0b-818b-4ae1-9798-3ab0cb010aa7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Microsoft Windows Field Deployment Technician</td>
-<td>Poplar Bluff, MO</td>
-<td>$45k-$48k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0e7960d4-5ddb-4c3f-929a-05f3a236a431?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Microsoft Windows Field Deployment Technician</td>
-<td>Marion, IL</td>
-<td>$45k-$48k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/dc6b9668-2de7-45ac-a168-1b1e4d58856d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Nueces County</strong></td>
-<td>Micro Computer Specialist</td>
-<td>United States</td>
-<td>$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/19ebd25a-c7cc-492b-8b2a-002e47d9d8a0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Ohio State University</strong></td>
-<td>Manager 1 IT Service Support</td>
-<td>Columbus, OH</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b2fb6b08-087c-478b-b2af-a2be47b826da?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Ontic</strong></td>
-<td>IT Helpdesk Support Technician 🇺🇸</td>
-<td>Creedmoor, NC</td>
-<td>$23-$26/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3bfcd5bf-317f-473f-bf18-ed11c77c1601?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Optus, Inc</strong></td>
-<td>Help Desk Technician</td>
-<td>Jonesboro, AR</td>
-<td>$17-$18/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/59948989-774c-4412-96e1-0da9b4d159c2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Osmo</strong></td>
-<td>Lab &amp; Manufacturing IT Support Specialist 🛂</td>
-<td>Elizabeth, NJ</td>
-<td>$10k-$100k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ecf75877-c1c9-48db-8078-9b1aa58eed4e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Parallel Web Systems</strong></td>
-<td>Help Desk Admin</td>
-<td>New York, NY</td>
-<td>$120k-$170k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/305254d5-c6e2-43aa-b35d-5d64029f13d3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Pennant Group</strong></td>
-<td>IT Field Services Team Lead</td>
-<td>Eagle, ID</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/cc5a053d-3bb6-41e1-a4e4-bc0c7025f0be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Peraton</strong></td>
-<td>Senior Service Desk Technician 🛂 🇺🇸</td>
-<td>Albuquerque, NM</td>
-<td>$80k-$128k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/329803ce-3b3e-4bcb-879f-1fa48d5cd199?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Senior Service Desk Technician 🛂 🇺🇸</td>
-<td>Albuquerque, NM</td>
-<td>$80k-$128k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4207318b-46e3-477a-9dc5-4fc90837f163?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Service Desk Manager 🛂 🇺🇸</td>
-<td>Albuquerque, NM</td>
-<td>$80k-$128k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/906836fd-93b8-4ad0-8b2a-b8c1db483a1e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Customer Technical Specialist 🛂 🇺🇸</td>
-<td>Wichita, KS</td>
-<td>$30k-$48k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4787fac4-99bc-4c15-adee-cc358b94967b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Customer Technical Specialist 🛂 🇺🇸</td>
-<td>Romulus, MI</td>
-<td>$39k-$62k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b3d8a99c-6107-4069-a31e-9f3a8cfa0e42?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Voice and Video Engineer 🛂</td>
-<td>Washington, DC</td>
-<td>$86k-$138k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/17f2422c-0760-4272-a5dc-d9363bf8e0ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>PPL</strong></td>
-<td>Director Site Technology and Experience Rhode Island Energy</td>
-<td>Johnston, RI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5db3af84-3a4a-4847-bc31-502468e17ca8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Premier</strong></td>
-<td>Manager Supply Chain Support and Training Services</td>
-<td>New York, NY</td>
-<td>$90k-$150k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d035ada8-d646-4ee5-99b9-d0d6b6e4dc43?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Raptor Technologies</strong></td>
-<td>Desktop Support Specialist</td>
-<td>Houston, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/083eae2c-ed66-4300-8394-a48690c41479?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Rock Dental Brands</strong></td>
-<td>IT Support Specialist</td>
-<td>Little Rock, AR</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/02473533-98ad-4eb6-a08c-ae696750d764?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SAIC</strong></td>
-<td>Help Desk Engineer 1 🛂 🇺🇸</td>
-<td>Princeton, NJ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/493ed3f6-2222-42f4-8d93-061e30a64c2f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>San Antonio Regional Hospital</strong></td>
-<td>Information Technology Service Desk Specialist</td>
-<td>Upland, CA</td>
-<td>$25-$38/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c03ae3a3-fc66-4fc6-a9b3-f0639a93e506?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Sonepar</strong></td>
-<td>Technical Support Representative 2</td>
-<td>Cranbury, NJ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/74816d6a-582c-40f1-a43e-fcbc512e4caa?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Strategic Education</strong></td>
-<td>Senior Corporate Executive Support Analyst</td>
-<td>Herndon, VA</td>
-<td>$95k-$143k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e94ccbfc-b7cb-4e89-aac4-9b6869e83e8d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SyberJet Aircraft</strong></td>
-<td>Helpdesk Analyst</td>
-<td>Chandler, AZ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/71dd276e-72ed-4417-894f-b1687c990ec2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>The Atlas Group</strong></td>
-<td>IT Helpdesk Technician</td>
-<td>Phoenix, AZ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d65cd353-18bb-4258-b5e6-6e4ebf3c71fb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Tusker</strong></td>
-<td>Computer Technician</td>
-<td>Buffalo Grove, IL</td>
-<td>$20-$25/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/58304f44-464d-4c98-8e03-f4d306b662b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Unisys</strong></td>
-<td>VIP Desk Side Support</td>
-<td>Tarrytown, NY</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/be893521-f3b9-4188-beed-b859ed009cb5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>VIP Desk Side Support</td>
-<td>Tarrytown, NY</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/69b9a6b4-960e-4328-9a0f-f0de33639894?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>University of Wisconsin-Madison</strong></td>
-<td>IT/AV Specialist 🛂</td>
-<td>Madison, WI</td>
-<td>$25/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3ac3f0bf-c49b-4276-b3ca-e8d120aad7af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>UT Southwestern Medical Center</strong></td>
-<td>Service Desk Quality Reporting Analyst</td>
-<td>Dallas, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/32f5b208-74fc-4a03-b075-15544acfe89c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Vercel</strong></td>
-<td>IT Operations Engineer</td>
-<td>New York, NY</td>
-<td>$136k-$204k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/08f9b474-ba40-4c6b-9116-e4e9d58a0abd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Vertin</strong></td>
-<td>Tier 1 Help Desk Technician</td>
-<td>Wahpeton, ND</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/de95ecd2-6fdb-49b8-8fd6-018faf37f093?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Vibrant Emotional Health</strong></td>
-<td>Technical Support Specialist Level 2</td>
-<td>Remote in USA</td>
-<td>$37-$49/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3ec9b469-0ee3-4e0b-92f3-21c1b615802c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Wash U</strong></td>
-<td>Senior Director IT End User Experience &amp; DCIO Operations</td>
-<td>St. Louis, MO</td>
-<td>$130k-$228k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/43f22174-8242-42f7-b8ae-c53db8a2e90d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>AdventHealth</strong></td>
-<td>Supervisor IT Support Technicians</td>
-<td>Mansfield, TX</td>
-<td>$57k-$106k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/b1b35320-7959-4e63-b455-51ca38883d6f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Amentum</strong></td>
-<td>Client Support Administrator 🛂 🇺🇸</td>
-<td>Holloman AFB, NM</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/cba7759d-54ae-4fbd-9c34-9d6fdfef5c68?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Apogee Engineering</strong></td>
-<td>Analytical Operations Specialist 2 🛂 🇺🇸</td>
-<td>Offutt AFB, NE</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/647d3456-50b7-434f-a562-3976184c237e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Boldyn Networks</strong></td>
-<td>Field Service Representative</td>
-<td>Shreveport, LA</td>
-<td>$25-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/362d2f25-b38e-44fe-b324-14524bc0e024?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Field Service Representative</td>
-<td>Richmond, IN</td>
-<td>$25-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/2faa48e5-4fad-45a1-bc3d-adfaa34138b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>CACI</strong></td>
-<td>24/7 User Support and System Specialist 🛂</td>
-<td>Denver, CO</td>
-<td>$75k-$158k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a51e8201-1767-4594-844f-00129c925cb1?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Lead Nautilus Helpdesk Support/Systems Administrator</td>
-<td>Washington, DC</td>
-<td>$104k-$218k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/695769ae-d720-4ba3-a40f-603f36d53e4e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Church &amp; Dwight</strong></td>
-<td>IT Support Engineer</td>
-<td>Harrisonville, MO</td>
-<td>$71k-$101k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ae75dc75-67c0-4e6b-85fc-0bb64a3edf9f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>CoxHealth</strong></td>
-<td>IT Field Support Technician 1</td>
-<td>Springfield, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Field Support Technician 2</td>
-<td>Springfield, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/82689571-84ab-49a6-97b1-efb40a7ac6da?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Customer Support Analyst 1</td>
-<td>Springfield, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/95974edd-fed7-4301-b0ba-b93e6cfaecc8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Field Support Specialist 1</td>
-<td>Springfield, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/55a97234-5132-4c6e-9852-414e68c25555?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Creative Artists Agency</strong></td>
-<td>Regional Service Desk Leader</td>
-<td>Nashville, TN</td>
-<td>$115k-$149k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/72749cb2-5219-4254-b161-9db24c9c6940?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Cushman &amp; Wakefield</strong></td>
-<td>Desktop Support Specialist</td>
-<td>St. Louis, MO</td>
-<td>$25-$30</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3eef4106-5811-4695-84c0-5c1a3f8d6dbe?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>CVS Health</strong></td>
-<td>Field Service Technician</td>
-<td>Pennsylvania</td>
-<td>$18-$35/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d69dd733-a213-4e16-99c3-eda721890b24?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Davis Technology Management</strong></td>
-<td>Help Desk Technician</td>
-<td>Remote in USA</td>
-<td>$50k-$60k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4084eaed-69a3-4126-87b0-b4f8806ac2d0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>After Hours Help Desk Technician</td>
-<td>Remote in USA</td>
-<td>$24-$31/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/3c975a99-7c9d-41fe-a08e-261ff973f4f6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Digacore</strong></td>
-<td>IT Help Desk Technician</td>
-<td>Lakewood, NJ</td>
-<td>$45k-$52k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d1e43ab3-1988-45fb-a40a-43e1386c4a84?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Service Coordinator</td>
-<td>Remote in USA</td>
-<td>$48k-$60k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/cf3b1e57-e843-44e3-a584-e4fed7543456?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>DMI</strong></td>
-<td>Field Services Manager 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$90k-$113k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6c3100be-ee6d-47cf-8f0d-54eacdf7ec4a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Mission/Site Support Lead 🛂 🇺🇸</td>
-<td>Newark, NJ</td>
-<td>$73k-$92k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/5f89751c-256b-43a3-aadb-953ea7a0f2b0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Flextronics International</strong></td>
-<td>IT Support Technician 🛂</td>
-<td>Austin, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/9e6b22dc-275f-49c8-9400-b969b595c2cc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Fort Lewis College</strong></td>
-<td>Helpdesk Technician</td>
-<td>Durango, CO</td>
-<td>$21-$21/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/f3db592a-515b-4f60-af7d-63cbe066f15b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>General Dynamics Information Technology</strong></td>
-<td>Technical Help Desk Professional 🛂</td>
-<td>Texas</td>
-<td>$26-$36/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1da8eb85-119b-4045-8586-78fca8d80089?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>GFA</strong></td>
-<td>IT Specialist</td>
-<td>Valley, AL</td>
-<td>$55k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a358001f-0695-4f3b-9035-ccd48132a215?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Gusto</strong></td>
-<td>Senior IT Geek</td>
-<td><details><summary><strong>2 locations</strong></summary>Denver, CO<br>Atlanta, GA</details></td>
-<td>$39-$46/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c5bbc623-0e58-434c-a08a-6f5eb72e2785?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Howden</strong></td>
-<td>Joiners, Movers and Leavers Lead</td>
-<td>New York, NY</td>
-<td>$80k-$100k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/24c89df1-0c6d-4f2d-ac13-e40358527747?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>J.Crew</strong></td>
-<td>Desktop Support Analyst</td>
-<td>Lynchburg, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d9dc199e-15ee-4ede-982a-632bb79fcd31?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Desktop Support Analyst</td>
-<td>Lynchburg, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/3cbf1cab-3ed0-4207-bfbe-3b40029733ef?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Johnson Controls</strong></td>
-<td>Operations Analyst 🛂 🇺🇸</td>
-<td><details><summary><strong>2 locations</strong></summary>Aurora, CO<br>Kansas City, MO</details></td>
-<td>$23-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d1ef8221-dd3d-4b58-b207-653621bd799e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Kenco Management Services</strong></td>
-<td>Business Systems Analyst</td>
-<td>Buckeye, AZ</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/c8ecb6eb-e6e1-4c1e-8547-76ad59985ad5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Leidos</strong></td>
-<td>Technical Support Analyst</td>
-<td>Oklahoma City, OK</td>
-<td>$61k-$110k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/352fb15f-14db-4ad3-a331-e834560a4c0f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Technical Support Analyst</td>
-<td>Oklahoma City, OK</td>
-<td>$61k-$110k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fecad916-538f-4920-9c4f-5a72fe63a2bc?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Service Desk RDM Tier 2 Technician 🛂 🇺🇸</td>
-<td>Norfolk, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/505f5ab3-5065-4dbf-a37f-a63a8f1bd343?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Madewell</strong></td>
-<td>Desktop Support Analyst</td>
-<td>Lynchburg, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/462a2087-b54b-44d9-b53b-d2265841eab6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Mass General Brigham</strong></td>
-<td>Travel Support Technician 1</td>
-<td><details><summary><strong>5 locations</strong></summary>Foxborough, MA<br>Pembroke, MA<br>Norwood, MA<br>Milford, MA<br>Canton, MA</details></td>
-<td>$20-$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6901ec0c-59ac-4e1e-b537-22faccd62388?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>MV Transportation</strong></td>
-<td>Junior Computer Network Administrator</td>
-<td>Baltimore, MD</td>
-<td>$34-$35</td>
-<td><div align="center"><a href="https://simplify.jobs/p/4b3e3bab-68c8-425c-8e84-52435e265a3a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>NV5 Global</strong></td>
-<td>Systems Administrator</td>
-<td>Corvallis, OR</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/77a28fee-a4c2-47b2-9a41-2b047491b154?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Oklahoma State Government</strong></td>
-<td>Computer Support Technician 3</td>
-<td>Oklahoma</td>
-<td>$67k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6c1c7a77-9940-4e09-9258-7a6fe8c4bdad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Peraton</strong></td>
-<td>Customer Technical Specialist 🛂 🇺🇸</td>
-<td>Wichita, KS</td>
-<td>$30k-$48k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/dfaf435a-2c81-4335-aa48-e5509e7aded4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Customer Technical Specialist 🛂 🇺🇸</td>
-<td>Romulus, MI</td>
-<td>$39k-$62k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/23afc253-246d-46ed-a36b-8a6606572767?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Voice and Video Engineer 🛂</td>
-<td>Washington, DC</td>
-<td>$86k-$138k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e07628d4-40c2-419a-9c25-9d0473286d71?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Sierra Nevada Corporation</strong></td>
-<td>Engineering Services Manager 2 🛂</td>
-<td>Hagerstown, MD</td>
-<td>$137k-$188k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/aac21fbb-a7ca-43a8-a5a9-36ef862245c7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>TerraFirma Robotics</strong></td>
-<td>IT Technician</td>
-<td>Austin, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/2658f1e2-5ec2-43d6-8475-a139b7f139b6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
 </tr>
 </tbody>
 </table>
