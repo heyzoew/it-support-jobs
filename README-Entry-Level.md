@@ -22,7 +22,7 @@
 <td>Salt Lake City, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a26fa517-4d01-4c7a-a3b7-43f42aba4333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Royal Communications Consultants</strong></td>
@@ -54,7 +54,7 @@
 <td>Bakersfield, CA</td>
 <td>$44k-$52k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/002cd82c-e236-4a3a-9e31-92746837a58a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Interlink Cloud Advisors</strong></td>
@@ -86,7 +86,7 @@
 <td>Alexandria, VA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/994654bc-7e5b-41c4-ad78-c32250599002?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>C4 Planning Solutions</strong></td>
@@ -94,7 +94,7 @@
 <td>Camp Pendleton North, CA</td>
 <td>$55k-$60k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9d176aba-3fa6-43e9-b121-1da6b30b6c3b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Expedient</strong></td>
@@ -126,7 +126,7 @@
 <td>Sterling, VA</td>
 <td>$55k-$106k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bad05260-6887-4b98-afe3-2e02d921f926?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 </tbody>
 </table>
