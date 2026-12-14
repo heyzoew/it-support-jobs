@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-14 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+13 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -22,7 +22,7 @@
 <td>Salt Lake City, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a26fa517-4d01-4c7a-a3b7-43f42aba4333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Royal Communications Consultants</strong></td>
@@ -86,7 +86,7 @@
 <td>Alexandria, VA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/994654bc-7e5b-41c4-ad78-c32250599002?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>C4 Planning Solutions</strong></td>
@@ -118,14 +118,6 @@
 <td>Oklahoma City, OK</td>
 <td>$23/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6ec7e352-7d02-4c7d-8257-c73c0f46e47f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Nightwing Intelligence Solutions</strong></td>
-<td>IT Operations Support Specialist – Entry Level 🛂</td>
-<td>Sterling, VA</td>
-<td>$55k-$106k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/bad05260-6887-4b98-afe3-2e02d921f926?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>6d</td>
 </tr>
 </tbody>
