@@ -22,7 +22,7 @@
 <td>Huntsville, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/794f7ef4-bc25-4cd6-97a4-10c54e56a3ad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Leidos</strong></td>
@@ -38,7 +38,7 @@
 <td>Braintree, MA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/87bf4eaf-a4bf-4c4b-bbe3-079cc1e79857?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>The Oncology Institute of Hope and Innovation</strong></td>
@@ -54,7 +54,7 @@
 <td>Topsham, ME</td>
 <td>$22-$25/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f103eabc-f7d5-4166-a052-6bf72f7b0293?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Chenega</strong></td>
@@ -94,7 +94,7 @@
 <td>Kenilworth, NJ</td>
 <td>$75k-$90k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6c374f75-7f77-4458-914f-42b0d00c8bc8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>PACS Services</strong></td>
@@ -118,7 +118,7 @@
 <td>Menlo Park, CA</td>
 <td>$30-$34/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Makpar</strong></td>
