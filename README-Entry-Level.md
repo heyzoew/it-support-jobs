@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-15 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+14 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -17,15 +17,47 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Chenega</strong></td>
-<td>Tier 1 Help Desk Analyst 🛂</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$24-$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/64806f24-3ab3-4046-a2dd-ddbe8a7d473b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>24mo</td>
+<td><strong>Koniag Government Services</strong></td>
+<td>Tier 1 Help Desk Technician</td>
+<td>Huntsville, AL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/794f7ef4-bc25-4cd6-97a4-10c54e56a3ad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
-<td>↳</td>
+<td><strong>Leidos</strong></td>
+<td>Tier 1 Technical Service Desk Administrator 🛂 🇺🇸</td>
+<td>Bethesda, MD</td>
+<td>$54k-$96k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/0b93b3f2-61d6-4fde-87e2-4912d98c244c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Simpatico Systems</strong></td>
+<td>Tier 1 Helpdesk Engineer</td>
+<td>Braintree, MA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/87bf4eaf-a4bf-4c4b-bbe3-079cc1e79857?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>The Oncology Institute of Hope and Innovation</strong></td>
+<td>IT Support Engineer Level 1 Healthcare</td>
+<td>Plantation, FL</td>
+<td>$25-$27/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/22544ea8-e8f8-45eb-9054-be61103f90ea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Wright-Pierce</strong></td>
+<td>Entry Level IT Helpdesk Technician 🛂</td>
+<td>Topsham, ME</td>
+<td>$22-$25/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f103eabc-f7d5-4166-a052-6bf72f7b0293?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Chenega</strong></td>
 <td>Tier 1 Helpdesk Analyst 🛂</td>
 <td>Arlington County, Arlington, VA</td>
 <td>$32-$38/hr</td>
@@ -38,15 +70,7 @@
 <td>Arlington County, Arlington, VA</td>
 <td>$32-$38/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a87f1f38-5141-4893-8fe6-1ac5abf88291?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Tier 1 Help Desk Analyst 🛂</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$24-$28/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d90d339c-b112-44fd-86ff-b4564905ca61?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
@@ -62,7 +86,7 @@
 <td>Provo, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f03364b9-d1dc-4cdd-9937-ab29bcef0127?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Umdasch Group</strong></td>
@@ -70,7 +94,7 @@
 <td>Kenilworth, NJ</td>
 <td>$75k-$90k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6c374f75-7f77-4458-914f-42b0d00c8bc8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>PACS Services</strong></td>
@@ -78,7 +102,7 @@
 <td>Salt Lake City, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a26fa517-4d01-4c7a-a3b7-43f42aba4333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Royal Communications Consultants</strong></td>
@@ -94,7 +118,7 @@
 <td>Menlo Park, CA</td>
 <td>$30-$34/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Makpar</strong></td>
@@ -103,38 +127,6 @@
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/591de7be-cd7d-40d0-a7be-9d40c16396af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4mo</td>
-</tr>
-<tr>
-<td><strong>Grapevine MSP Technology Services</strong></td>
-<td>Help Desk Technician Level 1/2</td>
-<td>Bakersfield, CA</td>
-<td>$44k-$52k</td>
-<td><div align="center"><a href="https://simplify.jobs/p/002cd82c-e236-4a3a-9e31-92746837a58a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Interlink Cloud Advisors</strong></td>
-<td>Tier 1 IT Support Consultant</td>
-<td>Mason, OH</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b0c5c9c3-acb6-4315-ba26-913e27765993?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Kronospan</strong></td>
-<td>IT Systems Technician Level 1</td>
-<td>Simsboro, LA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/cb5351c9-76fe-4a52-8261-6ec3cfc3eca8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>IT Systems Technician Level 1</td>
-<td>Simsboro, LA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/822ab385-b1a3-47db-9da8-3231563b820d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
 </tr>
 </tbody>
 </table>
