@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-19 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+16 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -81,14 +81,6 @@
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>The Oncology Institute of Hope and Innovation</strong></td>
-<td>IT Support Engineer Level 1 Healthcare</td>
-<td>Plantation, FL</td>
-<td>$25-$27/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/22544ea8-e8f8-45eb-9054-be61103f90ea?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Wright-Pierce</strong></td>
 <td>Entry Level IT Helpdesk Technician 🛂</td>
 <td>Topsham, ME</td>
@@ -150,22 +142,6 @@
 <td>Wilmington, DE</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/2fb33d8c-f5ce-46c5-8a6e-21c8e55038b5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Bit by Bit</strong></td>
-<td>Help Desk Engineer Level 1</td>
-<td>Menlo Park, CA</td>
-<td>$30-$34/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c28f575f-56d6-46fc-8cf3-5317482567ae?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Makpar</strong></td>
-<td>Junior Help Desk Support Agent 🛂 🇺🇸</td>
-<td>Remote in USA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/591de7be-cd7d-40d0-a7be-9d40c16396af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4mo</td>
 </tr>
 </tbody>

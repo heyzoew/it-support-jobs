@@ -2,19 +2,19 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**238 roles added in the last 24 hours.** Last checked December 18, 2026, 06:37 UTC.
+**162 roles added in the last 24 hours.** Last checked December 18, 2026, 13:55 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 4,913 IT Support Roles by Type
+### Browse 4,852 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,343)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,286)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (267)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (262)
 
-🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (303)
+🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (304)
 
 ---
 
@@ -56,7 +56,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 
 [Back to top](#it-support-jobs)
 
-303 open roles at 113 employers. Showing the 98 posted in the last 30 days.
+304 open roles at 112 employers. Showing the 100 posted in the last 30 days.
 
 <table>
 <thead>
@@ -103,14 +103,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Inspiroz</strong></td>
-<td>School Technology Specialist</td>
-<td>Las Vegas, NV</td>
-<td>$35-$40/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>Oak View Group</strong></td>
 <td>Point of Sales Support</td>
 <td>United States</td>
@@ -148,6 +140,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Oakville, ON, Canada</td>
 <td>$32-$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/346b9d44-c2ff-4d0a-b723-832de989a0a9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Inspiroz</strong></td>
+<td>School Technology Specialist</td>
+<td>Las Vegas, NV</td>
+<td>$35-$40/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
@@ -196,6 +196,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Vancouver, BC, Canada</td>
 <td>$63k-$84k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/dc6293bb-9f59-4d69-9430-227d8af40e2d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>JMA Resources</strong></td>
+<td>Lead Service Desk Analyst</td>
+<td>Mechanicsburg, PA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3335fb66-f67f-48db-ae40-d33d011f053d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -287,14 +295,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Vancity</strong></td>
-<td>Service Desk Analyst 1</td>
-<td>Vancouver, BC, Canada</td>
-<td>$55k-$72k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/48b9982b-abb7-4d7f-8ad3-b25bba6f84d2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Auburn University</strong></td>
 <td>Working Warhawk</td>
 <td>Montgomery, AL</td>
@@ -372,6 +372,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Phoenix, AZ</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/8f540c57-f802-4833-8182-c726c52a0162?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td><strong>JMA Resources</strong></td>
+<td>Desktop and Hardware Support Technician</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/76099331-65dc-432e-a77c-83888c0c8c41?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Service Desk Technician</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/5fc896fe-aad7-4401-b79a-36f8ae15cad2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -719,14 +735,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>24d</td>
 </tr>
 <tr>
-<td><strong>Banc of California</strong></td>
-<td>User Access Provisioning Specialist</td>
-<td>Santa Ana, CA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b4e68937-0dfb-4e89-8035-940e15465c93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
 <td><strong>Greenpoint Technologies</strong></td>
 <td>IT Help Desk Analyst 🇺🇸</td>
 <td>Marysville, WA</td>
@@ -765,6 +773,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>$23-$31/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a427715f-9f45-4d5e-825c-1c1c0f80ac0f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>27d</td>
+</tr>
+<tr>
+<td><strong>Banc of California</strong></td>
+<td>User Access Provisioning Specialist</td>
+<td>Santa Ana, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b4e68937-0dfb-4e89-8035-940e15465c93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>GPL Technologies</strong></td>
