@@ -22,7 +22,7 @@
 <td>Morristown, NJ</td>
 <td>$25-$42/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/0f61801d-0cf5-4afe-8e6a-469e96ede6da?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Loews</strong></td>
@@ -54,7 +54,7 @@
 <td>Harlingen, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/ab91071c-262b-4a0f-8602-f95f8ed0760c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
@@ -102,7 +102,7 @@
 <td>Arlington County, Arlington, VA</td>
 <td>$32-$38/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a87f1f38-5141-4893-8fe6-1ac5abf88291?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
