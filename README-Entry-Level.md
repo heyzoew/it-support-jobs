@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-14 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+13 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -70,7 +70,7 @@
 <td>Braintree, MA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/87bf4eaf-a4bf-4c4b-bbe3-079cc1e79857?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Wright-Pierce</strong></td>
@@ -78,7 +78,7 @@
 <td>Topsham, ME</td>
 <td>$22-$25/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f103eabc-f7d5-4166-a052-6bf72f7b0293?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Chenega</strong></td>
@@ -118,15 +118,7 @@
 <td>Kenilworth, NJ</td>
 <td>$75k-$90k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6c374f75-7f77-4458-914f-42b0d00c8bc8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>PACS Services</strong></td>
-<td>IT Support Tier 1</td>
-<td>Salt Lake City, UT</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a26fa517-4d01-4c7a-a3b7-43f42aba4333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
+<td>5d</td>
 </tr>
 </tbody>
 </table>
