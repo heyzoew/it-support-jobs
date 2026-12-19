@@ -2,17 +2,17 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**134 roles added in the last 24 hours.** Last checked December 19, 2026, 07:58 UTC.
+**125 roles added in the last 24 hours.** Last checked December 19, 2026, 14:13 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 4,869 IT Support Roles by Type
+### Browse 4,857 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,298)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,287)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (263)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (262)
 
 🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (308)
 
@@ -159,14 +159,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>2d</td>
 </tr>
 <tr>
-<td><strong>Inspiroz</strong></td>
-<td>School Technology Specialist</td>
-<td>Las Vegas, NV</td>
-<td>$35-$40/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
 <td><strong>Oak View Group</strong></td>
 <td>Point of Sales Support</td>
 <td>United States</td>
@@ -204,6 +196,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Oakville, ON, Canada</td>
 <td>$32-$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/346b9d44-c2ff-4d0a-b723-832de989a0a9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Inspiroz</strong></td>
+<td>School Technology Specialist</td>
+<td>Las Vegas, NV</td>
+<td>$35-$40/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
