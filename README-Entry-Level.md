@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-15 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+14 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,14 +16,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><strong>Atlantic Health System</strong></td>
-<td>IT Support Technician I Per Diem</td>
-<td>Morristown, NJ</td>
-<td>$25-$42/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0f61801d-0cf5-4afe-8e6a-469e96ede6da?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
 <tr>
 <td><strong>Loews</strong></td>
 <td>Help Desk Analyst I</td>
@@ -62,7 +54,7 @@
 <td>Huntsville, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/794f7ef4-bc25-4cd6-97a4-10c54e56a3ad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Leidos</strong></td>
