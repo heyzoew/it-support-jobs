@@ -46,7 +46,7 @@
 <td>Harlingen, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/ab91071c-262b-4a0f-8602-f95f8ed0760c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
@@ -94,7 +94,7 @@
 <td>Arlington County, Arlington, VA</td>
 <td>$32-$38/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a87f1f38-5141-4893-8fe6-1ac5abf88291?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
