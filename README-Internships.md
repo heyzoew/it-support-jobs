@@ -2,7 +2,7 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**12 roles added in the last 24 hours.** Last checked December 20, 2026, 13:21 UTC.
+**11 roles added in the last 24 hours.** Last checked December 20, 2026, 18:24 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
@@ -223,14 +223,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>6d</td>
 </tr>
 <tr>
-<td><strong>Port Authority NY NJ</strong></td>
-<td>Summer Intern</td>
-<td>Jersey City, NJ</td>
-<td>$18-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/40f5529a-4318-40b7-9cf7-38f69537f892?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
 <td><strong>Atlas Copco Group</strong></td>
 <td>IT Engineer Intern 🛂</td>
 <td>Rock Hill, SC</td>
@@ -252,6 +244,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Salt Lake City, UT</td>
 <td>$17/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/cb627284-9d42-4f1d-b4e7-ad67f8f93520?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Port Authority NY NJ</strong></td>
+<td>Summer Intern</td>
+<td>Jersey City, NJ</td>
+<td>$18-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/40f5529a-4318-40b7-9cf7-38f69537f892?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -343,14 +343,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Charles IT</strong></td>
-<td>IT Trainee</td>
-<td>Middletown, CT</td>
-<td>$19/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/f99ad5f8-b0d9-46be-89a6-b4f6565a040f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
 <td><strong>Huron</strong></td>
 <td>IT Contact Support Intern</td>
 <td>Pensacola, FL</td>
@@ -372,14 +364,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>San Jose, CA</td>
 <td>$26-$35/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a26d770b-47b8-4894-b5d8-37809f01138a?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Navy Federal</strong></td>
-<td>Desktop Request Management Intern</td>
-<td>Winchester, VA</td>
-<td>$18-$32/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a5e49f0c-53bf-427b-95ae-65d8d4211575?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>12d</td>
 </tr>
 <tr>
@@ -423,12 +407,20 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>12d</td>
 </tr>
 <tr>
-<td><strong>Kraft &amp; Kennedy</strong></td>
-<td>Technical Managed Services Intern</td>
-<td>Atlanta, GA</td>
-<td>$17/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/8a0500b1-460d-43e6-816d-eb9fb7d827ed?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>14d</td>
+<td><strong>Charles IT</strong></td>
+<td>IT Trainee</td>
+<td>Middletown, CT</td>
+<td>$19/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f99ad5f8-b0d9-46be-89a6-b4f6565a040f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>13d</td>
+</tr>
+<tr>
+<td><strong>Navy Federal</strong></td>
+<td>Desktop Request Management Intern</td>
+<td>Winchester, VA</td>
+<td>$18-$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/a5e49f0c-53bf-427b-95ae-65d8d4211575?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Gelber Group</strong></td>
@@ -444,6 +436,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Guelph, ON, Canada</td>
 <td>$22/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/73eaca9e-74c7-4136-b279-2f1a19187a15?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>15d</td>
+</tr>
+<tr>
+<td><strong>Kraft &amp; Kennedy</strong></td>
+<td>Technical Managed Services Intern</td>
+<td>Atlanta, GA</td>
+<td>$17/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8a0500b1-460d-43e6-816d-eb9fb7d827ed?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>15d</td>
 </tr>
 <tr>
@@ -559,14 +559,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>18d</td>
 </tr>
 <tr>
-<td><strong>Norfolk County</strong></td>
-<td>Information Technology Summer Student Intern</td>
-<td>Simcoe, ON, Canada</td>
-<td>$20/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/fbd7bed7-c9bb-4dc1-8dee-d4295f2da280?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
 <td><strong>Aptima</strong></td>
 <td>Information Security Specialist Intern</td>
 <td>Fairborn, OH</td>
@@ -591,14 +583,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>J Street</strong></td>
-<td>AI &amp; Technology Intern</td>
-<td>Washington, DC</td>
-<td>$19/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/16c82f81-9c7e-4422-bff4-93cc17fe27a7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
 <td><strong>Network Right</strong></td>
 <td>IT Intern</td>
 <td>San Francisco, CA</td>
@@ -607,11 +591,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>R.E. Mason</strong></td>
-<td>IT Intern</td>
-<td>Charlotte, NC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/f53382c1-2883-4db1-bfe9-61fb7f9c9d1f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Norfolk County</strong></td>
+<td>Information Technology Summer Student Intern</td>
+<td>Simcoe, ON, Canada</td>
+<td>$20/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/fbd7bed7-c9bb-4dc1-8dee-d4295f2da280?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>19d</td>
 </tr>
 <tr>
@@ -644,6 +628,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e833c36c-63e3-4851-b3df-fae142a23e50?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>20d</td>
+</tr>
+<tr>
+<td><strong>J Street</strong></td>
+<td>AI &amp; Technology Intern</td>
+<td>Washington, DC</td>
+<td>$19/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/16c82f81-9c7e-4422-bff4-93cc17fe27a7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>20d</td>
+</tr>
+<tr>
+<td><strong>R.E. Mason</strong></td>
+<td>IT Intern</td>
+<td>Charlotte, NC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/f53382c1-2883-4db1-bfe9-61fb7f9c9d1f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>20d</td>
 </tr>
 <tr>
@@ -687,14 +687,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>25d</td>
 </tr>
 <tr>
-<td><strong>Videotron</strong></td>
-<td>Information Technology Intern</td>
-<td>Montreal, QC, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/7cd6fb03-1f2a-404e-bb6a-634c0f44689c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
 <td><strong>Hitachi</strong></td>
 <td>Information Technology Intern</td>
 <td>Holland, MI</td>
@@ -727,14 +719,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>26d</td>
 </tr>
 <tr>
-<td><strong>OPSWAT</strong></td>
-<td>IT Intern</td>
-<td>San Francisco, CA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/7af4cd61-859e-426e-8c1d-0a3270336dd2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
 <td><strong>SI Group</strong></td>
 <td>Information Technology Desktop Support Intern 🛂</td>
 <td>The Woodlands, TX</td>
@@ -751,11 +735,27 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>26d</td>
 </tr>
 <tr>
+<td><strong>Videotron</strong></td>
+<td>Information Technology Intern</td>
+<td>Montreal, QC, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/7cd6fb03-1f2a-404e-bb6a-634c0f44689c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>26d</td>
+</tr>
+<tr>
 <td><strong>Leidos</strong></td>
 <td>System Administration/Cybersecurity Intern 🛂 🇺🇸</td>
 <td>Fairmont, WV</td>
 <td>$50k-$89k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/fcb3e4b1-25f6-4cf9-acb0-c39dcaa16ea9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>27d</td>
+</tr>
+<tr>
+<td><strong>OPSWAT</strong></td>
+<td>IT Intern</td>
+<td>San Francisco, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/7af4cd61-859e-426e-8c1d-0a3270336dd2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>27d</td>
 </tr>
 <tr>
