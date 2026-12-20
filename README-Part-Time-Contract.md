@@ -2,15 +2,15 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**48 roles added in the last 24 hours.** Last checked December 20, 2026, 06:21 UTC.
+**12 roles added in the last 24 hours.** Last checked December 20, 2026, 13:21 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 4,866 IT Support Roles by Type
+### Browse 4,860 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,296)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,290)
 
 🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (262)
 
@@ -775,14 +775,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>26d</td>
 </tr>
 <tr>
-<td><strong>Banc of California</strong></td>
-<td>User Access Provisioning Specialist</td>
-<td>Santa Ana, CA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b4e68937-0dfb-4e89-8035-940e15465c93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>29d</td>
-</tr>
-<tr>
 <td><strong>Greenpoint Technologies</strong></td>
 <td>IT Help Desk Analyst 🇺🇸</td>
 <td>Marysville, WA</td>
@@ -821,6 +813,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>$23-$31/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a427715f-9f45-4d5e-825c-1c1c0f80ac0f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>29d</td>
+</tr>
+<tr>
+<td><strong>Banc of California</strong></td>
+<td>User Access Provisioning Specialist</td>
+<td>Santa Ana, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b4e68937-0dfb-4e89-8035-940e15465c93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1mo</td>
 </tr>
 <tr>
 <td><strong>GPL Technologies</strong></td>
