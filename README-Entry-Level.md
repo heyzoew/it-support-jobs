@@ -22,7 +22,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c030b3ca-7499-4ef0-9ac0-4d11521a8cfd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
@@ -30,7 +30,7 @@
 <td>Southfield, MI</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/dc2acd16-25f0-4e74-9d9e-60183308cdd3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Prime Healthcare</strong></td>
@@ -38,7 +38,7 @@
 <td>Harlingen, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/248605e2-bf71-4bd0-818b-0227c8f51747?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -62,7 +62,7 @@
 <td>Bethesda, MD</td>
 <td>$54k-$96k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/0b93b3f2-61d6-4fde-87e2-4912d98c244c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Simpatico Systems</strong></td>
@@ -110,7 +110,7 @@
 <td>Provo, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f03364b9-d1dc-4cdd-9937-ab29bcef0127?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Umdasch Group</strong></td>
