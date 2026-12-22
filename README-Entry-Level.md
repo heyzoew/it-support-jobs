@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-12 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+10 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,30 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Edge Communications</strong></td>
+<td>IT Support Specialist Tier 1</td>
+<td>Plano, TX</td>
+<td>$23-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b1aeb286-d61a-4374-987b-443c0e16c240?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>12d</td>
+</tr>
+<tr>
+<td><strong>Loews</strong></td>
+<td>Help Desk Analyst I</td>
+<td>Orlando, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/c030b3ca-7499-4ef0-9ac0-4d11521a8cfd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>15d</td>
+</tr>
+<tr>
+<td><strong>Pinnacle Home Care</strong></td>
+<td>Help Desk Tier 1</td>
+<td>Oldsmar, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e6690e0d-a38a-4dc1-b9a1-2e5460fd50b3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
 <td>Tier 1 IT Support Specialist</td>
@@ -54,14 +78,6 @@
 <td>Huntsville, AL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/794f7ef4-bc25-4cd6-97a4-10c54e56a3ad?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Leidos</strong></td>
-<td>Tier 1 Technical Service Desk Administrator 🛂 🇺🇸</td>
-<td>Bethesda, MD</td>
-<td>$54k-$96k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/0b93b3f2-61d6-4fde-87e2-4912d98c244c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>7d</td>
 </tr>
 <tr>
@@ -79,38 +95,6 @@
 <td>$22-$25/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/f103eabc-f7d5-4166-a052-6bf72f7b0293?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>6d</td>
-</tr>
-<tr>
-<td><strong>Chenega</strong></td>
-<td>Tier 1 Helpdesk Analyst 🛂</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$32-$38/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/89e54d72-9ccc-49ec-9d5f-c8ba38a40c99?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>24mo</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Tier 1 Helpdesk Analyst 🛂</td>
-<td>Arlington County, Arlington, VA</td>
-<td>$32-$38/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/a87f1f38-5141-4893-8fe6-1ac5abf88291?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Koniag Government Services</strong></td>
-<td>Help Desk Tier 1 Support Specialist</td>
-<td>Washington, DC</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/5c3aa369-0b9d-42ff-a9c6-039449279eb3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Umdasch Group</strong></td>
-<td>Junior Regional IT Support Analyst 🛂</td>
-<td>Kenilworth, NJ</td>
-<td>$75k-$90k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/6c374f75-7f77-4458-914f-42b0d00c8bc8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
 </tr>
 </tbody>
 </table>
