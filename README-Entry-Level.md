@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-10 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+13 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,30 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Applied Innovation</strong></td>
+<td>Tier 1 IT Support Specialist</td>
+<td>Southfield, MI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d03b9799-6588-48ad-9894-084fb57c857c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>CoxHealth</strong></td>
+<td>IT Field Support Technician I</td>
+<td>Springfield, MO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>22d</td>
+</tr>
+<tr>
+<td><strong>Ocean Optics</strong></td>
+<td>Junior IT Support Specialist Intern</td>
+<td>Orlando, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/64febb8d-2ea9-4a44-b63d-2b7c4afd7c86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
 <tr>
 <td><strong>Edge Communications</strong></td>
 <td>IT Support Specialist Tier 1</td>
@@ -70,7 +94,7 @@
 <td>Harlingen, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/ab91071c-262b-4a0f-8602-f95f8ed0760c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>Koniag Government Services</strong></td>
