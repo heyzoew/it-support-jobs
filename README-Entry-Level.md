@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-10 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+16 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,54 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Asbury Automotive Group</strong></td>
+<td>IT Support Tier 1</td>
+<td>Jacksonville, FL</td>
+<td>$20-$30/wk</td>
+<td><div align="center"><a href="https://simplify.jobs/p/02cbd20a-f386-49bb-a3a4-0ed20a4ad7ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Tier 1</td>
+<td>Baltimore, MD</td>
+<td>$20-$30/wk</td>
+<td><div align="center"><a href="https://simplify.jobs/p/29c6985b-f07a-49f6-89e5-00e9e45a95fb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2mo</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Tier 1</td>
+<td>Tampa, FL</td>
+<td>$20-$30/wk</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2d81559d-384d-45ef-9cb9-fa48a0fdab3f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Tier 1</td>
+<td>Worcester, MA</td>
+<td>$30-$33/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/cc7defd7-ad6f-4596-aac7-b2dc1067f521?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4mo</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>IT Support Tier 1</td>
+<td>Worcester, MA</td>
+<td>$30-$33/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f5dc9ba6-b599-437e-9305-eff8b4db90af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>4mo</td>
+</tr>
+<tr>
+<td><strong>Feldmeier Equipment</strong></td>
+<td>Level 1 IT Technician</td>
+<td>Syracuse, NY</td>
+<td>$65k-$70k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/5dae07fb-2daf-43f7-9868-142c02eaad91?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>7d</td>
+</tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
 <td>Tier 1 IT Support Specialist</td>
@@ -94,7 +142,7 @@
 <td>Harlingen, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/ab91071c-262b-4a0f-8602-f95f8ed0760c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 </tbody>
 </table>
