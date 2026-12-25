@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-17 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+18 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -17,12 +17,20 @@
 </thead>
 <tbody>
 <tr>
+<td><strong>The MIL Corporation</strong></td>
+<td>Tier 1 Service Desk Analyst 🛂 🇺🇸</td>
+<td>Washington, DC</td>
+<td>$45k-$55k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e6653c28-eb96-4c39-872b-1d898d440c15?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
 <td><strong>Digital Consultants</strong></td>
 <td>Junior Help Desk Technician</td>
 <td>Dugway, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/168dd383-f60f-4c5c-a3ea-e1cee4526489?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Gainwell Technologies</strong></td>
@@ -38,7 +46,7 @@
 <td>Houston, TX</td>
 <td>$21-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6f83b300-ce73-40cf-9ebd-ae5c40c0cd75?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>San Francisco Campus for Jewish Living</strong></td>
@@ -46,7 +54,7 @@
 <td>San Francisco, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f47d86ce-145e-43a2-aa7f-3ffa0b994e5b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Asbury Automotive Group</strong></td>
@@ -94,7 +102,7 @@
 <td>Syracuse, NY</td>
 <td>$65k-$70k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/5dae07fb-2daf-43f7-9868-142c02eaad91?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
@@ -110,7 +118,7 @@
 <td>Springfield, MO</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>Ocean Optics</strong></td>
@@ -118,7 +126,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/64febb8d-2ea9-4a44-b63d-2b7c4afd7c86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Edge Communications</strong></td>
@@ -134,7 +142,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c030b3ca-7499-4ef0-9ac0-4d11521a8cfd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>Pinnacle Home Care</strong></td>
@@ -142,7 +150,7 @@
 <td>Oldsmar, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e6690e0d-a38a-4dc1-b9a1-2e5460fd50b3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
