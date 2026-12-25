@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-19 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+28 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,78 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Beacon Bank</strong></td>
+<td>IT Support Technician I</td>
+<td>Yorktown Heights, NY</td>
+<td>$22-$37/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c838f7d6-5504-4ba4-b0ed-9eeb6c2c3ed9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>CODEplus</strong></td>
+<td>Helpdesk Technician Tier 1</td>
+<td>Washington, DC</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/04615916-aaa0-40dd-ae29-45baea942333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Cole, Scott &amp; Kissane</strong></td>
+<td>Level 1 Service Desk Technician</td>
+<td>Plantation, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/1176f297-fe15-4b19-930d-9d623c671122?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Level 1 Service Desk Technician</td>
+<td>Miami, FL</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/2a2111be-5689-41b0-85ee-dc6f560f580c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>LeadingIT</strong></td>
+<td>Level 1 Helpdesk Technician</td>
+<td>Woodstock, IL</td>
+<td>$40k-$50k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1fb28848-14d3-4bb9-8045-678bec992f32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Entry-Level IT Field Technician</td>
+<td>Woodstock, IL</td>
+<td>$42k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/46cb4309-a4c4-4bb6-bce6-5e53fbf68d17?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Level 1 Helpdesk Technician</td>
+<td>Manteno, IL</td>
+<td>$40k-$50k/yr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/660d73ac-2f61-4a2e-85d1-4f76f3f81c32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Entry-Level IT Field Technician</td>
+<td>Manteno, IL</td>
+<td>$42k</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b27cc494-af84-460d-bd5e-eb4e0b328cf9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Vitu</strong></td>
+<td>IT Helpdesk Support Level 1</td>
+<td>Sacramento, CA</td>
+<td>$24-$26/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e0b44bc7-e8d9-48a8-9ee6-4adfd30bb6ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
 <tr>
 <td><strong>Aleut Federal</strong></td>
 <td>Junior Helpdesk Specialist 🛂 🇺🇸</td>
@@ -46,7 +118,7 @@
 <td>Tallahassee, FL</td>
 <td>$31k-$45k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/798ca474-989e-44fa-a9f2-8e191b54da74?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Houston Metro Urology</strong></td>
