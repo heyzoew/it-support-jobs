@@ -62,7 +62,7 @@
 <td>Jacksonville, FL</td>
 <td>$20-$30/wk</td>
 <td><div align="center"><a href="https://simplify.jobs/p/02cbd20a-f386-49bb-a3a4-0ed20a4ad7ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -78,7 +78,7 @@
 <td>Tampa, FL</td>
 <td>$20-$30/wk</td>
 <td><div align="center"><a href="https://simplify.jobs/p/2d81559d-384d-45ef-9cb9-fa48a0fdab3f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -134,7 +134,7 @@
 <td>Plano, TX</td>
 <td>$23-$26/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b1aeb286-d61a-4374-987b-443c0e16c240?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Loews</strong></td>
