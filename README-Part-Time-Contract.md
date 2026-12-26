@@ -2,15 +2,15 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**379 roles added in the last 24 hours.** Last checked December 26, 2026, 03:03 UTC.
+**335 roles added in the last 24 hours.** Last checked December 26, 2026, 10:01 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 5,374 IT Support Roles by Type
+### Browse 5,371 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,758)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (4,755)
 
 🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (297)
 
@@ -359,14 +359,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Eko Health</strong></td>
-<td>IT Support Specialist</td>
-<td>Emeryville, CA</td>
-<td>$43-$48/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/1142c96a-5dbb-4b35-a1bc-ce600e6efb07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Macmillan</strong></td>
 <td>Technical Analyst</td>
 <td>New York, NY</td>
@@ -388,6 +380,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Montreal, QC, Canada</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/aaba5945-3d00-46b3-942e-27830f09d7de?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Eko Health</strong></td>
+<td>IT Support Specialist</td>
+<td>Emeryville, CA</td>
+<td>$43-$48/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/1142c96a-5dbb-4b35-a1bc-ce600e6efb07?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -503,14 +503,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>17d</td>
 </tr>
 <tr>
-<td><strong>Koniag Government Services</strong></td>
-<td>Part-Time Help Desk Technician</td>
-<td>Arlington County, Arlington, VA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/0f2014b4-d12f-4138-bedf-ca96ce9921f4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
 <td><strong>Major League Baseball</strong></td>
 <td>Minor League Baseball Technology Operator</td>
 <td>Portland, ME</td>
@@ -580,6 +572,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/5fc896fe-aad7-4401-b79a-36f8ae15cad2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>18d</td>
+</tr>
+<tr>
+<td><strong>Koniag Government Services</strong></td>
+<td>Part-Time Help Desk Technician</td>
+<td>Arlington County, Arlington, VA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/0f2014b4-d12f-4138-bedf-ca96ce9921f4?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>18d</td>
 </tr>
 <tr>
