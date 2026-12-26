@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-32 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+43 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,94 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Atlas Technical Consultants</strong></td>
+<td>Tier 1 Helpdesk Intern</td>
+<td>Lafayette, LA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/8ca07bab-3743-4716-8f61-160af05082ec?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Tier 1 Helpdesk Intern</td>
+<td>Duluth, GA</td>
+<td>$15-$18/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/b79b890d-b61a-470a-9700-f72d226d5e0e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Executive 1 Holding Company</strong></td>
+<td>Tier 1 Help Desk Technician</td>
+<td>Silver Spring, MD</td>
+<td>$18-$18/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/deb843f2-5d0f-486c-9f5d-7563c22b5cd3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>22mo</td>
+</tr>
+<tr>
+<td><strong>McNaughton-McKay Electric Company</strong></td>
+<td>IT Help Desk Support, Tier 1</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/6b2293e6-c363-4a25-bcea-d9e718865e8e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>8mo</td>
+</tr>
+<tr>
+<td><strong>Optima Tax Relief</strong></td>
+<td>Junior Helpdesk Technician</td>
+<td>Santa Ana, CA</td>
+<td>$17/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/2dedd9a7-9156-4907-8bc4-bea30f2aa04f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1mo</td>
+</tr>
+<tr>
+<td><strong>Pacific Office Automation</strong></td>
+<td>Entry-Level Unified Communications Helpdesk Technician</td>
+<td>Beaverton, OR</td>
+<td>$18-$23/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/47d7896f-f377-42b5-b504-1bda20feffec?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Tier 1 Helpdesk Technician</td>
+<td>Phoenix, AZ</td>
+<td>$19-$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9c0b9df9-bd93-417c-aa6d-8591a9592211?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Tier 1 Help Desk Technician</td>
+<td>Beaverton, OR</td>
+<td>$19-$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e64c58da-8c58-40c1-8b8f-a911b96367e8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Standley Systems</strong></td>
+<td>Help Desk Technician, Tier 1</td>
+<td>Oklahoma City, OK</td>
+<td>$15-$22/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/8415e53a-ae5f-44d9-960f-a814d382d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
+<td><strong>TNT Crane &amp; Rigging</strong></td>
+<td>IT Helpdesk Support Technician Level 1 🛂</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/fbc97ed3-2c0f-4544-a303-27d07b7545a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>23d</td>
+</tr>
+<tr>
+<td><strong>The Amatriot Group</strong></td>
+<td>Help Desk Junior</td>
+<td>Remote in USA</td>
+<td>$14-$15/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ddf5d0ee-7e55-4f53-b6bd-d04c0988af46?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5mo</td>
+</tr>
 <tr>
 <td><strong>Brillient Corporation</strong></td>
 <td>Junior IT Support Specialist</td>
@@ -62,7 +150,7 @@
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/04615916-aaa0-40dd-ae29-45baea942333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Cole, Scott &amp; Kissane</strong></td>
@@ -70,7 +158,7 @@
 <td>Plantation, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/1176f297-fe15-4b19-930d-9d623c671122?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -78,7 +166,7 @@
 <td>Miami, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/2a2111be-5689-41b0-85ee-dc6f560f580c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>LeadingIT</strong></td>
@@ -86,7 +174,7 @@
 <td>Woodstock, IL</td>
 <td>$40k-$50k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/1fb28848-14d3-4bb9-8045-678bec992f32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -94,7 +182,7 @@
 <td>Woodstock, IL</td>
 <td>$42k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/46cb4309-a4c4-4bb6-bce6-5e53fbf68d17?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -102,7 +190,7 @@
 <td>Manteno, IL</td>
 <td>$40k-$50k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/660d73ac-2f61-4a2e-85d1-4f76f3f81c32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -110,7 +198,7 @@
 <td>Manteno, IL</td>
 <td>$42k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b27cc494-af84-460d-bd5e-eb4e0b328cf9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Vitu</strong></td>
@@ -150,7 +238,7 @@
 <td>Tallahassee, FL</td>
 <td>$31k-$45k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/798ca474-989e-44fa-a9f2-8e191b54da74?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Houston Metro Urology</strong></td>
