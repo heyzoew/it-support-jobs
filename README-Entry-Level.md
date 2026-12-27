@@ -22,7 +22,7 @@
 <td>Temple Hills, MD</td>
 <td>$60k-$87k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bf49e11a-22de-427a-93b6-97427d5343b6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td><strong>Atlas Technical Consultants</strong></td>
@@ -150,7 +150,7 @@
 <td>Yorktown Heights, NY</td>
 <td>$22-$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c838f7d6-5504-4ba4-b0ed-9eeb6c2c3ed9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>CODEplus</strong></td>
@@ -158,7 +158,7 @@
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/04615916-aaa0-40dd-ae29-45baea942333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Cole, Scott &amp; Kissane</strong></td>
@@ -238,7 +238,7 @@
 <td>Dugway, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/168dd383-f60f-4c5c-a3ea-e1cee4526489?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Gainwell Technologies</strong></td>
@@ -254,7 +254,7 @@
 <td>Houston, TX</td>
 <td>$21-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6f83b300-ce73-40cf-9ebd-ae5c40c0cd75?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>San Francisco Campus for Jewish Living</strong></td>
