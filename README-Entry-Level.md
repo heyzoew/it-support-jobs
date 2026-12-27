@@ -86,7 +86,7 @@
 <td>Oklahoma City, OK</td>
 <td>$15-$22/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/8415e53a-ae5f-44d9-960f-a814d382d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>TNT Crane &amp; Rigging</strong></td>
@@ -94,7 +94,7 @@
 <td>Houston, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/fbc97ed3-2c0f-4544-a303-27d07b7545a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>The Amatriot Group</strong></td>
@@ -142,7 +142,7 @@
 <td>Yorktown Heights, NY</td>
 <td>$22-$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c838f7d6-5504-4ba4-b0ed-9eeb6c2c3ed9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>CODEplus</strong></td>
@@ -230,7 +230,7 @@
 <td>Dugway, UT</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/168dd383-f60f-4c5c-a3ea-e1cee4526489?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Gainwell Technologies</strong></td>
@@ -246,7 +246,7 @@
 <td>Houston, TX</td>
 <td>$21-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6f83b300-ce73-40cf-9ebd-ae5c40c0cd75?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>San Francisco Campus for Jewish Living</strong></td>
@@ -254,7 +254,7 @@
 <td>San Francisco, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f47d86ce-145e-43a2-aa7f-3ffa0b994e5b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Asbury Automotive Group</strong></td>
@@ -318,7 +318,7 @@
 <td>Springfield, MO</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>26d</td>
+<td>27d</td>
 </tr>
 <tr>
 <td><strong>Ocean Optics</strong></td>
@@ -326,7 +326,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/64febb8d-2ea9-4a44-b63d-2b7c4afd7c86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Edge Communications</strong></td>
@@ -342,7 +342,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c030b3ca-7499-4ef0-9ac0-4d11521a8cfd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Pinnacle Home Care</strong></td>
@@ -350,7 +350,7 @@
 <td>Oldsmar, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e6690e0d-a38a-4dc1-b9a1-2e5460fd50b3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
