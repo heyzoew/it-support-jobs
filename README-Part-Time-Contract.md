@@ -2,17 +2,17 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**536 roles added in the last 24 hours.** Last checked December 27, 2026, 07:16 UTC.
+**539 roles added in the last 24 hours.** Last checked December 27, 2026, 14:41 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 5,898 IT Support Roles by Type
+### Browse 5,900 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (5,208)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (5,209)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (357)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (358)
 
 🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (333)
 
@@ -87,22 +87,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>0d</td>
 </tr>
 <tr>
-<td><strong>EPMA</strong></td>
-<td>Service Desk Manager</td>
-<td>Houston, TX</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/ca9b3aa3-2289-4288-9501-7e4b6480c7c0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
-<td><strong>Liebherr</strong></td>
-<td>IT Operations Analyst</td>
-<td>Burlington, ON, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/a4b4b746-d232-4f5a-b7e2-bcc0629b6c9c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>0d</td>
-</tr>
-<tr>
 <td><strong>University of New Mexico</strong></td>
 <td>Language Lab Attendant</td>
 <td>Albuquerque, NM</td>
@@ -127,6 +111,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>EPMA</strong></td>
+<td>Service Desk Manager</td>
+<td>Houston, TX</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/ca9b3aa3-2289-4288-9501-7e4b6480c7c0?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>GreenShield</strong></td>
 <td>Computer Operator</td>
 <td>Windsor, ON, Canada</td>
@@ -135,12 +127,20 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Liebherr</strong></td>
+<td>IT Operations Analyst</td>
+<td>Burlington, ON, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/a4b4b746-d232-4f5a-b7e2-bcc0629b6c9c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
 <td><strong>Stanford University</strong></td>
 <td>IT Support Analyst 🛂</td>
 <td>Stanford, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/d289ba7f-e4a6-4bd8-b386-1ad4a1e77750?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Summit Healthcare Regional Medical Center</strong></td>
@@ -148,7 +148,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Show Low, AZ</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c8f72b48-819c-4a0a-adff-b77272e777df?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Banner Health</strong></td>
@@ -359,14 +359,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Inspiroz</strong></td>
-<td>School Technology Specialist</td>
-<td>Las Vegas, NV</td>
-<td>$35-$40/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Oak View Group</strong></td>
 <td>Point of Sales Support</td>
 <td>United States</td>
@@ -396,6 +388,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Manchester, NH</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/4cf2607d-f02a-4670-b061-c87aa197a726?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Inspiroz</strong></td>
+<td>School Technology Specialist</td>
+<td>Las Vegas, NV</td>
+<td>$35-$40/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/560a18ea-9438-44d1-b981-18a96849f085?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
