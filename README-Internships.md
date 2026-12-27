@@ -2,19 +2,19 @@
 
 Use this repo to find and keep track of **IT support jobs in the US**: help desk, service desk, desktop support and end-user support roles, from internships and entry level up. The list is checked **every hour**, and closed roles drop off on their own.
 
-**508 roles added in the last 24 hours.** Last checked December 27, 2026, 00:51 UTC.
+**536 roles added in the last 24 hours.** Last checked December 27, 2026, 07:16 UTC.
 
 🌐 Search and filter every role by state, type and remote on **[itsupportjob.org](https://itsupportjob.org)**.
 
 ---
 
-### Browse 5,847 IT Support Roles by Type
+### Browse 5,898 IT Support Roles by Type
 
-💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (5,165)
+💼 **[Full-Time IT Support Roles](README.md#-full-time-it-support-roles)** (5,208)
 
-🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (352)
+🎓 **[IT Support Internships](README-Internships.md#-it-support-internships)** (357)
 
-🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (330)
+🕐 **[Part-Time & Contract IT Support Roles](README-Part-Time-Contract.md#-part-time--contract-it-support-roles)** (333)
 
 ---
 
@@ -56,7 +56,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 
 [Back to top](#it-support-jobs)
 
-352 open roles at 281 employers. Showing the 153 posted in the last 30 days.
+357 open roles at 286 employers. Showing the 157 posted in the last 30 days.
 
 <table>
 <thead>
@@ -119,6 +119,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>0d</td>
 </tr>
 <tr>
+<td><strong>Cuyahoga Community College</strong></td>
+<td>Work Study Intern</td>
+<td>Parma, OH</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/e100c43f-6b7b-413d-a13b-2dce21beabb2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
 <td><strong>Dallas Mavericks</strong></td>
 <td>Information Technology Intern</td>
 <td>Dallas, TX</td>
@@ -140,6 +148,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Champlin, MN</td>
 <td>$23/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/139c7649-5b5e-4cb6-8d39-debc09f9514c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Fishbeck</strong></td>
+<td>IT Help Desk Intern</td>
+<td>Grand Rapids, MI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/024d42cc-905b-4bf2-9c12-27acbb6c1383?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
@@ -175,6 +191,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>0d</td>
 </tr>
 <tr>
+<td><strong>Kentucky Personnel Cabinet</strong></td>
+<td>Team Kentucky Internship Program</td>
+<td>Frankfort, KY</td>
+<td>$17-$19</td>
+<td><div align="center"><a href="https://simplify.jobs/p/071fc031-1947-4f82-ae0d-35b2cd1cd285?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
 <td><strong>Kimball International</strong></td>
 <td>Information Technology Intern: Infrastructure Technical Support 🛂</td>
 <td>Jasper, IN</td>
@@ -204,6 +228,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Lexington, MA</td>
 <td>$26-$44/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b5b04ea9-4581-4a8d-bc77-b032ded5cb55?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>One Sky Health</strong></td>
+<td>End User Support Technical Intern</td>
+<td>Montana</td>
+<td>$17/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d91a014d-e5b7-40be-b2cf-e6752104107c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>0d</td>
 </tr>
 <tr>
@@ -327,14 +359,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Grande Cheese Company</strong></td>
-<td>Information Technology Intern</td>
-<td>Fond du Lac, WI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b281b9fd-be94-4ec3-a240-fc7e6b43acfe?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>Hendrickson</strong></td>
 <td>IT Intern</td>
 <td>Woodridge, IL</td>
@@ -423,14 +447,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Peco Foods</strong></td>
-<td>IT Technician Intern</td>
-<td>Walnut Grove, MS</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/21aa402a-d82f-4c40-934e-e63037cd1782?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>Point Blank Enterprises</strong></td>
 <td>IT Intern</td>
 <td>Pompano Beach, FL</td>
@@ -463,22 +479,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
-<td><strong>Summit Agricultural Group</strong></td>
-<td>IT Technician Intern</td>
-<td>Alden, IA</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d09dd532-53e1-4539-8fc1-07be6cbc1161?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
-<td><strong>Teknion</strong></td>
-<td>Endpoint Support Co-op</td>
-<td>Toronto, ON, Canada</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/54da24af-72b9-45f2-a427-969e156f7b9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
-</tr>
-<tr>
 <td><strong>TowneBank</strong></td>
 <td>Workstation Deployment Technician Intern</td>
 <td>Suffolk, VA</td>
@@ -495,19 +495,43 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>1d</td>
 </tr>
 <tr>
+<td><strong>Grande Cheese Company</strong></td>
+<td>Information Technology Intern</td>
+<td>Fond du Lac, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b281b9fd-be94-4ec3-a240-fc7e6b43acfe?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Peco Foods</strong></td>
+<td>IT Technician Intern</td>
+<td>Walnut Grove, MS</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/21aa402a-d82f-4c40-934e-e63037cd1782?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Summit Agricultural Group</strong></td>
+<td>IT Technician Intern</td>
+<td>Alden, IA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/d09dd532-53e1-4539-8fc1-07be6cbc1161?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Teknion</strong></td>
+<td>Endpoint Support Co-op</td>
+<td>Toronto, ON, Canada</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/54da24af-72b9-45f2-a427-969e156f7b9d?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
 <td><strong>Brennan Center for Justice</strong></td>
 <td>IT Undergraduate Internship</td>
 <td><details><summary><strong>2 locations</strong></summary>Washington, DC<br>New York, NY</details></td>
 <td>$18/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/5a3721b9-039a-46c4-a890-b433723b9319?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>State of Michigan</strong></td>
-<td>GEMS/MARS Student Assistant Intern</td>
-<td>Lansing, MI</td>
-<td>$14-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/23913499-061a-4961-92f4-7377c33cfc18?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -519,11 +543,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>3d</td>
 </tr>
 <tr>
-<td><strong>Seagate Technology</strong></td>
-<td>Digital Workplace Enablement Desktop Support Intern</td>
-<td>Longmont, CO</td>
-<td>$27-$29/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/f0f68e87-10af-466a-976d-fd325d59c661?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>State of Michigan</strong></td>
+<td>GEMS/MARS Student Assistant Intern</td>
+<td>Lansing, MI</td>
+<td>$14-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/23913499-061a-4961-92f4-7377c33cfc18?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>4d</td>
 </tr>
 <tr>
@@ -583,6 +607,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>Seagate Technology</strong></td>
+<td>Digital Workplace Enablement Desktop Support Intern</td>
+<td>Longmont, CO</td>
+<td>$27-$29/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/f0f68e87-10af-466a-976d-fd325d59c661?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>5d</td>
+</tr>
+<tr>
 <td><strong>University of Wyoming</strong></td>
 <td>Help Desk/Service Center Student Technician Intern</td>
 <td>Laramie, WY</td>
@@ -631,22 +663,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>8d</td>
 </tr>
 <tr>
-<td><strong>Toho Water Authority</strong></td>
-<td>Information Technology Intern</td>
-<td>Kissimmee, FL</td>
-<td>$18-$23/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/c79ee3ba-acce-4b61-9d01-106202a35704?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>8d</td>
-</tr>
-<tr>
-<td><strong>Central Arizona Project</strong></td>
-<td>Information Technology Intern</td>
-<td>Phoenix, AZ</td>
-<td>$23/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/530100f1-7dbd-4c09-a863-bb667184c3e7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
 <td><strong>Generac</strong></td>
 <td>IT Desk Support Intern</td>
 <td>Waukesha, WI</td>
@@ -671,6 +687,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>9d</td>
 </tr>
 <tr>
+<td><strong>Toho Water Authority</strong></td>
+<td>Information Technology Intern</td>
+<td>Kissimmee, FL</td>
+<td>$18-$23/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/c79ee3ba-acce-4b61-9d01-106202a35704?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>9d</td>
+</tr>
+<tr>
+<td><strong>Central Arizona Project</strong></td>
+<td>Information Technology Intern</td>
+<td>Phoenix, AZ</td>
+<td>$23/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/530100f1-7dbd-4c09-a863-bb667184c3e7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>10d</td>
+</tr>
+<tr>
 <td><strong>PetValu</strong></td>
 <td>Bilingual Help Desk Analyst Intern</td>
 <td>Markham, ON, Canada</td>
@@ -692,14 +724,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Fort Smith, AR</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/222dd683-d5a6-487e-8da7-d2346abbd5b2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>State of Michigan</strong></td>
-<td>Veteran Intern 🛂</td>
-<td>Lansing, MI</td>
-<td>$24/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/ed47ba13-861c-4d78-aeb8-7fca62150ec5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -743,6 +767,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>11d</td>
 </tr>
 <tr>
+<td><strong>State of Michigan</strong></td>
+<td>Veteran Intern 🛂</td>
+<td>Lansing, MI</td>
+<td>$24/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/ed47ba13-861c-4d78-aeb8-7fca62150ec5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
 <td><strong>Illinois Housing Development Authority</strong></td>
 <td>Service Desk Intern</td>
 <td>Chicago, IL</td>
@@ -764,14 +796,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>2 locations</strong></summary>Florida<br>Minnesota</details></td>
 <td>$18/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/872d964b-4997-409e-b234-bb91fbac4140?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>State of Michigan</strong></td>
-<td>Student Assistant Intern</td>
-<td>Lansing, MI</td>
-<td>$14-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/9f4cf2df-511a-4c1e-8b0d-faaa1a7fb90b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>12d</td>
 </tr>
 <tr>
@@ -839,6 +863,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>13d</td>
 </tr>
 <tr>
+<td><strong>State of Michigan</strong></td>
+<td>Student Assistant Intern</td>
+<td>Lansing, MI</td>
+<td>$14-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/9f4cf2df-511a-4c1e-8b0d-faaa1a7fb90b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>13d</td>
+</tr>
+<tr>
 <td><strong>Atlas Copco Group</strong></td>
 <td>IT Engineer Intern 🛂</td>
 <td>Rock Hill, SC</td>
@@ -871,22 +903,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>16d</td>
 </tr>
 <tr>
-<td><strong>Landmark Credit Union</strong></td>
-<td>IT Service Desk Intern</td>
-<td>Brookfield, WI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/b637d92d-e33c-4736-9415-e15e255226b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>McDonald&#x27;s</strong></td>
-<td>Support Business Technical Intern</td>
-<td>Chicago, IL</td>
-<td>$32/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/d9bb423c-a823-405a-be57-612080f2b7a8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
 <td><strong>College of Southern Nevada</strong></td>
 <td>College Work Study Student Intern 🛂</td>
 <td>North Las Vegas, NV</td>
@@ -900,6 +916,22 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td><details><summary><strong>3 locations</strong></summary>Austin, TX<br>Redmond, WA<br>Sunnyvale, CA</details></td>
 <td>$22-$30/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/5453c193-ed44-4ecc-b729-fecc7b0ca349?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>17d</td>
+</tr>
+<tr>
+<td><strong>Landmark Credit Union</strong></td>
+<td>IT Service Desk Intern</td>
+<td>Brookfield, WI</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/b637d92d-e33c-4736-9415-e15e255226b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>17d</td>
+</tr>
+<tr>
+<td><strong>McDonald&#x27;s</strong></td>
+<td>Support Business Technical Intern</td>
+<td>Chicago, IL</td>
+<td>$32/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/d9bb423c-a823-405a-be57-612080f2b7a8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>17d</td>
 </tr>
 <tr>
@@ -1071,14 +1103,6 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>22d</td>
 </tr>
 <tr>
-<td><strong>Paccar</strong></td>
-<td>Information Technology Intern</td>
-<td>Kirkland, WA</td>
-<td>$25-$30/hr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e41ea04b-6e2c-41db-af8a-123ee45d50af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>22d</td>
-</tr>
-<tr>
 <td><strong>Sourcebooks</strong></td>
 <td>IT Support Intern</td>
 <td>Naperville, IL</td>
@@ -1103,11 +1127,11 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>23d</td>
 </tr>
 <tr>
-<td><strong>Koniag Government Services</strong></td>
-<td>Financial Systems Administrator Intern</td>
-<td>Colorado Springs, CO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/de65f044-1069-4cce-be9f-d6054cecb09c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td><strong>Paccar</strong></td>
+<td>Information Technology Intern</td>
+<td>Kirkland, WA</td>
+<td>$25-$30/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/e41ea04b-6e2c-41db-af8a-123ee45d50af?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>23d</td>
 </tr>
 <tr>
@@ -1132,6 +1156,14 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Mesquite, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/7bc2a5cd-2b2f-4635-afa0-126fd6f2af94?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>24d</td>
+</tr>
+<tr>
+<td><strong>Koniag Government Services</strong></td>
+<td>Financial Systems Administrator Intern</td>
+<td>Colorado Springs, CO</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/de65f044-1069-4cce-be9f-d6054cecb09c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>24d</td>
 </tr>
 <tr>
@@ -1292,7 +1324,7 @@ Not for many of them. Look in the [internships](README-Internships.md) page, and
 <td>Austin, TX</td>
 <td>$13/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/813fc5f8-bd2e-4b48-a7ad-f7ae0c0d623e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 </tbody>
 </table>
