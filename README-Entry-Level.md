@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-44 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+46 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -16,6 +16,22 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Constellation West</strong></td>
+<td>Tier 1 Help Desk</td>
+<td>Oceanside, CA</td>
+<td></td>
+<td><div align="center"><a href="https://simplify.jobs/p/3ee783fd-1ab3-42f2-80c9-db3b55f52d85?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td><strong>Indel Power Group</strong></td>
+<td>IT Support Specialist Tier 1</td>
+<td>Portsmouth, VA</td>
+<td>$21-$27/hr</td>
+<td><div align="center"><a href="https://simplify.jobs/p/61db4fdb-f865-4d08-80e4-1aef1d496d93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
 <tr>
 <td><strong>Absolute Business Solutions Corp</strong></td>
 <td>Service Desk Technician Entry Level</td>
@@ -62,7 +78,7 @@
 <td>Santa Ana, CA</td>
 <td>$17/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/2dedd9a7-9156-4907-8bc4-bea30f2aa04f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1mo</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>Pacific Office Automation</strong></td>
@@ -94,7 +110,7 @@
 <td>Oklahoma City, OK</td>
 <td>$15-$22/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/8415e53a-ae5f-44d9-960f-a814d382d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>TNT Crane &amp; Rigging</strong></td>
@@ -102,7 +118,7 @@
 <td>Houston, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/fbc97ed3-2c0f-4544-a303-27d07b7545a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>The Amatriot Group</strong></td>
@@ -134,7 +150,7 @@
 <td>Baton Rouge, LA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/1d63222c-d4e8-49bd-a12b-24d6d8a541f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -214,7 +230,7 @@
 <td>Sacramento, CA</td>
 <td>$24-$26/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/e0b44bc7-e8d9-48a8-9ee6-4adfd30bb6ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>Aleut Federal</strong></td>
@@ -230,7 +246,7 @@
 <td>Washington, DC</td>
 <td>$45k-$55k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/e6653c28-eb96-4c39-872b-1d898d440c15?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Digital Consultants</strong></td>
@@ -262,7 +278,7 @@
 <td>San Francisco, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/f47d86ce-145e-43a2-aa7f-3ffa0b994e5b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Asbury Automotive Group</strong></td>
@@ -270,7 +286,7 @@
 <td>Jacksonville, FL</td>
 <td>$20-$30/wk</td>
 <td><div align="center"><a href="https://simplify.jobs/p/02cbd20a-f386-49bb-a3a4-0ed20a4ad7ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -286,7 +302,7 @@
 <td>Tampa, FL</td>
 <td>$20-$30/wk</td>
 <td><div align="center"><a href="https://simplify.jobs/p/2d81559d-384d-45ef-9cb9-fa48a0fdab3f?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -310,7 +326,7 @@
 <td>Syracuse, NY</td>
 <td>$65k-$70k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/5dae07fb-2daf-43f7-9868-142c02eaad91?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
@@ -326,7 +342,7 @@
 <td>Springfield, MO</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Ocean Optics</strong></td>
@@ -334,7 +350,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/64febb8d-2ea9-4a44-b63d-2b7c4afd7c86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Edge Communications</strong></td>
@@ -342,7 +358,7 @@
 <td>Plano, TX</td>
 <td>$23-$26/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b1aeb286-d61a-4374-987b-443c0e16c240?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>Loews</strong></td>
@@ -350,7 +366,7 @@
 <td>Orlando, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/c030b3ca-7499-4ef0-9ac0-4d11521a8cfd?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Pinnacle Home Care</strong></td>
@@ -358,7 +374,7 @@
 <td>Oldsmar, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e6690e0d-a38a-4dc1-b9a1-2e5460fd50b3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Applied Innovation</strong></td>
