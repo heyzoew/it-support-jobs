@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-44 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+40 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -62,7 +62,7 @@
 <td>Portsmouth, VA</td>
 <td>$21-$27/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/61db4fdb-f865-4d08-80e4-1aef1d496d93?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td><strong>Absolute Business Solutions Corp</strong></td>
@@ -70,7 +70,7 @@
 <td>Temple Hills, MD</td>
 <td>$60k-$87k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/bf49e11a-22de-427a-93b6-97427d5343b6?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Atlas Technical Consultants</strong></td>
@@ -198,7 +198,7 @@
 <td>Yorktown Heights, NY</td>
 <td>$22-$37/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/c838f7d6-5504-4ba4-b0ed-9eeb6c2c3ed9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>CODEplus</strong></td>
@@ -206,7 +206,7 @@
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/04615916-aaa0-40dd-ae29-45baea942333?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Cole, Scott &amp; Kissane</strong></td>
@@ -214,7 +214,7 @@
 <td>Plantation, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/1176f297-fe15-4b19-930d-9d623c671122?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -222,7 +222,7 @@
 <td>Miami, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/2a2111be-5689-41b0-85ee-dc6f560f580c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>LeadingIT</strong></td>
@@ -230,7 +230,7 @@
 <td>Woodstock, IL</td>
 <td>$40k-$50k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/1fb28848-14d3-4bb9-8045-678bec992f32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -238,7 +238,7 @@
 <td>Woodstock, IL</td>
 <td>$42k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/46cb4309-a4c4-4bb6-bce6-5e53fbf68d17?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -246,7 +246,7 @@
 <td>Manteno, IL</td>
 <td>$40k-$50k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/660d73ac-2f61-4a2e-85d1-4f76f3f81c32?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -254,7 +254,7 @@
 <td>Manteno, IL</td>
 <td>$42k</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b27cc494-af84-460d-bd5e-eb4e0b328cf9?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Vitu</strong></td>
@@ -294,7 +294,7 @@
 <td>Tallahassee, FL</td>
 <td>$31k-$45k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/798ca474-989e-44fa-a9f2-8e191b54da74?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>San Francisco Campus for Jewish Living</strong></td>
@@ -306,14 +306,6 @@
 </tr>
 <tr>
 <td><strong>Asbury Automotive Group</strong></td>
-<td>IT Support Tier 1</td>
-<td>Baltimore, MD</td>
-<td>$20-$30/wk</td>
-<td><div align="center"><a href="https://simplify.jobs/p/29c6985b-f07a-49f6-89e5-00e9e45a95fb?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>IT Support Tier 1</td>
 <td>Tampa, FL</td>
 <td>$20-$30/wk</td>
@@ -343,30 +335,6 @@
 <td>$65k-$70k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/5dae07fb-2daf-43f7-9868-142c02eaad91?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>13d</td>
-</tr>
-<tr>
-<td><strong>Applied Innovation</strong></td>
-<td>Tier 1 IT Support Specialist</td>
-<td>Southfield, MI</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/d03b9799-6588-48ad-9894-084fb57c857c?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>CoxHealth</strong></td>
-<td>IT Field Support Technician I</td>
-<td>Springfield, MO</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/4fe35e5d-63c5-4224-8739-4faaf529d957?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>29d</td>
-</tr>
-<tr>
-<td><strong>Ocean Optics</strong></td>
-<td>Junior IT Support Specialist Intern</td>
-<td>Orlando, FL</td>
-<td></td>
-<td><div align="center"><a href="https://simplify.jobs/p/64febb8d-2ea9-4a44-b63d-2b7c4afd7c86?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>7d</td>
 </tr>
 </tbody>
 </table>
