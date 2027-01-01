@@ -102,7 +102,7 @@
 <td>Chesapeake, VA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e61808d6-9379-4742-b34f-e921707bd94b?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Constellation West</strong></td>
@@ -134,7 +134,7 @@
 <td>Lafayette, LA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/8ca07bab-3743-4716-8f61-160af05082ec?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -142,7 +142,7 @@
 <td>Duluth, GA</td>
 <td>$15-$18/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/b79b890d-b61a-470a-9700-f72d226d5e0e?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Executive 1 Holding Company</strong></td>
@@ -174,7 +174,7 @@
 <td>Beaverton, OR</td>
 <td>$18-$23/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/47d7896f-f377-42b5-b504-1bda20feffec?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -182,7 +182,7 @@
 <td>Phoenix, AZ</td>
 <td>$19-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/9c0b9df9-bd93-417c-aa6d-8591a9592211?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -190,7 +190,7 @@
 <td>Beaverton, OR</td>
 <td>$19-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/e64c58da-8c58-40c1-8b8f-a911b96367e8?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Standley Systems</strong></td>
@@ -326,7 +326,7 @@
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a0342299-341c-419b-91c4-bd9c9b44c1b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 </tbody>
 </table>
