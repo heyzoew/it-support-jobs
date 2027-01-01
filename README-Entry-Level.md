@@ -2,7 +2,7 @@
 
 [Back to all IT support jobs](README.md)
 
-40 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
+39 open roles, newest additions first. Titles indicate junior, entry-level, or first-tier work. Check each posting for experience requirements.
 
 <table>
 <thead>
@@ -78,7 +78,7 @@
 <td>Oklahoma City, OK</td>
 <td>$44k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a9fde8c7-ba4c-4a3e-afb7-6d9a7abd27cf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>TransPerfect</strong></td>
@@ -94,7 +94,7 @@
 <td>Lawrence, KS</td>
 <td>$13/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/275c2c09-5bfc-45ea-9146-aa5054010282?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Phoenix Group of Virginia</strong></td>
@@ -238,7 +238,7 @@
 <td>Baton Rouge, LA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/1d63222c-d4e8-49bd-a12b-24d6d8a541f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td>↳</td>
@@ -318,7 +318,7 @@
 <td>Sacramento, CA</td>
 <td>$24-$26/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/e0b44bc7-e8d9-48a8-9ee6-4adfd30bb6ab?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Aleut Federal</strong></td>
@@ -326,14 +326,6 @@
 <td>Washington, DC</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/a0342299-341c-419b-91c4-bd9c9b44c1b7?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>The MIL Corporation</strong></td>
-<td>Tier 1 Service Desk Analyst 🛂 🇺🇸</td>
-<td>Washington, DC</td>
-<td>$45k-$55k/yr</td>
-<td><div align="center"><a href="https://simplify.jobs/p/e6653c28-eb96-4c39-872b-1d898d440c15?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
 <td>6d</td>
 </tr>
 </tbody>
