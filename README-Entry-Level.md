@@ -30,7 +30,7 @@
 <td>Hampton, VA</td>
 <td>$75k-$87k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/70b6c2f6-f269-4fdd-a5f2-bf15fafabcb2?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Ignite IT</strong></td>
@@ -62,7 +62,7 @@
 <td>Houston, TX</td>
 <td>$21-$24/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/6f83b300-ce73-40cf-9ebd-ae5c40c0cd75?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Pinnacle Home Care</strong></td>
@@ -70,7 +70,7 @@
 <td>Oldsmar, FL</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/e6690e0d-a38a-4dc1-b9a1-2e5460fd50b3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Oklahoma Farm Bureau Insurance</strong></td>
@@ -78,7 +78,7 @@
 <td>Oklahoma City, OK</td>
 <td>$44k/yr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/a9fde8c7-ba4c-4a3e-afb7-6d9a7abd27cf?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>TransPerfect</strong></td>
@@ -94,7 +94,7 @@
 <td>Lawrence, KS</td>
 <td>$13/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/275c2c09-5bfc-45ea-9146-aa5054010282?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Phoenix Group of Virginia</strong></td>
@@ -110,7 +110,7 @@
 <td>Oceanside, CA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/3ee783fd-1ab3-42f2-80c9-db3b55f52d85?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Indel Power Group</strong></td>
@@ -198,7 +198,7 @@
 <td>Oklahoma City, OK</td>
 <td>$15-$22/hr</td>
 <td><div align="center"><a href="https://simplify.jobs/p/8415e53a-ae5f-44d9-960f-a814d382d9be?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>TNT Crane &amp; Rigging</strong></td>
@@ -206,7 +206,7 @@
 <td>Houston, TX</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/fbc97ed3-2c0f-4544-a303-27d07b7545a5?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>29d</td>
+<td>1mo</td>
 </tr>
 <tr>
 <td><strong>The Amatriot Group</strong></td>
@@ -238,7 +238,7 @@
 <td>Baton Rouge, LA</td>
 <td></td>
 <td><div align="center"><a href="https://simplify.jobs/p/1d63222c-d4e8-49bd-a12b-24d6d8a541f3?utm_source=itsupportjob_gh"><img src="https://img.shields.io/badge/Apply-2f5d50?style=for-the-badge" width="70" alt="Apply"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td>↳</td>
